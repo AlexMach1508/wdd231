@@ -1,167 +1,159 @@
 {
-  "updatedAt": "2026-11-29T15:26:48.826Z",
+  "updatedAt": "2026-11-30T18:58:44.163Z",
   "country": "us",
   "category": "technology",
   "articles": [
     {
-      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price - Ars Technica",
-      "description": "Kindles are getting costlier faster than they're getting better.",
-      "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-      "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/IMG_9931-1152x648-1795408102.jpeg",
-      "source": "Ars Technica",
-      "publishedAt": "2026-11-28T12:00:20Z"
-    },
-    {
-      "title": "I test the top TVs. These are the 7 best Black Friday The Frame TV deals still live - CNN",
-      "description": "Our tech reviewer is a TV obsessive, and he’s picked out the top art TV deals of Black Friday, including Samsung’s The Frame and The Frame Pro.",
-      "url": "https://www.cnn.com/cnn-underscored/deals/samsung-the-frame-tv-black-friday-deals-2026-11-27",
-      "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/samsung-the-frame-tv-pro-cnnu-2.jpg?c=16x9&q=w_800,c_fill",
+      "title": "I test headphones daily. These 38 Cyber Monday deals are some of my favorite ever - CNN",
+      "description": "Our audio expert found the best headphone and earbud deals you can find for Cyber Monday, including big savings on Apple AirPods, Beats, Bose and Sony.",
+      "url": "https://www.cnn.com/cnn-underscored/deals/cyber-monday-headphone-earbud-deals-2026-11-29",
+      "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/soundcore-aerofit-2-pro-cnnu-2.jpg?c=16x9&q=w_800,c_fill",
       "source": "CNN",
-      "publishedAt": "2026-11-28T12:00:00Z"
+      "publishedAt": "2026-11-29T16:30:00Z"
     },
     {
-      "title": "The Big List Of Upcoming Video Game Remakes - Game Informer",
-      "description": "Everything gets remade, eventually. - Game Informer",
-      "url": "https://gameinformer.com/2026/11/27/the-big-list-of-upcoming-video-game-remakes",
-      "urlToImage": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/07/30/eb9ecc01/RE-Veronica-art-lancscape.jpg.webp",
-      "source": "Gameinformer.com",
-      "publishedAt": "2026-11-28T10:51:28Z"
+      "title": "Cyber Monday laptop deals are here, and our PC expert found 30 that are worth it - CNN",
+      "description": "Computers are too pricey these days, so our PC expert found the best Cyber Monday laptop and desktop deals that bring them back to a reasonable price.",
+      "url": "https://www.cnn.com/cnn-underscored/deals/cyber-monday-laptop-computer-deals-2026-11-29",
+      "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/apple-imac-m6-cnnu-03.jpg?c=16x9&q=w_800,c_fill",
+      "source": "CNN",
+      "publishedAt": "2026-11-29T16:02:00Z"
     },
     {
-      "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price - The Verge",
-      "description": "Apple’s 13-inch M5 MacBook Air is on sale for $999 ($300 off) for Black Friday, while the larger 15-inch model is down to $1,199.",
-      "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0010.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "title": "NVIDIA Profile Inspector developer releases G-SYNC tool to reduce OLED VRR flickering - VideoCardz.com",
+      "description": "NVIDIA G-SYNC Tweaks exposes undocumented VRR driver settings. The software prevents premature activation of Low Framerate Compensation on compatible monitors.",
+      "url": "https://videocardz.com/newz/nvidia-profile-inspector-developer-releases-g-sync-tool-to-reduce-oled-vrr-flickering",
+      "urlToImage": "https://cdn.videocardz.com/1/2026/11/gsync-monitor-key-visual_vcz-1.webp",
+      "source": "Videocardz.com",
+      "publishedAt": "2026-11-29T14:12:14Z"
+    },
+    {
+      "title": "GTA VI’s Instagram clone is a time waster that’s worth your time - The Verge",
+      "description": "Doomscrolling in Grand Theft Auto 6 is just like real life, except it’s actually fun — and useful. Snapmatic memes are just the beginning.",
+      "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/1a21754fed650-screenshotUrl.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
       "source": "The Verge",
-      "publishedAt": "2026-11-28T03:30:00Z"
+      "publishedAt": "2026-11-29T14:00:00Z"
     },
     {
-      "title": "Apple is going all in with the iPhone 20 Pro - PhoneArena",
-      "description": null,
-      "url": "https://www.phonearena.com/news/apple-going-all-in-with-iphone-20-pro_id185194",
-      "urlToImage": null,
-      "source": "PhoneArena",
-      "publishedAt": "2026-11-28T01:52:17Z"
+      "title": "Netflix's gaming strategy is maturing. Will it pay off? - CNBC",
+      "description": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
+      "url": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108555406-1795104521082-gettyimages-2299273885-TFSPI_11102026-7269.jpeg?v=1795104544&w=1920&h=1080",
+      "source": "CNBC",
+      "publishedAt": "2026-11-29T13:00:01Z"
     },
     {
-      "title": "Earn Cashback on PS5 Games in Sony's Black Friday Sale - Push Square",
-      "description": "Save this holiday season",
-      "url": "https://www.pushsquare.com/news/2026/11/earn-cashback-on-ps5-games-in-sonys-black-friday-sale",
-      "urlToImage": "https://images.pushsquare.com/16ada216f5bfc/1280x720.jpg",
-      "source": "Push Square",
-      "publishedAt": "2026-11-28T01:30:00Z"
-    },
-    {
-      "title": "DeSoto County sheriff’s warning to parents about GTA 6 - WREG.com",
-      "description": null,
-      "url": "https://wreg.com/news/desoto-county-sheriff-warns-parents-abouter-gta-6-content/",
-      "urlToImage": null,
-      "source": "WREG NewsChannel 3",
-      "publishedAt": "2026-11-27T23:53:49Z"
-    },
-    {
-      "title": "The 25 best gaming deals we’ve found so far for Black Friday - The Verge",
-      "description": "Our team has been dredging the best gaming deals this Black Friday, including consoles, games, controllers, and headsets for a variety of platforms.",
-      "url": "https://www.theverge.com/gadgets/1042951/best-black-friday-gaming-deals-ps5-nintendo-2026-sale",
-      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/World-of-Warcraft-Shaman-keyart.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "source": "The Verge",
-      "publishedAt": "2026-11-27T21:50:00Z"
-    },
-    {
-      "title": "The Best Black Friday Apple Watch Deals Still Available - MacRumors",
-      "description": "Major Apple Watch discounts have arrived for Black Friday, including the year's best prices on Apple Watch Series 12, Apple Watch SE 3, Apple...",
-      "url": "https://www.macrumors.com/2026/11/27/best-black-friday-apple-watch-deals-2026/",
-      "urlToImage": "https://images.macrumors.com/t/oFSsE0EQnNk7ngtIObNkXEMC2Co=/2500x/article-new/2026/11/apple-watch-series-12-red.jpeg",
-      "source": "MacRumors",
-      "publishedAt": "2026-11-27T21:43:36Z"
-    },
-    {
-      "title": "The Best Black Friday iPhone Deals Still Available - MacRumors",
-      "description": "Cellular carriers have always offered big savings on the newest iPhone models during the holidays, and Black Friday 2026 is no different, with major...",
-      "url": "https://www.macrumors.com/2026/11/27/best-black-friday-iphone-deals-2026/",
-      "urlToImage": "https://images.macrumors.com/t/HDfgg4R4AbLvHIqCF9mShTcXJU4=/2500x/article-new/2026/11/iphone-duo-red.jpeg",
-      "source": "MacRumors",
-      "publishedAt": "2026-11-27T21:42:34Z"
-    },
-    {
-      "title": "‘GTA VI’ release has swept PlayStation 5 off the shelves worldwide - The Washington Post",
-      "description": "The highly anticipated game landed in an already strained market, where console manufacturers have been hit hard by a global memory chip shortage.",
-      "url": "https://www.washingtonpost.com/world/2026/11/27/gta-vi-release-has-swept-playstation-5-off-shelves-worldwide/",
-      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/3S2DJHNAEVBH6HEXKRGWMFDTZ4_size-normalized.jpg&w=1440",
+      "title": "Inside the legendary studio working ‘every day’ on ‘Elder Scrolls VI’ - The Washington Post",
+      "description": "Bethesda is celebrating its 40th year in business — and hard at work on one of the most anticipated releases in video games.",
+      "url": "https://www.washingtonpost.com/entertainment/video-games/2026/11/29/bethesdas-40-year-journey-is-all-heading-toward-elder-scrolls-vi/",
+      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/LG5IJPRPJ3VXKY2QTDG3SSQDJU_size-normalized.JPG&w=1440",
       "source": "The Washington Post",
-      "publishedAt": "2026-11-27T19:50:41Z"
+      "publishedAt": "2026-11-29T12:33:49Z"
     },
     {
-      "title": "Android Circuit: Galaxy S27 Release Details, Honor Magic9 Pro Max Camera, Nokia PureView Tease - Forbes",
-      "description": "Taking a look back at this week’s Android headlines, including Galaxy S27 release details, Honor Magic9 Pro Max camera, RedMagic 12 Pro gaming, the return of Nokia PureView and more...",
-      "url": "https://www.forbes.com/sites/ewanspence/2026/11/27/android-news-headlines-galaxy-s27-pro-s26-fe-honor-magic9-pro-max-redmagic-12-pro-hmd-nokia-pureview/",
-      "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/6b09db1f53a294df7cc1f4fd/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "source": "Forbes",
-      "publishedAt": "2026-11-27T19:34:09Z"
+      "title": "GTA 6 player 100% completes game just nine days after launch, unlocking rare achievement - GAMINGbible",
+      "description": "13 years of development unravelled and unpicked in just nine days...",
+      "url": "https://www.gamingbible.com/news/gta-6-complete-game-mythic-achievement-115049-20261129",
+      "urlToImage": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltbc1876152fcd9f07/bltcca5396abce54b4b/6b0c0972da8d12b85e1a9b75/GTA_complete.jpg",
+      "source": "Gamingbible.com",
+      "publishedAt": "2026-11-29T12:00:00Z"
     },
     {
-      "title": "I’ve tested most Dyson products. These are the best Dyson Black Friday deals to grab - CNN",
-      "description": "From hair tools to cordless vacuums, many Dyson products are on sale this Black Friday. I found the deals that are worth the investment.",
-      "url": "https://www.cnn.com/cnn-underscored/deals/dyson-black-friday-deals-2026-11-27",
-      "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/dyson-supersonic-travel-cnnu-01-20261123040630928.jpg?c=16x9&q=w_800,c_fill",
+      "title": "I am obsessed with TVs. These are the 25 best Cyber Monday TV deals - CNN",
+      "description": "Our TV-settings-obsessed tech reviewer has seen the best of the best TVs, and these are the Cyber Monday TV deals he thinks are actually worth it.",
+      "url": "https://www.cnn.com/cnn-underscored/deals/cyber-monday-tv-deals-2026-11-29",
+      "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/amazon-fire-tv-stick-4k-select-cnnu-review-13.jpg?c=16x9&q=w_800,c_fill",
       "source": "CNN",
-      "publishedAt": "2026-11-27T19:30:00Z"
+      "publishedAt": "2026-11-29T11:55:00Z"
     },
     {
-      "title": "I’m so glad I didn’t give up on the Galaxy Z Fold 8 - 9to5Google",
-      "description": "For a phone that heavily tested my patience in the first few weeks, the Galaxy Z Fold 8 has become...",
-      "url": "http://9to5google.com/2026/11/27/i-didnt-give-up-on-the-galaxy-z-fold-8/",
-      "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Galaxy-Z-Fold-8-lavender-2.jpg?quality=82&strip=all&resize=1200,628",
-      "source": "9to5google.com",
-      "publishedAt": "2026-11-27T19:15:00Z"
+      "title": "My $400k Tech Job Just Got More Exciting Because of AI - Business Insider",
+      "description": "An electrical engineer at Google on how AI is creating exciting new challenges in her field.",
+      "url": "https://www.businessinsider.com/400k-tech-job-exciting-ai-overlooked-electrical-engineer-hardware-2026-11#article",
+      "urlToImage": "https://i.insider.com/6b083e4e0b69407d788a6e4e?width=1200&format=jpeg",
+      "source": "Business Insider",
+      "publishedAt": "2026-11-29T10:31:00Z"
     },
     {
-      "title": "Review: The Alexa Tablet 12 Pro is an iPad alternative I actually want to use - 9to5Google",
-      "description": "If you're in the market for a new Android tablet, you really can't go wrong with Amazon's Alexa Tablet 12 Pro and its fantastic display.",
-      "url": "http://9to5google.com/2026/11/27/amazon-alexa-tablet-12-pro-review/",
-      "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/alexa-tablet-12-pro-03.jpg?quality=82&strip=all&resize=1200,628",
-      "source": "9to5google.com",
-      "publishedAt": "2026-11-27T19:00:00Z"
+      "title": "Apple Devices May Stop Supporting Certain Sites on Mon. Nov. 30 - Gizmodo",
+      "description": "Due to the discovery of a security hole in eMudhra’s soon-to-be defunct emSign TLS certificates, issues could present themselves after Apple ends its support.",
+      "url": "https://gizmodo.com/if-a-website-you-rely-on-suddenly-stops-working-on-monday-this-might-be-why-2000846431",
+      "urlToImage": "https://gizmodo.com/app/uploads/2026/11/security-certificate-alert-1200x675.jpg",
+      "source": "Gizmodo.com",
+      "publishedAt": "2026-11-29T10:00:29Z"
     },
     {
-      "title": "Anker’s 100W universal travel charger is down to $60, its lowest price yet - The Verge",
-      "description": "This discounted travel charger from Anker will keep all of your devices topped up on your next vacation with USB-A and USB-C ports to deliver up to 100W.",
-      "url": "https://www.theverge.com/gadgets/1041006/anker-100w-universal-travel-charger-black-friday-deal-sale",
-      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/anker-nano-100w-universal-travel-adapter.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "source": "The Verge",
-      "publishedAt": "2026-11-27T18:30:00Z"
+      "title": "Wordle today: The answer and hints for November 29, 2026 - Mashable",
+      "description": "Here are some tips and tricks to help you find the answer to \"Wordle\" #1989.",
+      "url": "https://mashable.com/entertainment/wordle-today-answer-november-29-2026",
+      "urlToImage": "https://helios-i.mashable.com/imagery/articles/06giEyhW3hzyOgoPhJpS0yT/hero-image.fill.size_1200x675.v1795622786.jpg",
+      "source": "Mashable",
+      "publishedAt": "2026-11-29T09:00:17Z"
     },
     {
-      "title": "Rayman Legends Retold devs gave \"extra love\" to the Nintendo Switch 2 version, but Mario and Luigi costumes not returning - Nintendo Everything",
-      "description": "Rayman Legends Retold creative director Loic Gounon has spoken more about the Nintendo Switch 2 version, stating that the team gave it “extra love”. This is one of the first games Ubisoft is developing for the console alongside other platforms. Not only is th…",
-      "url": "https://nintendoeverything.com/rayman-legends-switch-2-version-mario-luigi-costumes/",
-      "urlToImage": "https://nintendoeverything.com/wp-content/uploads/Rayman-Legends-Retold-Mario-Luigi-costumes.jpg",
-      "source": "Nintendoeverything.com",
-      "publishedAt": "2026-11-27T18:13:29Z"
+      "title": "The best Cyber Monday SSD, microSD, and flash drive deals let you reup on memory - Mashable",
+      "description": "Cyber Monday is your best shot to score discounts on portable SSDs, hard drives, and microSD Express cards for the Switch 2.",
+      "url": "https://mashable.com/tech/cyber-monday-best-ssd-deals-2026",
+      "urlToImage": "https://helios-i.mashable.com/imagery/articles/04l5IoxKrqUpMHCPGpoFDxc/hero-image.fill.size_1200x675.v1795936567.jpg",
+      "source": "Mashable",
+      "publishedAt": "2026-11-29T08:00:00Z"
     },
     {
-      "title": "209GB GTA 6 'PC version' appears on Russian torrent site - TweakTown",
-      "description": "The 208.62GB repack uses the VIctory compatibility layer to run the leaked Xbox Series X|S build on Windows, though performance remains limited.",
-      "url": "https://www.tweaktown.com/news/114940/209gb-gta-6-pc-version-appears-on-russian-torrent-site/index.html",
-      "urlToImage": "https://static.tweaktown.com/news/1/1/114940_1_gta-6-pc-version-suddenly-appears-on-russian-torrent-site-as-209gb-download_full.png?v=1795801654",
-      "source": "TweakTown",
-      "publishedAt": "2026-11-27T18:00:11Z"
+      "title": "These Unnecessary Nintendo Switch 2 Accessories Are Worth Buying Yourself Before Black Friday Deals End - IGN",
+      "description": "Warning: You may not need these items, but you'll probably end up wanting them.",
+      "url": "https://www.ign.com/articles/unnecessary-nintendo-switch-2-accessory-deals-black-friday-2026",
+      "urlToImage": "https://assets-prd.ignimgs.com/2026/11/28/switch-2-accessories-1795845312542.png?width=1280&format=jpg&auto=webp&quality=80",
+      "source": "IGN",
+      "publishedAt": "2026-11-29T07:53:00Z"
     },
     {
-      "title": "Site News: Nintendo Life's Black Friday Sale - Nintendo Life",
-      "description": "Support us with 10% off",
-      "url": "https://www.nintendolife.com/news/2026/11/site-news-nintendo-lifes-black-friday-sale",
-      "urlToImage": "https://images.nintendolife.com/eecbc5fa0f938/1280x720.jpg",
-      "source": "Nintendo Life",
-      "publishedAt": "2026-11-27T18:00:00Z"
+      "title": "Flight Attendants Say These 8 Travel Items Are Officially ‘Out’—Here’s What Passengers Are Using Instead - Travel + Leisure",
+      "description": "Flight attendants share the travel essentials they say passengers aren’t bringing on flights anymore, and what travelers should start bringing instead. Read on for their full list, including over-ear headphones, comfortable shoes, portable chargers, and more,…",
+      "url": "https://www.travelandleisure.com/travel-essentials-people-no-longer-take-on-planes-2026-flight-attendant-picks-12247360",
+      "urlToImage": "https://www.travelandleisure.com/thmb/hPwNX9mX9cFzchVy9dcQg2WaIO0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/tal-flight-attendants-share-the-tk-things-people-arent-bringing-on-flights-anymore-tout-cfb892d3fdf14d8a862887aa22f38dc1.jpg",
+      "source": "Travel+Leisure",
+      "publishedAt": "2026-11-29T04:00:00Z"
     },
     {
-      "title": "Ford hits the ground running toward its next Le Mans adventure - RACER - Racing News",
-      "description": "While Ford publicly unveiled its GT41 Hypercar to the world on Thanksgiving Day, RACER had already seen Ford’s new premier class contender up close, and been given an inside look at the human technological effort behind it.",
-      "url": "https://racer.com/2026/11/27/ford-hits-the-ground-running-toward-its-next-le-mans-adventure",
-      "urlToImage": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt90d33fa6688d4b0e/6b09cd844d6fce8a61bfc41a/20261116AS-FordUnveil-2197.jpg?environment=live&width=1200&height=630&fit=crop",
-      "source": "RACER",
-      "publishedAt": "2026-11-27T17:40:00Z"
+      "title": "This New Zelda T-Shirt at Walmart Actually Slaps and It's Just $10 - IGN",
+      "description": "This budget tee is an easy win for all Zelda fans. One shirt to Hy(rule) them all.",
+      "url": "https://www.ign.com/articles/this-new-zelda-t-shirt-at-walmart-actually-slaps",
+      "urlToImage": "https://assets-prd.ignimgs.com/2026/11/29/zelda-walmart-tee-10-dollar-blogroll-1795923988977.png?width=1280&format=jpg&auto=webp&quality=80",
+      "source": "IGN",
+      "publishedAt": "2026-11-29T03:49:00Z"
+    },
+    {
+      "title": "Deal | RTX 5090 gaming laptop with 32GB of DDR5 RAM gets a $1,300 discount for a limited time - Notebookcheck",
+      "description": "The Lenovo Legion Pro 7i 16IAX10H, which comes equipped with the RTX 5090 and Intel Core Ultra 9 290HX Plus, is currently listed with a massive $1,300 discount on B&H. Thanks to the deal, you can score it for $3,999.99.",
+      "url": "https://www.notebookcheck.net/RTX-5090-gaming-laptop-with-32GB-of-DDR5-RAM-gets-a-1-300-discount-for-a-limited-time.1461011.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Legion-Pro-7i-gaming-laptop-deal.jpg",
+      "source": "Notebookcheck.net",
+      "publishedAt": "2026-11-29T02:46:00Z"
+    },
+    {
+      "title": "GTA 6 Money Glitch Lets Players Make $1.5 Million In 5 Minutes - Cosmic Book News",
+      "description": "A stash bag duplication money glitch is making GTA 6 players millions in minutes, and the barn farm it stacks with survived Rockstar's first patch.",
+      "url": "https://cosmicbook.news/gta-6-money-glitch",
+      "urlToImage": "https://cosmicbook.news/wp-content/uploads/2026/11/gta-6-money-glitch.webp",
+      "source": "Cosmic Book News",
+      "publishedAt": "2026-11-29T02:36:26Z"
+    },
+    {
+      "title": "Groupthink can be a good thing in browser tabs - The Washington Post",
+      "description": "The tab groups feature in a browser can bring order to the chaos of having dozens of pages opened in a browser window.",
+      "url": "https://www.washingtonpost.com/technology/2026/11/28/groupthink-can-be-good-thing-browser-tabs/",
+      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/B2BK2LI5QRGD7LZIIVOBD4QQOA.jpg&w=1440",
+      "source": "The Washington Post",
+      "publishedAt": "2026-11-29T02:15:00Z"
+    },
+    {
+      "title": "7 Ford Mustangs That Are Used Performance Bargains Right Now - Jalopnik",
+      "description": "Some Mustangs that are currently used performance bargains include the 1985 SVO Coupe, 1969 Mustang, 2005 Mustang GT, and 2015 Mustang EcoBoost.",
+      "url": "https://www.jalopnik.com/2326629/ford-mustangs-that-are-used-performance-bargains/",
+      "urlToImage": "https://www.jalopnik.com/img/gallery/7-ford-mustangs-that-are-used-performance-bargains-right-now/l-intro-1795535216.jpg",
+      "source": "Jalopnik",
+      "publishedAt": "2026-11-29T00:25:00Z"
     }
   ]
 }
