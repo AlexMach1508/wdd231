@@ -1,159 +1,143 @@
 {
-  "updatedAt": "2026-11-30T18:58:44.163Z",
+  "updatedAt": "2026-12-02T02:04:11.897Z",
   "country": "us",
   "category": "technology",
   "articles": [
     {
-      "title": "I test headphones daily. These 38 Cyber Monday deals are some of my favorite ever - CNN",
-      "description": "Our audio expert found the best headphone and earbud deals you can find for Cyber Monday, including big savings on Apple AirPods, Beats, Bose and Sony.",
-      "url": "https://www.cnn.com/cnn-underscored/deals/cyber-monday-headphone-earbud-deals-2026-11-29",
-      "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/soundcore-aerofit-2-pro-cnnu-2.jpg?c=16x9&q=w_800,c_fill",
-      "source": "CNN",
-      "publishedAt": "2026-11-29T16:30:00Z"
+      "title": "Cyber Monday Laptop Deals Are Here: Save Hundreds on Acer, Asus, Dell, HP, Samsung, and More - PCMag",
+      "description": "We've got massive price cuts on tons of different laptops for the holiday shopping weekend, including big discounts on top-rated models.",
+      "url": "https://www.pcmag.com/news/laptop-deals-acer-asus-dell-hp-samsung-cyber-monday-2026",
+      "urlToImage": "https://i.pcmag.com/imagery/articles/07vmHwVouoxchDiwyPZ7tb1-1.fit_lim.size_1200x630.v1796076185.png",
+      "source": "PCMag.com",
+      "publishedAt": "2026-12-01T00:07:34Z"
     },
     {
-      "title": "Cyber Monday laptop deals are here, and our PC expert found 30 that are worth it - CNN",
-      "description": "Computers are too pricey these days, so our PC expert found the best Cyber Monday laptop and desktop deals that bring them back to a reasonable price.",
-      "url": "https://www.cnn.com/cnn-underscored/deals/cyber-monday-laptop-computer-deals-2026-11-29",
-      "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/apple-imac-m6-cnnu-03.jpg?c=16x9&q=w_800,c_fill",
-      "source": "CNN",
-      "publishedAt": "2026-11-29T16:02:00Z"
+      "title": "Valve cancels its next Steam Next Fest amid a glut of AI-aided demos - Ars Technica",
+      "description": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png",
+      "source": "Ars Technica",
+      "publishedAt": "2026-11-30T22:19:21Z"
     },
     {
-      "title": "NVIDIA Profile Inspector developer releases G-SYNC tool to reduce OLED VRR flickering - VideoCardz.com",
-      "description": "NVIDIA G-SYNC Tweaks exposes undocumented VRR driver settings. The software prevents premature activation of Low Framerate Compensation on compatible monitors.",
-      "url": "https://videocardz.com/newz/nvidia-profile-inspector-developer-releases-g-sync-tool-to-reduce-oled-vrr-flickering",
-      "urlToImage": "https://cdn.videocardz.com/1/2026/11/gsync-monitor-key-visual_vcz-1.webp",
-      "source": "Videocardz.com",
-      "publishedAt": "2026-11-29T14:12:14Z"
+      "title": "Apple Cyber Monday deals: Apple watch series 12, ipads, AirPods and more are up to 40% off - NBC News",
+      "description": "Shop the best Cyber Monday Apple deals before they sell out. Find top discounts on popular Apple products from iPads, AirPods and more.",
+      "url": "https://www.nbcnews.com/select/shopping/apple-cyber-monday-deals-2026-rcna611900",
+      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261127-CM-apple-kb-main-V1-7378c5.png",
+      "source": "NBC News",
+      "publishedAt": "2026-11-30T22:10:14Z"
     },
     {
-      "title": "GTA VI’s Instagram clone is a time waster that’s worth your time - The Verge",
-      "description": "Doomscrolling in Grand Theft Auto 6 is just like real life, except it’s actually fun — and useful. Snapmatic memes are just the beginning.",
-      "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
-      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/1a21754fed650-screenshotUrl.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-      "source": "The Verge",
-      "publishedAt": "2026-11-29T14:00:00Z"
+      "title": "Apple launches its first (RED) products in three years - Ars Technica",
+      "description": "(RED) Apple products return for World AIDS day.",
+      "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+      "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Apple-RED-product-lineup-1152x648.jpg",
+      "source": "Ars Technica",
+      "publishedAt": "2026-11-30T21:27:12Z"
     },
     {
-      "title": "Netflix's gaming strategy is maturing. Will it pay off? - CNBC",
-      "description": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
-      "url": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108555406-1795104521082-gettyimages-2299273885-TFSPI_11102026-7269.jpeg?v=1795104544&w=1920&h=1080",
-      "source": "CNBC",
-      "publishedAt": "2026-11-29T13:00:01Z"
+      "title": "This Is One Of The Most In-Depth Looks At Why Dragon Age: The Veilguard’s Development Was So Tumultuous - Kotaku",
+      "description": "Mark Darrah says that The Veilguard begins around when the original game pitch would have ended",
+      "url": "https://kotaku.com/dragon-age-veilguard-bioware-dreadwolf-solas-development-canceled-2001001974",
+      "urlToImage": "https://kotaku.com/app/uploads/2025/06/07af7ecb1a606d9c8805d9792fc34fef.jpg",
+      "source": "Kotaku",
+      "publishedAt": "2026-11-30T20:45:08Z"
     },
     {
-      "title": "Inside the legendary studio working ‘every day’ on ‘Elder Scrolls VI’ - The Washington Post",
-      "description": "Bethesda is celebrating its 40th year in business — and hard at work on one of the most anticipated releases in video games.",
-      "url": "https://www.washingtonpost.com/entertainment/video-games/2026/11/29/bethesdas-40-year-journey-is-all-heading-toward-elder-scrolls-vi/",
-      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/LG5IJPRPJ3VXKY2QTDG3SSQDJU_size-normalized.JPG&w=1440",
-      "source": "The Washington Post",
-      "publishedAt": "2026-11-29T12:33:49Z"
-    },
-    {
-      "title": "GTA 6 player 100% completes game just nine days after launch, unlocking rare achievement - GAMINGbible",
-      "description": "13 years of development unravelled and unpicked in just nine days...",
-      "url": "https://www.gamingbible.com/news/gta-6-complete-game-mythic-achievement-115049-20261129",
-      "urlToImage": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltbc1876152fcd9f07/bltcca5396abce54b4b/6b0c0972da8d12b85e1a9b75/GTA_complete.jpg",
-      "source": "Gamingbible.com",
-      "publishedAt": "2026-11-29T12:00:00Z"
-    },
-    {
-      "title": "I am obsessed with TVs. These are the 25 best Cyber Monday TV deals - CNN",
-      "description": "Our TV-settings-obsessed tech reviewer has seen the best of the best TVs, and these are the Cyber Monday TV deals he thinks are actually worth it.",
-      "url": "https://www.cnn.com/cnn-underscored/deals/cyber-monday-tv-deals-2026-11-29",
-      "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/amazon-fire-tv-stick-4k-select-cnnu-review-13.jpg?c=16x9&q=w_800,c_fill",
-      "source": "CNN",
-      "publishedAt": "2026-11-29T11:55:00Z"
-    },
-    {
-      "title": "My $400k Tech Job Just Got More Exciting Because of AI - Business Insider",
-      "description": "An electrical engineer at Google on how AI is creating exciting new challenges in her field.",
-      "url": "https://www.businessinsider.com/400k-tech-job-exciting-ai-overlooked-electrical-engineer-hardware-2026-11#article",
-      "urlToImage": "https://i.insider.com/6b083e4e0b69407d788a6e4e?width=1200&format=jpeg",
-      "source": "Business Insider",
-      "publishedAt": "2026-11-29T10:31:00Z"
-    },
-    {
-      "title": "Apple Devices May Stop Supporting Certain Sites on Mon. Nov. 30 - Gizmodo",
-      "description": "Due to the discovery of a security hole in eMudhra’s soon-to-be defunct emSign TLS certificates, issues could present themselves after Apple ends its support.",
-      "url": "https://gizmodo.com/if-a-website-you-rely-on-suddenly-stops-working-on-monday-this-might-be-why-2000846431",
-      "urlToImage": "https://gizmodo.com/app/uploads/2026/11/security-certificate-alert-1200x675.jpg",
-      "source": "Gizmodo.com",
-      "publishedAt": "2026-11-29T10:00:29Z"
-    },
-    {
-      "title": "Wordle today: The answer and hints for November 29, 2026 - Mashable",
-      "description": "Here are some tips and tricks to help you find the answer to \"Wordle\" #1989.",
-      "url": "https://mashable.com/entertainment/wordle-today-answer-november-29-2026",
-      "urlToImage": "https://helios-i.mashable.com/imagery/articles/06giEyhW3hzyOgoPhJpS0yT/hero-image.fill.size_1200x675.v1795622786.jpg",
+      "title": "'GTA 6' November 30 update patch notes: The biggest changes and fixes - Mashable",
+      "description": "What did Rockstar fix up this time?",
+      "url": "https://mashable.com/entertainment/gta-6-november-30-update-patch-notes",
+      "urlToImage": "https://helios-i.mashable.com/imagery/articles/056kY2lZEj0cu393q9cRTPp/hero-image.fill.size_1200x675.v1796062570.jpg",
       "source": "Mashable",
-      "publishedAt": "2026-11-29T09:00:17Z"
+      "publishedAt": "2026-11-30T19:13:26Z"
     },
     {
-      "title": "The best Cyber Monday SSD, microSD, and flash drive deals let you reup on memory - Mashable",
-      "description": "Cyber Monday is your best shot to score discounts on portable SSDs, hard drives, and microSD Express cards for the Switch 2.",
-      "url": "https://mashable.com/tech/cyber-monday-best-ssd-deals-2026",
-      "urlToImage": "https://helios-i.mashable.com/imagery/articles/04l5IoxKrqUpMHCPGpoFDxc/hero-image.fill.size_1200x675.v1795936567.jpg",
-      "source": "Mashable",
-      "publishedAt": "2026-11-29T08:00:00Z"
+      "title": "Arc Raiders Gets Permanent PvE Mode in December Update After Overwhelming Community Demand - TechPowerUp",
+      "description": "Embark Studios recently completed its latest in-game test of a PvE mode for Arc Raiders, announcing afterward that it would be analyzing the data and making a decision about the potential implementation of a permanent PvE mode in November. Now, with but a nic…",
+      "url": "https://www.techpowerup.com/355331/arc-raiders-gets-permanent-pve-mode-in-december-update-after-overwhelming-community-demand",
+      "urlToImage": "https://www.techpowerup.com/img/I0YStLVWPONlES4X.jpg",
+      "source": "Techpowerup.com",
+      "publishedAt": "2026-11-30T19:12:09Z"
     },
     {
-      "title": "These Unnecessary Nintendo Switch 2 Accessories Are Worth Buying Yourself Before Black Friday Deals End - IGN",
-      "description": "Warning: You may not need these items, but you'll probably end up wanting them.",
-      "url": "https://www.ign.com/articles/unnecessary-nintendo-switch-2-accessory-deals-black-friday-2026",
-      "urlToImage": "https://assets-prd.ignimgs.com/2026/11/28/switch-2-accessories-1795845312542.png?width=1280&format=jpg&auto=webp&quality=80",
-      "source": "IGN",
-      "publishedAt": "2026-11-29T07:53:00Z"
+      "title": "Best Cyber Monday TV Deals 2026: LG, TCL From $140 - CNET",
+      "description": "Cyber Monday is here with 49 top TV deals starting at $140. Save big on LG OLEDs, TCL mini-LEDs and 98-inch 4K screens at Amazon, Best Buy and Walmart.",
+      "url": "https://www.cnet.com/deals/best-cyber-monday-tv-deals-2026/",
+      "urlToImage": "https://www.cnet.com/wp-content/uploads/sites/2/TV-Deals-1.png",
+      "source": "CNET",
+      "publishedAt": "2026-11-30T18:39:00Z"
     },
     {
-      "title": "Flight Attendants Say These 8 Travel Items Are Officially ‘Out’—Here’s What Passengers Are Using Instead - Travel + Leisure",
-      "description": "Flight attendants share the travel essentials they say passengers aren’t bringing on flights anymore, and what travelers should start bringing instead. Read on for their full list, including over-ear headphones, comfortable shoes, portable chargers, and more,…",
-      "url": "https://www.travelandleisure.com/travel-essentials-people-no-longer-take-on-planes-2026-flight-attendant-picks-12247360",
-      "urlToImage": "https://www.travelandleisure.com/thmb/hPwNX9mX9cFzchVy9dcQg2WaIO0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/tal-flight-attendants-share-the-tk-things-people-arent-bringing-on-flights-anymore-tout-cfb892d3fdf14d8a862887aa22f38dc1.jpg",
-      "source": "Travel+Leisure",
-      "publishedAt": "2026-11-29T04:00:00Z"
+      "title": "Hotels are taking a tip from cruise ships with an uncomfortable bed change — and it’s crowding up rooms - New York Post",
+      "description": "Turns out, the only thing worse than getting stuck with the top bunk is paying $400 a night for it.",
+      "url": "https://nypost.com/2026/11/30/lifestyle/hotels-are-bringing-bunk-beds-to-grown-up-getaways/",
+      "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/11/hotels-taking-tip-cruise-ships-150475757.jpg?quality=75&strip=all&w=1200",
+      "source": "New York Post",
+      "publishedAt": "2026-11-30T18:36:00Z"
     },
     {
-      "title": "This New Zelda T-Shirt at Walmart Actually Slaps and It's Just $10 - IGN",
-      "description": "This budget tee is an easy win for all Zelda fans. One shirt to Hy(rule) them all.",
-      "url": "https://www.ign.com/articles/this-new-zelda-t-shirt-at-walmart-actually-slaps",
-      "urlToImage": "https://assets-prd.ignimgs.com/2026/11/29/zelda-walmart-tee-10-dollar-blogroll-1795923988977.png?width=1280&format=jpg&auto=webp&quality=80",
-      "source": "IGN",
-      "publishedAt": "2026-11-29T03:49:00Z"
+      "title": "Gears Of War: E-Day Is Bringing Back Delta Squad & Wingman For Season 2, Here Are The Details - Pure Xbox",
+      "description": "Who loves you baby?!",
+      "url": "https://www.purexbox.com/news/2026/11/gears-of-war-e-day-is-bringing-back-delta-squad-and-wingman-for-season-2-here-are-the-details",
+      "urlToImage": "https://images.purexbox.com/99774666192ad/1280x720.jpg",
+      "source": "Pure Xbox",
+      "publishedAt": "2026-11-30T18:30:00Z"
     },
     {
-      "title": "Deal | RTX 5090 gaming laptop with 32GB of DDR5 RAM gets a $1,300 discount for a limited time - Notebookcheck",
-      "description": "The Lenovo Legion Pro 7i 16IAX10H, which comes equipped with the RTX 5090 and Intel Core Ultra 9 290HX Plus, is currently listed with a massive $1,300 discount on B&H. Thanks to the deal, you can score it for $3,999.99.",
-      "url": "https://www.notebookcheck.net/RTX-5090-gaming-laptop-with-32GB-of-DDR5-RAM-gets-a-1-300-discount-for-a-limited-time.1461011.0.html",
-      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Legion-Pro-7i-gaming-laptop-deal.jpg",
-      "source": "Notebookcheck.net",
-      "publishedAt": "2026-11-29T02:46:00Z"
+      "title": "Pokémon GO Clone Special Raid Day 2026 Guide and Schedule - Pokémon GO Hub",
+      "description": "Clone Pikachu, Clone Venusaur, Clone Charizard, and Clone Blastoise return to Pokémon GO on Saturday, December 19, 2026, for Clone Special Raid Day. These four Pokémon made their GO debut during the Pokémon Day celebration in February 2020. If you want all fo…",
+      "url": "https://pokemongohub.net/post/event/clone-special-raid-day-2026/",
+      "urlToImage": "https://pokemongohub.net/wp-content/uploads/2026/11/clone-pokemon-armored-mewtwo-day.jpg",
+      "source": "Pokemon GO Hub",
+      "publishedAt": "2026-11-30T18:03:48Z"
     },
     {
-      "title": "GTA 6 Money Glitch Lets Players Make $1.5 Million In 5 Minutes - Cosmic Book News",
-      "description": "A stash bag duplication money glitch is making GTA 6 players millions in minutes, and the barn farm it stacks with survived Rockstar's first patch.",
-      "url": "https://cosmicbook.news/gta-6-money-glitch",
-      "urlToImage": "https://cosmicbook.news/wp-content/uploads/2026/11/gta-6-money-glitch.webp",
-      "source": "Cosmic Book News",
-      "publishedAt": "2026-11-29T02:36:26Z"
-    },
-    {
-      "title": "Groupthink can be a good thing in browser tabs - The Washington Post",
-      "description": "The tab groups feature in a browser can bring order to the chaos of having dozens of pages opened in a browser window.",
-      "url": "https://www.washingtonpost.com/technology/2026/11/28/groupthink-can-be-good-thing-browser-tabs/",
-      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/B2BK2LI5QRGD7LZIIVOBD4QQOA.jpg&w=1440",
+      "title": "Autistic teens more likely to experience problematic video game use, study finds - The Washington Post",
+      "description": "The findings underscore the need to look beyond total screen time and consider how teens with autism are using screens, one researcher said.",
+      "url": "https://www.washingtonpost.com/health/2026/11/30/autistic-teens-more-likely-experience-problematic-video-game-use-study-finds/",
+      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fwapo%2FIWLVD65HMBVK6TZ3WXQBHGM5KQ.jpg&w=1200",
       "source": "The Washington Post",
-      "publishedAt": "2026-11-29T02:15:00Z"
+      "publishedAt": "2026-11-30T17:32:37Z"
     },
     {
-      "title": "7 Ford Mustangs That Are Used Performance Bargains Right Now - Jalopnik",
-      "description": "Some Mustangs that are currently used performance bargains include the 1985 SVO Coupe, 1969 Mustang, 2005 Mustang GT, and 2015 Mustang EcoBoost.",
-      "url": "https://www.jalopnik.com/2326629/ford-mustangs-that-are-used-performance-bargains/",
-      "urlToImage": "https://www.jalopnik.com/img/gallery/7-ford-mustangs-that-are-used-performance-bargains-right-now/l-intro-1795535216.jpg",
-      "source": "Jalopnik",
-      "publishedAt": "2026-11-29T00:25:00Z"
+      "title": "Government Malware Was Just Sitting on the Apple App Store for Months - 404 Media",
+      "description": "Researchers found what they call “UltraMob,” a piece of government malware, on the Apple App Store. It could turn on a phone’s mic, track its location, and in some cases access WhatsApp chats.",
+      "url": "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/",
+      "urlToImage": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/11/VIENNA_POLICE_VIENNA_26331516295218.jpg",
+      "source": "404media.co",
+      "publishedAt": "2026-11-30T17:31:49Z"
+    },
+    {
+      "title": "Google stock jumps amid plan to make Search a 'personal knowledge agent' - Yahoo Finance",
+      "description": "Google stock was outpacing the rest of the \"Magnificent Seven\" on Monday as tech stocks rebounded.",
+      "url": "https://finance.yahoo.com/technology/article/google-stock-jumps-amid-plan-to-make-search-a-personal-knowledge-agent-171646969.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/694b22fd6143d97a487d62cec7e9443262dbe016b8bed97ac8d6328866c25ac8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2026-02%2F7d1dc3b0-04f4-11f1-9e5f-b68436c087d7",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-11-30T17:16:46Z"
+    },
+    {
+      "title": "Google backtracks on controversial AI training policy - TechCrunch",
+      "description": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "urlToImage": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+      "source": "TechCrunch",
+      "publishedAt": "2026-11-30T16:44:41Z"
+    },
+    {
+      "title": "‘The Odyssey’ Was Not a One-Off; Best Buy Putting 4K UHD Discs Back on Store Shelves - Media Play News",
+      "description": "Three years after taking movie discs off store shelves, Best Buy is selling 4K Ultra HD Blu-rays again in a move back into physical media that started with Christopher Nolan’s The Odyssey. CEO Jason Bonfig confirmed the move during the consumer electronics ch…",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "urlToImage": "https://cdn.mediaplaynews.com/wp-content/uploads/2025/11/best-buy-storefront.jpg",
+      "source": "Media Play News",
+      "publishedAt": "2026-11-30T16:38:06Z"
+    },
+    {
+      "title": "The Elder Scrolls 6 Officially Gets New Update From Bethesda - Polygon.com",
+      "description": "Todd Howard just delivered some significant news on The Elder Scrolls 6: Sentinel, which fans will be happy to hear.",
+      "url": "https://www.polygon.com/elder-scrolls-6-sentinel-update-todd-howard/",
+      "urlToImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/elder-scrolls-online-skyrim-update-2.jpg?w=1600&h=900&fit=crop",
+      "source": "Polygon",
+      "publishedAt": "2026-11-30T16:21:31Z"
     }
   ]
 }
