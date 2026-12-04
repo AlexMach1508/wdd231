@@ -1,159 +1,167 @@
 {
-  "updatedAt": "2026-12-03T06:58:30.286Z",
+  "updatedAt": "2026-12-04T14:40:30.001Z",
   "country": "us",
   "category": "entertainment",
   "articles": [
     {
-      "title": "Sir Michael Caine, star of Batman films and The Italian Job, dies aged 93 - BBC",
-      "description": "The Oscar-winning actor had a career spanning nearly 70 years, and appeared in more than 100 films.",
-      "url": "https://www.bbc.com/news/live/cq99erdvv2v4t",
-      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e0c3/live/2f9cb990-ede5-11f1-87c7-c56cb315a556.jpg",
+      "title": "The 100 Best Songs of 2026 - Rolling Stone",
+      "description": "The Best Songs of 2026: Karol G, Bruce Springsteen, Tinashe and more",
+      "url": "http://www.rollingstone.com/music/music-lists/best-songs-of-2026-1235657548/",
+      "urlToImage": "https://www.rollingstone.com/wp-content/uploads/2026/11/Best-Songs_FINAL.jpg?w=1600&h=900&crop=1",
+      "source": "Rolling Stone",
+      "publishedAt": "2026-12-03T14:00:04Z"
+    },
+    {
+      "title": "Zendaya on ‘Dune: Part 3,’ Married Life, Teasing-As-Love-Language, and (Much) More - Vogue",
+      "description": "See inside Vogue’s cover story on Zendaya for the Winter 2027 issue.",
+      "url": "https://www.vogue.com/article/zendaya-winter-cover-2027-interview",
+      "urlToImage": "https://assets.vogue.com/photos/6aff572f857699c827b666b3/16:9/w_1280,c_limit/VO1226_Cover_logo.jpg",
+      "source": "Vogue",
+      "publishedAt": "2026-12-03T13:00:00Z"
+    },
+    {
+      "title": "Blueface Arrested for Alleged Domestic Violence in Beverly Hills - Rolling Stone",
+      "description": "The rapper Blueface was arrested on suspicion of domestic violence at the Waldorf Astoria hotel in Beverly Hills on Wednesday.",
+      "url": "http://www.rollingstone.com/music/music-news/blueface-arrested-domestic-violence-beverly-hills-1235668866/",
+      "urlToImage": "https://www.rollingstone.com/wp-content/uploads/2026/12/blueface-arrest.jpg?w=1600&h=900&crop=1",
+      "source": "Rolling Stone",
+      "publishedAt": "2026-12-03T11:38:16Z"
+    },
+    {
+      "title": "‘Days of Our Lives’ star Larry Poindexter’s cause of death revealed after being hit by car - Page Six",
+      "description": "The actor was struck on his way to pick up food in Studio City, California, on Nov. 13, passing away five days later while awaiting surgery.",
+      "url": "https://pagesix.com/2026/12/03/celebrity-news/days-of-our-lives-star-larry-poindexters-cause-of-death-revealed-after-being-hit-by-car/",
+      "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/11/Untitled-3-copy-44.jpg?quality=75&strip=all&w=1200",
+      "source": "Page Six",
+      "publishedAt": "2026-12-03T11:33:00Z"
+    },
+    {
+      "title": "Vin Diesel Pens Heartfelt Tribute to Michael Caine: ‘You Called Me Your Son’ and ‘You Treated Me Like One’ - Variety",
+      "description": "Vin Diesel has written an emotional tribute to Michael Caine, referring to him as the 'man who called me son'",
+      "url": "https://variety.com/2026/film/global/vin-diesel-michael-caine-tribute-death-1236964069/",
+      "urlToImage": "https://variety.com/wp-content/uploads/2026/12/GettyImages-493358676.jpg?w=1000&h=563&crop=1",
+      "source": "Variety",
+      "publishedAt": "2026-12-03T10:46:00Z"
+    },
+    {
+      "title": "Tributes paid to Hawaii Five-0 actor Chi McBride after his death aged 65 - BBC",
+      "description": "Pushing Daisies creator Bryan Fuller describes him as the \"epitome of professionalism and comedic genius\".",
+      "url": "https://www.bbc.com/news/articles/cr3wgzeq9pzeo",
+      "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/0970/live/ae5f10a0-eef5-11f1-bfc2-e5f6281f8821.jpg",
       "source": "BBC News",
-      "publishedAt": "2026-12-02T04:31:40Z"
+      "publishedAt": "2026-12-03T10:08:54Z"
     },
     {
-      "title": "Brittany Snow Once Filmed a Sex Scene With an Actor Who ‘Didn’t Believe in Deodorant’: It Was So ‘Challenging’ the ‘Wardrobe Department Had to Get Involved’ - Variety",
-      "description": "“Hunting Wives” star Brittany Snow recently revealed she once filmed a sex scene with a male actor who “did not believe in deodorant.”",
-      "url": "https://variety.com/2026/tv/news/brittany-snow-sex-scene-actor-deodorant-1236962899/",
-      "urlToImage": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2245094745.jpg?w=1000&h=563&crop=1",
+      "title": "Three Globe arts staffers debate ‘Pride and Prejudice’ adaptations - The Boston Globe",
+      "description": "As Netflix releases its new miniseries, starring Emma Corrin and Jack Lowden, a team of experts discusses the ongoing fervor for Jane Austen.",
+      "url": "https://www.bostonglobe.com/2026/12/03/arts/pride-and-prejudice-adaptations/",
+      "urlToImage": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/4MEJWGOI4FHTNKS4EG4N6DLBQY.jpg?auth=aa6e0df049517aafdf619c438dca89e5ce809180df85af3c7da5e0b3b637b9ac&width=1440",
+      "source": "The Boston Globe",
+      "publishedAt": "2026-12-03T08:01:46Z"
+    },
+    {
+      "title": "Zendaya and Timothée Chalamet Take the ‘Dune’ Stillsuit to Opposite Extremes - Vogue",
+      "description": "In custom Jean Paul Gaultier and baby pink Gucci, the “Dune: Part Three” stars offered two wildly different interpretations of the franchise’s futuristic utility wear.",
+      "url": "https://www.vogue.com/article/zendaya-and-timothee-chalamet-dune-stillsuit-la-premiere-2026-12-3",
+      "urlToImage": "https://assets.vogue.com/photos/6b111b6fede3fa8191a42b63/16:9/w_1280,c_limit/2307396781",
+      "source": "Vogue",
+      "publishedAt": "2026-12-03T07:38:05Z"
+    },
+    {
+      "title": "Not Emerald-Cut, Not Oval: Elle Fanning's Engagement Ring Will Be a Major 2027 Trend - Who What Wear",
+      "description": "Chic.",
+      "url": "https://www.whowhatwear.com/living/wedding/elle-fanning-engagement-ring-shape",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/TLFFScCxUrPXb6syoLBfdn-1800-80.jpg",
+      "source": "Who What Wear",
+      "publishedAt": "2026-12-03T07:12:30Z"
+    },
+    {
+      "title": "‘Dune 3’ First Reactions: Denis Villeneuve Delivers ‘Show-Stopping Spectacle’; Timothée Chalamet and Zendaya are ‘Oscar-Worthy’ While Robert Pattinson ‘Steals the Show’ - Variety",
+      "description": "'Dune: Part Three' is earning rave first reactions from members of the film press, who are blown away by Denis Villeneuve's trilogy ender.",
+      "url": "https://variety.com/2026/film/news/dune-3-first-reactions-chalamet-zendaya-villeneuve-1236961067/",
+      "urlToImage": "https://variety.com/wp-content/uploads/2026/11/Dune-Part-Three-Timothee-Chalamet.webp?w=1000&h=563&crop=1",
       "source": "Variety",
-      "publishedAt": "2026-12-02T03:42:00Z"
+      "publishedAt": "2026-12-03T06:03:00Z"
     },
     {
-      "title": "Ireland Baldwin gives birth to baby No. 2 with boyfriend RAC - Page Six",
-      "description": "The couple, who started dating in 2021, are also the parents of 3-year-old daughter Holland. Baldwin announced her pregnancy news in May.",
-      "url": "https://pagesix.com/2026/12/01/parents/ireland-baldwin-gives-birth-to-baby-no-2-with-boyfriend-rac/",
-      "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/08/150651101.jpg?quality=75&strip=all&w=1200",
-      "source": "Page Six",
-      "publishedAt": "2026-12-02T02:59:00Z"
-    },
-    {
-      "title": "‘Star Wars: Starfighter’ Trailer Becomes Most Viewed Lucasfilm Trailer of All Time (Exclusive) - The Hollywood Reporter",
-      "description": "Shawn Levy is directing the movie that stars Ryan Gosling as the galaxy's most wanted space pilot.",
-      "url": "http://www.hollywoodreporter.com/movies/movie-news/star-wars-starfighter-trailer-ryan-gosling-1236766648/",
-      "urlToImage": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Starfighter.jpg?crop=6px%2C0px%2C2821px%2C1581px&resize=1440%2C810",
-      "source": "Hollywood Reporter",
-      "publishedAt": "2026-12-01T23:38:19Z"
-    },
-    {
-      "title": "‘Baywatch’ alum Nicole Eggert, 54, joins OnlyFans — after co-star Erika Eleniak revealed $1M payday - Page Six",
-      "description": "The actress’ latest career move comes amid her ongoing battle with breast cancer.",
-      "url": "https://pagesix.com/2026/12/01/celebrity-news/baywatch-star-nicole-eggert-joins-onlyfans-after-co-star-erika-eleniaks-reported-1m-payday/",
-      "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/150618502.jpg?quality=75&strip=all&w=1200",
-      "source": "Page Six",
-      "publishedAt": "2026-12-01T23:07:00Z"
-    },
-    {
-      "title": "Sydney Sweeney stuns in red lace and bridal veil for sultry holiday lingerie shoot - Fox News",
-      "description": "Sydney Sweeney poses in red lace lingerie and a sheer bridal veil for her new SYRN holiday shoot while expanding her Hollywood empire with new projects.",
-      "url": "https://www.foxnews.com/entertainment/sydney-sweeney-stuns-red-lace-bridal-veil-sultry-holiday-lingerie-shoot",
-      "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/02/sydney-sweeney-26.jpg",
-      "source": "Fox News",
-      "publishedAt": "2026-12-01T22:45:29Z"
-    },
-    {
-      "title": "Golden Globe Winner, 30, Shocks Red Carpet in Completely Sheer Dress - The Daily Beast",
-      "description": "The actor, who played Princess Diana in “The Crown,” wore white underwear that became a focal point of the look.",
-      "url": "https://www.thedailybeast.com/pride-prejudice-star-emma-corrin-shocks-in-sheer-dress-at-premiere",
-      "urlToImage": "https://media.thedailybeast.com/resizer/v2/B3NG4VHZZZEFDDNR7TQAVGIJWY.JPG?auth=99f3d6725a99484877e1636837c6d0ca73102560b09bf03a97f47a51d0e6fab9&width=1200&height=630&focal=448%2C252",
-      "source": "Daily Beast",
-      "publishedAt": "2026-12-01T22:27:18Z"
-    },
-    {
-      "title": "Tyler Perry Sexual Assault Lawsuits Resolved as Court Battle Ends - The Hollywood Reporter",
-      "description": "Derek Dixon and Mario Rodriguez had accused the entertainment mogul of leveraging his power in Hollywood to assault aspiring male actors in his orbit. Perry has denied the allegations.",
-      "url": "http://www.hollywoodreporter.com/news/general-news/tyler-perry-sexual-assault-lawsuits-resolved-1236766506/",
-      "urlToImage": "https://www.hollywoodreporter.com/wp-content/uploads/2026/06/Tyler-Perry.jpg?crop=0px%2C0px%2C2056px%2C1150px&resize=1440%2C810",
-      "source": "Hollywood Reporter",
-      "publishedAt": "2026-12-01T22:12:54Z"
-    },
-    {
-      "title": "Orange County officials vote to strip John Wayne's name from airport over actor's racist comments - PBS",
-      "description": "The push to oust Wayne from the airport's name centered around his statements against Black people, Native Americans and the LGBTQ+ community in a 1971 Playboy magazine interview.",
-      "url": "https://www.pbs.org/newshour/nation/orange-county-officials-vote-to-strip-john-waynes-name-from-airport-over-actors-racist-comments",
-      "urlToImage": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2022-01-18T000000Z_472753308_RC2V1S99AXY4_RTRMADP_3_USA-AVIATION-COMMUNICATION-1024x683.jpg",
-      "source": "PBS",
-      "publishedAt": "2026-12-01T21:55:06Z"
-    },
-    {
-      "title": "Jennifer Lopez on ‘The JLo Show’ and Being Cheeky About Her Personal Life: “We Have to Be Able to Joke About It” - The Hollywood Reporter",
-      "description": "The actress and singer recently released her television special, which captures the final night of her most recent Las Vegas residency.",
-      "url": "http://www.hollywoodreporter.com/tv/tv-features/jennifer-lopez-the-jlo-show-online-hate-interview-1236764081/",
-      "urlToImage": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/JLoMGVegs-3-27-26-AP8b-H-2026.jpg?w=1296&h=730&crop=1",
-      "source": "Hollywood Reporter",
-      "publishedAt": "2026-12-01T21:08:26Z"
-    },
-    {
-      "title": "‘South Park’ Returning to HBO Max With All 29 Seasons Streaming - Variety",
-      "description": "All 29 seasons of \"South Park\" -- plus all made-for-streaming movies and additional content -- will be available to stream co-exclusively on HBO Max and Paramount+ in the U.S. starting Wednesday, Dec. 2.",
-      "url": "https://variety.com/2026/tv/news/south-park-streaming-hbo-max-all-seasons-1236962473/",
-      "urlToImage": "https://variety.com/wp-content/uploads/2026/12/South-Park.png?w=949&h=563&crop=1",
+      "title": "‘Dune: Part Three’ World Premiere Photos: Zendaya, Timothée Chalamet, Florence Pugh and More Stun and Bid Franchise Goodbye - Variety",
+      "description": "See photos of Zendaya, Timothée Chalamet, Florence Pugh and more at the 'Dune: Part Three' world premiere.",
+      "url": "https://variety.com/gallery/dune-three-premiere-photos-zendaya-timothee-chalamet/",
+      "urlToImage": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2307959942.jpg?crop=0px%2C344px%2C4000px%2C2250px&resize=1000%2C563",
       "source": "Variety",
-      "publishedAt": "2026-12-01T21:08:00Z"
+      "publishedAt": "2026-12-03T03:04:00Z"
     },
     {
-      "title": "Richard Drummie Dies: Go West Co-Founder & Co-Writer Of ’80s Hit ‘King Of Wishful Thinking’ Was 67 - Deadline",
-      "description": "Richard Drummie, half of the hit-making MTV-era duo Go West and co-writer of the hit “King of Wishful Thinking,” died Sunday, November 29. He was 67.",
-      "url": "http://deadline.com/2026/12/richard-drummie-dead-go-west-1237237526/",
-      "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-3.01.10-PM.png?w=919",
+      "title": "Your Love Horoscope Is Here For Thursday, December 3: Give Everyone A Little Extra Grace Today - YourTango",
+      "description": "Your zodiac sign's daily love horoscope is here for December 3, 2026. See how Thursday's astrology affects your love life.",
+      "url": "https://www.yourtango.com/zodiac/love-horoscope-thursday-december-3-2026",
+      "urlToImage": "https://www.yourtango.com/sites/default/files/image_blog/2026-12/daily-love-horoscopes-thursday-december-3-2026.png",
+      "source": "YourTango",
+      "publishedAt": "2026-12-03T02:07:02Z"
+    },
+    {
+      "title": "‘Scrubs’ Hits 200 Episodes With a Touching Tribute to a Former Colleague - The Hollywood Reporter",
+      "description": "Star and executive producer Zach Braff discusses the \"very meta\" memorial to the late Sam Lloyd's character, hospital lawyer Ted.",
+      "url": "http://www.hollywoodreporter.com/tv/tv-features/scrubs-200th-episode-zach-braff-sam-lloyd-1236767677/",
+      "urlToImage": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/183910_0703.jpg?w=1296&h=729&crop=1",
+      "source": "Hollywood Reporter",
+      "publishedAt": "2026-12-03T01:30:26Z"
+    },
+    {
+      "title": "Rob Reiner’s son Nick plans to sue psychiatrist in death of parents he is charged with killing - AP News",
+      "description": "Nick Reiner, son of director Rob Reiner, plans to sue his psychiatrist, alleging misconduct led to his parents' deaths. A court filing claims the psychiatrist failed Nick and his parents during a critical time. Rob Reiner and his wife, Michele Singer Reiner, …",
+      "url": "https://apnews.com/article/rob-reiner-nick-reiner-psychiatrist-31d9d5738d9948a83074ac8a3ad1da9b",
+      "urlToImage": "https://dims.apnews.com/dims4/default/2014150/2147483647/strip/true/crop/3692x2461+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F45%2Fe1%2F89ec1bd96f883ba5e86264690e09%2F32cc638b2c494062af32cd86616acfc8",
+      "source": "Associated Press",
+      "publishedAt": "2026-12-03T01:20:00Z"
+    },
+    {
+      "title": "Will Ospreay Vacates AEW World Title Due To Injury - Fightful",
+      "description": "Will Ospreay has relinquished the AEW World Championship.",
+      "url": "https://www.fightful.com/wrestling/will-ospreay-vacates-aew-world-title-due-to-injury/",
+      "urlToImage": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/02201807/HYk6PwuWEAAXGhs.jpeg?v=20261203011817",
+      "source": "Fightful",
+      "publishedAt": "2026-12-03T01:19:56Z"
+    },
+    {
+      "title": "Prince Harry and Meghan are denied special police protection - NBC News",
+      "description": "The British government has decided not to provide Prince Harry and Meghan with special police protection at this time, according to several media reports in the United Kingdom.",
+      "url": "https://www.nbcnews.com/world/united-kingdom/prince-harry-meghan-are-denied-special-police-protection-rcna612511",
+      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261202-harry-megan-ww-1548-5a0478.jpg",
+      "source": "NBC News",
+      "publishedAt": "2026-12-03T00:32:00Z"
+    },
+    {
+      "title": "Maceo Parker, legendary saxophonist with James Brown, P-Funk and Prince, dies at 83 - The Washington Post",
+      "description": "He was also a master of ceremonies for Brown, doing stand-up comedy before the star arrived onstage. At the boss’s request, he did impromptu Ray Charles imitations.",
+      "url": "https://www.washingtonpost.com/obituaries/2026/12/02/maceo-parker-legendary-saxophonist-with-james-brown-p-funk-prince-dies-83/",
+      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/ZTG3SGMW3OCEKYPDA7NIDX3SUI_size-normalized.jpg&w=1440",
+      "source": "The Washington Post",
+      "publishedAt": "2026-12-03T00:31:41Z"
+    },
+    {
+      "title": "Pedro Pascal Video Interview On 'Behemoth!,' Oscar Chances, 'Star Wars' & More - Deadline",
+      "description": "Watch an awards-season video interview with Pedro Pascal about 'Behemoth!,' his Oscar chances, 'The Mandlorian & Grogu' and more.",
+      "url": "https://deadline.com/video/pedro-pascal-video-interview-behemoth/",
+      "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/Pedro-Pascal_The-Actors-Side.jpg?w=1024",
       "source": "Deadline",
-      "publishedAt": "2026-12-01T20:59:00Z"
+      "publishedAt": "2026-12-03T00:20:00Z"
     },
     {
-      "title": "Dove Cameron Joins ‘The Hunting Wives’ Season 3 - Deadline",
-      "description": "Dove Cameron has joined the upcoming third season of Netflix's The Hunting Wives as a series regular opposite Malin Åkerman and Brittany Snow.",
-      "url": "http://deadline.com/2026/12/dove-cameron-the-hunting-wives-season-3-cast-1237237270/",
-      "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/DaveCameron.jpg?w=1024",
-      "source": "Deadline",
-      "publishedAt": "2026-12-01T20:55:00Z"
-    },
-    {
-      "title": "Bob Iger’s Notes on Joss Whedon’s ‘Avengers’ Script Revealed: Fewer Jokes, More Flirting - The Hollywood Reporter",
-      "description": "From too many Tony Stark jokes to wanting Natasha Romanoff to flirt, here's what the Disney boss thought of Whedon's first 'Avengers' draft.",
-      "url": "http://www.hollywoodreporter.com/movies/movie-news/marvel-avengers-script-notes-iger-joss-whedon-1236766218/",
-      "urlToImage": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/MCDAVEN_EC055-H-2026.jpg?w=1296&h=730&crop=1",
-      "source": "Hollywood Reporter",
-      "publishedAt": "2026-12-01T20:52:53Z"
-    },
-    {
-      "title": "Jermaine Haley died because of wrestling. WWE wants to pretend he didn’t exist - SB Nation",
-      "description": "RIP Jermaine Haley.",
-      "url": "https://www.sbnation.com/wrestling/1138047/jermaine-haley-bronson-reed-death-wwe",
-      "urlToImage": "https://platform.sbnation.com/wp-content/uploads/sites/2/2026/12/haley.jpg?quality=90&strip=all&crop=0,2.4814778645833,100,93.077370564282",
-      "source": "SB Nation",
-      "publishedAt": "2026-12-01T20:47:36Z"
-    },
-    {
-      "title": "Meg Ryan Sued by Former Personal Assistant Who Got in Bike Crash - Variety",
-      "description": "Meg Ryan has been sued by a former personal assistant who claimed disability discrimination after getting into a bike crash while running an errand.",
-      "url": "https://variety.com/2026/film/news/meg-ryan-personal-assistant-bike-crash-suit-1236962291/",
-      "urlToImage": "https://variety.com/wp-content/uploads/2024/08/Meg-Ryan-1.jpg?crop=0px%2C17px%2C2160px%2C1215px&resize=1000%2C563",
-      "source": "Variety",
-      "publishedAt": "2026-12-01T20:22:00Z"
-    },
-    {
-      "title": "Will You Watch the Sexy New ‘Pride and Prejudice’? - Cup of Jo",
-      "description": "The new Pride and Prejudice series premieres on Netflix this Thursday. I…",
-      "url": "https://cupofjo.com/2026/12/01/the-new-pride-and-prejudice-reveals-something-fascinating-about-sex/",
-      "urlToImage": "https://cupofjo.com/wp-content/uploads/2026/12/pride-and-prejudice-2026-featured-image.jpg",
-      "source": "Cupofjo.com",
-      "publishedAt": "2026-12-01T19:55:47Z"
-    },
-    {
-      "title": "Pink’s husband Carey Hart pictured without his wedding ring — hours after Raya dating app profile was exposed - Page Six",
-      "description": "The former freestyle motocross racer was seen departing a subway station in New York City on Tuesday.",
-      "url": "https://pagesix.com/2026/12/01/celebrity-news/pinks-husband-carey-hart-pictured-without-his-wedding-ring-hours-after-raya-dating-app-profile-was-exposed/",
-      "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/hart-copy.jpg?quality=75&strip=all&w=1200",
+      "title": "Jerry Hall, 70, makes glamorous return to the runway after more than 2 decades - Page Six",
+      "description": "The supermodel last walked in a fashion show during London Fashion Week in 2003.",
+      "url": "https://pagesix.com/2026/12/02/style/jerry-hall-makes-first-catwalk-appearance-in-23-years-at-chanel-show-in-rome/",
+      "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/150758611.jpg?quality=75&strip=all&w=1200",
       "source": "Page Six",
-      "publishedAt": "2026-12-01T19:16:00Z"
+      "publishedAt": "2026-12-02T23:39:00Z"
     },
     {
-      "title": "Princess Kate’s Show an Instant Hit With Critics After Meghan Was Savaged - Newsweek",
-      "description": "One Princess Kate documentary reviewer wrote 'THAT, Meghan, is how it’s done' while others praised Kate's lack of self pity.",
-      "url": "https://www.newsweek.com/princess-kates-show-an-instant-hit-with-critics-after-meghan-was-savaged-12781585",
-      "urlToImage": "https://assets.newsweek.com/wp-content/uploads/2026/12/Copy-of-32-Split-Screen-42.jpg?w=1200&crop=1",
-      "source": "Newsweek",
-      "publishedAt": "2026-12-01T19:11:00Z"
+      "title": "Taylor Swift and Mindy Kaling Reveal Their Leadership Lessons at THR’s Women in Entertainment Event - The Hollywood Reporter",
+      "description": "Greta Gerwig, Mary Beth Barone, Maitreyi Ramakrishnan, Cara Delevingne and Inde Navarrette also took part in the breakfast gala, presented by founding sponsor Lifetime and title sponsor Lilly.",
+      "url": "http://www.hollywoodreporter.com/news/general-news/taylor-swift-mindy-kaling-women-in-entertainment-event-1236766145/",
+      "urlToImage": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/2307908194-H-2026.jpg?w=1296&h=730&crop=1",
+      "source": "Hollywood Reporter",
+      "publishedAt": "2026-12-02T22:23:03Z"
     }
   ]
 }
