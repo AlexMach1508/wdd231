@@ -1,151 +1,127 @@
 {
-  "updatedAt": "2026-12-07T19:03:08.610Z",
+  "updatedAt": "2026-12-08T18:06:40.341Z",
   "country": "us",
   "category": "general",
   "articles": [
     {
-      "title": "Sen. Chuck Schumer says he will not seek re-election in 2028 - NBC News",
-      "description": "Chuck Schumer, the Senate majority leader-designate, will not seek re-election in 2028, capping off more than a quarter century as a senator, he announced on Sunday.",
-      "url": "https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058",
-      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261206-Schumer-nd-f55226.jpg",
-      "source": "NBC News",
-      "publishedAt": "2026-12-06T17:41:57Z"
-    },
-    {
-      "title": "College Football Playoff bracket: Georgia, Utah, Notre Dame, Wake Forest earn byes with BYU home over Indiana - CBS Sports",
-      "description": "The 12 teams that will compete in the 2026-27 College Football Playoff have officially been decided",
-      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-matchups-2026-2027/",
-      "urlToImage": "https://sportshub.cbsistatic.com/i/r/2026/12/06/794e46a2-5ace-4d39-8e61-fab62770ad5a/thumbnail/1200x675/f0068fa47610bec596b0a7ef0a3a18c6/cfp-final-bracket-2026-27.jpg",
-      "source": "CBS Sports",
-      "publishedAt": "2026-12-06T17:30:00Z"
-    },
-    {
-      "title": "Box Office: ‘Hunger Games: Sunrise on the Reaping’ Remains No. 1 as ‘Violent Night 2’ Fizzles With $7.5 Million Debut - Variety",
-      "description": "\"Hunger Games: Sunrise on the Reaping\" towered over \"Violent Night 2,\" this weekend's only major new release.",
-      "url": "https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-rules-violent-night-struggles-1236967044/",
-      "urlToImage": "https://variety.com/wp-content/uploads/2026/11/MCDHUGA_LG103_3bb4fe.jpg?w=1000&h=563&crop=1",
-      "source": "Variety",
-      "publishedAt": "2026-12-06T16:21:00Z"
-    },
-    {
-      "title": "StanChart suffers digital outage while upgrading security systems - Financial Times",
-      "description": "Bank suspended internet and mobile banking in countries across Asia and Africa",
-      "url": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6\\\\u003d1",
-      "urlToImage": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2a20b44b-d7ed-4868-858c-ecb861412a62.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
-      "source": "Financial Times",
-      "publishedAt": "2026-12-06T15:39:40Z"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang 'certainly didn't tell us the whole truth,' GOP Rep. Moolenaar says - ABC News - Breaking News, Latest News and Videos",
-      "description": null,
-      "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-us-truth-gop-rep/story?id\\\\u003d138701448",
-      "urlToImage": null,
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-06T15:18:52Z"
-    },
-    {
-      "title": "Israeli strike kills Hamas military chief in Gaza - NPR",
-      "description": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-      "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x3780+0+327/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2b%2F2e%2Fd92930f34e16bc136ee849a9e837%2Fimg-1180.JPG",
-      "source": "NPR",
-      "publishedAt": "2026-12-06T14:55:35Z"
-    },
-    {
-      "title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack - AP News",
-      "description": "Pakistan accused India’s spy agency of orchestrating an attack on the Reko Diq copper and gold project in southwestern Pakistan, where militants killed eight hostages, including an Australian and two South Africans. Interior Minister Mohsin Naqvi said Sunday …",
-      "url": "https://apnews.com/article/pakistan-canadian-mining-suspended-operations-hostages-balochistan-393310f09bc2832fe97034adbdd437a1",
-      "urlToImage": "https://dims.apnews.com/dims4/default/986f49f/2147483647/strip/true/crop/3547x2364+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F9a%2F7f%2F1cfc5b3fc8c475f84d9b0e3b7f09%2Fa61cc2d4f81d4e778f329a506ef7d6d1",
-      "source": "Associated Press",
-      "publishedAt": "2026-12-06T14:12:00Z"
-    },
-    {
-      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market - CNBC",
-      "description": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
-      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/107352730-1703868801733-gettyimages-1892494355-lastday145845_j5gyl9sr.jpeg?v=1730998929&w=1920&h=1080",
-      "source": "CNBC",
-      "publishedAt": "2026-12-06T14:05:22Z"
-    },
-    {
-      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux - The Verge",
-      "description": "The Framework Laptop 12 remains a great laptop for kids or as a secondary Linux computer. But it has less power and polish than a MacBook Neo and costs more.",
-      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
-      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268894_Framework_Laptop_12_2026_Fedora_Linux_ADiBenedetto_0026.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "source": "The Verge",
-      "publishedAt": "2026-12-06T14:00:00Z"
-    },
-    {
-      "title": "Surfer dies in suspected shark attack in southeastern Australia, officials say - CBS News",
-      "description": "A surfer has been killed in a suspected shark attack on a beach in southeastern Australia.",
-      "url": "https://www.cbsnews.com/news/surfer-dies-suspected-shark-attack-southeastern-australia-officials/",
-      "urlToImage": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/06/c4f0647e-13db-4523-a4d3-b7d4b6051d24/thumbnail/1200x630/c21dac974f629e3cf5b5dff3b75d4f49/ap26136355980595.jpg",
-      "source": "CBS News",
-      "publishedAt": "2026-12-06T13:36:00Z"
-    },
-    {
-      "title": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola - Al Jazeera",
-      "description": "WHO chief says two drivers transporting supplies for the Ebola outbreak were killed in armed attack.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola",
-      "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b154c8ac8-1796557962.jpg?resize=1920%2C1440",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-06T13:11:14Z"
-    },
-    {
-      "title": "People injured, buildings destroyed after Siloam Springs tornado - khbs",
-      "description": "A confirmed tornado hit Siloam Springs from 12:25 a.m. to 12:32 a.m. Sunday.",
-      "url": "https://www.4029tv.com/article/tornado-confirmed-in-benton-county/74621972",
-      "urlToImage": "https://kubrick.htvapps.com/vidthumb/e2caa960-a70b-4730-9bab-51b2f459c82f/0ed997ac-be6e-4e15-bd2e-a222272d93c9.jpg?crop=1.00xw%3A1.00xh%3B0%2C0&resize=1200%3A*",
-      "source": "4029tv",
-      "publishedAt": "2026-12-06T13:00:55Z"
-    },
-    {
-      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive - Ars Technica",
-      "description": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
-      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
-      "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg",
+      "title": "Crusader Kings 3 director admits undisclosed AI use led to low-quality writing - Ars Technica",
+      "description": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg",
       "source": "Ars Technica",
-      "publishedAt": "2026-12-06T12:15:42Z"
+      "publishedAt": "2026-12-07T17:52:54Z"
     },
     {
-      "title": "Anti-aging trend has wealthy elites ‘washing’ their blood, but doctors warn of limits - Fox News",
-      "description": "A therapeutic plasma exchange promises to flush toxins, cholesterol and inflammation from the blood, but the treatment can cost up to $10,000.",
-      "url": "https://www.foxnews.com/health/anti-aging-trend-wealthy-elites-washing-blood-doctors-warn-limits",
-      "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Carly_Female_TPE_Century-City-_6_.jpg",
-      "source": "Fox News",
-      "publishedAt": "2026-12-06T12:00:01Z"
+      "title": "Chargers fire OC Mike McDaniel after failed pairing with Jim Harbaugh, Justin Herbert - Yahoo Sports",
+      "description": "Mike McDaniel was in his first season as the Chargers' OC after being fired as the Dolphins' head coach.",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/chargers-fire-oc-mike-mcdaniel-after-failed-pairing-with-jim-harbaugh-justin-herbert-170947913.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/ee0c77b7331ab99739340a44b46daa331656827d04434c3c08fbc84000a04c6a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-10%2Fe11b6efc-ce64-4b5b-927d-9f0cd69c99aa",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-07T17:33:33Z"
     },
     {
-      "title": "Warren Buffett Died at Age 96. Here Are 5 of the Oracle of Omaha's Best Investments at Berkshire Hathaway. - Yahoo Finance",
-      "description": "The investing world sadly lost its biggest icon when Warren Buffett passed away on Dec. 1.",
-      "url": "https://www.fool.com/investing/2026/12/06/warren-buffett-died-at-age-96-here-are-5-of-the-oracle-of-omaha-s-best-investments-at-berkshire-hathaway/",
-      "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F67f72479bc66daf2dc15e84678b3690a25ba3e49-3000x2000.jpg&w=1200&op=resize",
-      "source": "Motley Fool",
-      "publishedAt": "2026-12-06T11:20:02Z"
+      "title": "White House uses $300m in settlement funds for Trump's DC projects, reports say - BBC",
+      "description": "The White House says the funding strategy was 'thoroughly vetted' by the justice department but some experts are questioning it.",
+      "url": "https://www.bbc.com/news/articles/cwj05vd72g18o",
+      "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/e5a6/live/efe7a040-f261-11f1-96a0-edd3735fea89.jpg",
+      "source": "BBC News",
+      "publishedAt": "2026-12-07T17:20:25Z"
     },
     {
-      "title": "Weekend Political News: Bolton Sentencing, Nvidia Scrutiny and Congress Spending Battles - NVIDIA (NASDAQ - Benzinga",
-      "description": "Weekend political headlines cover John Bolton's sentencing, Nvidia scrutiny and growing national security concerns.",
-      "url": "https://www.benzinga.com/news/politics/26/12/63901448/weekend-political-news-bolton-nvidia-congress-spending",
-      "urlToImage": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/06/Former-President-Donald-J--Trump-Arrives.jpg",
-      "source": "Benzinga",
-      "publishedAt": "2026-12-06T10:00:10Z"
+      "title": "Legal weddings will be held at Stonehenge for the first time next year - The Washington Post",
+      "description": "The 5,000-year-old site has been a backdrop to symbolic ceremonies, but they weren’t legally binding.",
+      "url": "https://www.washingtonpost.com/travel/2026/12/07/stonehenge-will-host-legal-weddings-next-year-first-time/",
+      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2FRGCV245PQP2DBOP5W32LVXU7QA_size-normalized.JPG&w=1200",
+      "source": "The Washington Post",
+      "publishedAt": "2026-12-07T17:05:56Z"
     },
     {
-      "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance - NPR",
-      "description": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life.",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
-      "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4800x2700+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F58%2F74%2F385be902476b8930ae80eccbb4f2%2Fhbarczyk-npr-exisis-final.jpg",
-      "source": "NPR",
-      "publishedAt": "2026-12-06T10:00:00Z"
+      "title": "Nintendo Reveals Its Holiday Deals On Switch 2 Games And Hardware - Kotaku",
+      "description": "Spend enough money at some Nintendo store locations and you'll even get a free gift, too",
+      "url": "https://kotaku.com/nintendo-reveals-its-holiday-deals-on-switch-games-and-hardware-2001005541",
+      "urlToImage": "https://kotaku.com/app/uploads/2026/12/mariooooo.jpg",
+      "source": "Kotaku",
+      "publishedAt": "2026-12-07T16:00:50Z"
     },
     {
-      "title": "Jesse Eisenberg Says His Biggest Fear Is Turning Into the ‘Blowhard’ Co-Star He Once Worked With - IMDb",
-      "description": null,
-      "url": "https://www.imdb.com/news/ni66142530/?ref_\\\\u003dnmnw_art_perm",
-      "urlToImage": null,
+      "title": "Tesla and SpaceX call off merger talks after failing to agree to terms - AP News",
+      "description": "Tesla says it is abandoning plans for a merger with SpaceX because the two companies could not agree on a deal. According to a corporate filing, the companies owned by Elon Musk had been working on a plan for what would have been the biggest corporate tie-up …",
+      "url": "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf9428",
+      "urlToImage": "https://dims.apnews.com/dims4/default/17a2779/2147483647/strip/true/crop/3735x2490+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F80%2F50%2F1a55101c4f7d58ec44cc23c15093%2Fe47401035d404351a5f90d0c12ca878c",
+      "source": "Associated Press",
+      "publishedAt": "2026-12-07T15:58:00Z"
+    },
+    {
+      "title": "Kelly Ripa & Mark Consuelos Announce Son Michael Got Married to Longtime Love Named Anjali - IMDb",
+      "description": "IMDb, the world's most popular and authoritative source for movie, TV and celebrity content.",
+      "url": "https://www.imdb.com/news/ni66144152/",
+      "urlToImage": "https://m.media-amazon.com/images/G/01/imdb/images/social/imdb_logo.png",
       "source": "IMDb",
-      "publishedAt": "2026-12-06T08:48:18Z"
+      "publishedAt": "2026-12-07T15:39:32Z"
+    },
+    {
+      "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing - NPR",
+      "description": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
+      "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+      "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5970x3358+0+311/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4f%2F80%2F63e8a293488693c46bb06f0f2fee%2Fgettyimages-2303174284.jpg",
+      "source": "NPR",
+      "publishedAt": "2026-12-07T15:38:13Z"
+    },
+    {
+      "title": "What Can We Learn From the Absurdity of Boltzmann Brains? - Quanta Magazine",
+      "description": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick.",
+      "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+      "urlToImage": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Qualia_BoltzmannBrains-crOlgaKhaletskaya-Social.jpg",
+      "source": "Quanta Magazine",
+      "publishedAt": "2026-12-07T15:33:33Z"
+    },
+    {
+      "title": "Mindy Kaling Reveals She’s Taking a GLP-1 Medication for Weight Loss - TODAY.com",
+      "description": "Actor Mindy Kaling, 47, reveals she is taking GLP-1s to support weight management",
+      "url": "https://www.today.com/health/news/mindy-kaling-glp-1-medication-weight-loss-exclusive-rcna612804",
+      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/rockcms/2026-12/mindy-kaling-glp-1-weight-loss-f53f7e.jpg",
+      "source": "TODAY",
+      "publishedAt": "2026-12-07T15:12:41Z"
+    },
+    {
+      "title": "A love letter to arcades: How I helped make Arcade Dreams - Ars Technica",
+      "description": "Arcade Dreams explores arcade history, from early mechanical amusements to modern games.",
+      "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
+      "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ArcadeDreamslead-1152x648.png",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-07T14:37:31Z"
+    },
+    {
+      "title": "Devastation from a strong tornado that tore through a small city in Arkansas, in photos - AP News",
+      "description": "SILOAM (AP) — A strong tornado whipped through a small city in northwestern Arkansas early Sunday, tearing apart buildings, knocking down power lines and leaving more than two dozen people injured.",
+      "url": "https://apnews.com/photo-gallery/devastation-strong-tornado-that-tore-through-small-city-arkansas-photos-ac17e30e1add4096a4131cacbf4dbf7f",
+      "urlToImage": "https://dims.apnews.com/dims4/default/46fc914/2147483647/strip/true/crop/7599x5066+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F7e%2Fe2%2F9ce08885f4321a50e225517802cb%2Fc85c274aa4774591a8eb5b23bd5528b8",
+      "source": "Associated Press",
+      "publishedAt": "2026-12-07T14:23:00Z"
+    },
+    {
+      "title": "Supreme Court weighs whether parents can challenge Washington law intended to help transgender youth - AP News",
+      "description": "The Supreme Court is weighing whether a group of parents and organizations should be allowed to challenge a Washington state law intended to protect transgender youth. Arguments are scheduled for Monday in the case. Lower courts dismissed the lawsuit, finding…",
+      "url": "https://apnews.com/article/supreme-court-parental-rights-transgender-youth-washington-6595a6ea3bb7c83ca8a5cb999dc5f141",
+      "urlToImage": "https://dims.apnews.com/dims4/default/2e8f2eb/2147483647/strip/true/crop/6000x4000+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fc0%2F28%2F85f6d25277c2ef40fe3cd1c7e062%2F9bf0ed61b54a48fd9a441c5dcd2e57a8",
+      "source": "Associated Press",
+      "publishedAt": "2026-12-07T13:32:00Z"
+    },
+    {
+      "title": "2026 CFP betting preview: Strengths, faults for every team and early predictions - ESPN",
+      "description": "Breaking down the favorites and underdogs in the 12-team field, and two best bets before the first round kicks off.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50664820/college-football-playoff-betting-favorites-underdogs-bets",
+      "urlToImage": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756593_1296x729_16%2D9.jpg",
+      "source": "ESPN",
+      "publishedAt": "2026-12-07T11:46:00Z"
+    },
+    {
+      "title": "Shedeur Sanders: High stepping wasn’t predetermined, but hope it made my Dad smile - NBC Sports",
+      "description": "Browns quarterback Shedeur Sanders did a lot of positive things during Sunday's 27-10 win over the Bengals, including a 27-yard scramble up the right sideline in the second quarter.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/shedeur-sanders-high-stepping-wasnt-predetermined-but-hope-it-made-my-dad-smile",
+      "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/8f77093/2147483647/strip/true/crop/4831x2717+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4f%2F67%2Fa7d2ffdb424ba1c5258306c76773%2F2308591600.jpg",
+      "source": "NBCSports.com",
+      "publishedAt": "2026-12-07T11:35:36Z"
     }
   ]
 }
