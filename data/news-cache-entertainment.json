@@ -1,167 +1,159 @@
 {
-  "updatedAt": "2026-12-09T20:39:14.953Z",
+  "updatedAt": "2026-12-10T22:26:50.214Z",
   "country": "us",
   "category": "entertainment",
   "articles": [
     {
-      "title": "Star Wars and Magic: The Gathering Unite Fandoms with Upcoming Trading Card Game Set Collaboration - StarWars.com",
-      "description": "The highly-anticipated multi-year collaboration launches in 2027 with the first Magic: The Gathering Star Wars set.",
-      "url": "https://www.starwars.com/news/star-wars-magic-the-gathering",
-      "urlToImage": "https://lumiere-a.akamaihd.net/v1/images/star-wars-magic-the-gathering-announcement-feature_bcb6e427.jpeg?region=0%2C0%2C1600%2C900",
-      "source": "Star Wars",
-      "publishedAt": "2026-12-08T17:45:10Z"
+      "title": "All the books, movies and songs Barack Obama loved this year - The Washington Post",
+      "description": "The former president’s annual list includes “Kin” by Tayari Jones and “Cool Machine” by Colson Whitehead.",
+      "url": "https://www.washingtonpost.com/books/2026/12/09/all-books-movies-songs-barack-obama-loved-this-year/",
+      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/S42Y4QZCUVHRWE7LYU33XLNPWE_size-normalized.jpg&w=1440",
+      "source": "The Washington Post",
+      "publishedAt": "2026-12-09T20:08:54Z"
     },
     {
-      "title": "Frank Miller, creator of ‘Batman: The Dark Knight Returns’ and ‘Sin City,’ dies at 69 - NBC News",
-      "description": "Frank Miller, the mind behind some of the most influential comic books in pop culture history, has died, his family announced Tuesday.",
-      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/frank-miller-creator-batman-dark-knight-returns-sin-city-dies-69-rcna613522",
-      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261208-frank-miller-vl-1134a-fad57e.jpg",
-      "source": "NBC News",
-      "publishedAt": "2026-12-08T17:25:43Z"
+      "title": "Princess Diana's 'revenge dress' going up for auction: What to know - Good Morning America",
+      "description": "Princess Diana's iconic \"revenge dress\" was sold at auction this week for approximately $7.2 million, \"24 times its pre-sale high estimate,\" according to Sotheby's.",
+      "url": "https://www.goodmorningamerica.com/culture/story/princess-dianas-revenge-dress-auction-138762014",
+      "urlToImage": "https://i.abcnewsfe.com/a/181006cc-6d3b-4fb6-b353-ce2363cf118e/princess-diana-6-gty-jef-261007_1791400382825_2_16x9.jpg?w=992",
+      "source": "GMA",
+      "publishedAt": "2026-12-09T20:03:45Z"
     },
     {
-      "title": "‘Godzilla x Kong: Supernova’ Trailer: Godzilla Fights SpaceGodzilla as King Kong Turns Evil From Infection - Variety",
-      "description": "The “Godzilla x Kong: Supernova\" trailer reveals SpaceGodzilla, an infected King Kong and the return of Godzilla.",
-      "url": "https://variety.com/2026/film/news/godzilla-x-kong-supernova-trailer-spacegodzilla-king-kong-1236852243/",
-      "urlToImage": "https://variety.com/wp-content/uploads/2026/09/godzilla.jpg?w=1000&h=563&crop=1",
+      "title": "Jennifer Lopez makes rare comment on her twins’ feelings about Ben Affleck divorce - Page Six",
+      "description": "The “Let’s Get Loud” hitmaker, who split from Affleck in 2024, appeared on Michelle Obama and Craig Robinson’s “IMO” podcast Wednesday.",
+      "url": "https://pagesix.com/2026/12/09/parents/jennifer-lopez-makes-rare-comment-on-her-twins-feelings-about-ben-affleck-divorce/",
+      "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/jlo-2.jpg?quality=75&strip=all&w=1200",
+      "source": "Page Six",
+      "publishedAt": "2026-12-09T19:49:00Z"
+    },
+    {
+      "title": "‘Spaceballs: The New One’ Teaser & First-Look Photos: May The Farce Be With You Again - Deadline",
+      "description": "Watch the first teaser trailer and see the first-look photos for 'Spaceballs: The New One,' the long-awaited sequel to Mel Brooks' 1987 'Star Wars' parody.",
+      "url": "http://deadline.com/2026/12/spaceballs-the-new-one-trailer-photos-1237245837/",
+      "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/SPBL_2027_UT_01400_R.jpg?w=1024",
+      "source": "Deadline",
+      "publishedAt": "2026-12-09T19:14:00Z"
+    },
+    {
+      "title": "North Shore High School teacher, coach Mike Bishop killed by LIRR train while trying to cross tracks during morning run, MTA says - Newsday",
+      "description": "Mike Bishop crossed the tracks after a train had passed in the eastbound direction but was struck by a westbound train, the MTA said.",
+      "url": "https://www.newsday.com/long-island/transportation/lirr-fatal-glen-head-cdwcb03g",
+      "urlToImage": "https://cdn.newsday.com/ace/c:NTUwYjk5ZjAtNDdjZS00:YWRlNDA2Y2YtZWRmZS00/landscape/1280",
+      "source": "Newsday",
+      "publishedAt": "2026-12-09T18:21:58Z"
+    },
+    {
+      "title": "‘General Hospital’ Brings Back Scott Clifton To Reprise Role As Dillon Quartermaine - Deadline",
+      "description": "Scott Clifton is going home. He's set to reprise his role as Dillon Quartermaine on ABC's General Hospital, a role he first originated in 2003.",
+      "url": "http://deadline.com/2026/12/general-hospital-scott-clifton-returns-dillon-quartermaine-1237245120/",
+      "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2241279327.jpg?w=1024",
+      "source": "Deadline",
+      "publishedAt": "2026-12-09T18:00:00Z"
+    },
+    {
+      "title": "Taylor Swift Changes Clothing Sizes, Hair Routine Amid Baby Buzz: Report - TMZ",
+      "description": "Taylor Swift's pregnancy rumors are picking up even more steam ... and now it's reportedly not just her fans dissecting her wardrobe ... her stylist and hair colorist are adding fuel to the speculation.",
+      "url": "https://www.tmz.com/2026/12/09/taylor-swift-pregnancy-speculation-new-clues/",
+      "urlToImage": "https://imagez.tmz.com/image/ba/16by9/2026/12/09/ba14f97ff13647ddb7aa79b7eaa53ae5_xl.jpg",
+      "source": "TMZ",
+      "publishedAt": "2026-12-09T17:35:58Z"
+    },
+    {
+      "title": "Twin Peaks The Game Is In Development, With Assistance From David Lynch's Estate - Game Informer",
+      "description": "A retro take on the surreal series is in the works. - Game Informer",
+      "url": "https://gameinformer.com/2026/12/09/twin-peaks-the-game-is-in-development-with-assistance-from-david-lynchs-estate",
+      "urlToImage": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/07/24fc7a61/screenshot_02_intro.jpg.webp",
+      "source": "Gameinformer.com",
+      "publishedAt": "2026-12-09T17:31:00Z"
+    },
+    {
+      "title": "Leonardo DiCaprio’s Appian Way Signs First Look Deal With Paramount Pictures - Deadline",
+      "description": "Appian Way has signed a first look deal with Paramount Pictures",
+      "url": "http://deadline.com/2026/12/leonardo-dicaprio-appian-paramount-pictures-1237245638/",
+      "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/Title-Appian-Way-Paramount-Pictures-.jpg?w=1024",
+      "source": "Deadline",
+      "publishedAt": "2026-12-09T17:30:00Z"
+    },
+    {
+      "title": "Sundance Lineup 2027: Connor Storrie, Amanda Seyfried Head to Boulder - Variety",
+      "description": "The 2027 Sundance Film Festival unveils the lineup for its first year in Boulder, Colorado.",
+      "url": "https://variety.com/2026/film/news/sundance-lineup-2027-connor-storrie-amanda-seyfried-boulder-1236969654/",
+      "urlToImage": "https://variety.com/wp-content/uploads/2026/12/sundance-lineup.jpg?w=1000&h=563&crop=1",
       "source": "Variety",
-      "publishedAt": "2026-12-08T17:13:00Z"
+      "publishedAt": "2026-12-09T17:00:00Z"
     },
     {
-      "title": "Pink Files for Divorce From Carey Hart After 20 Years of Marriage - TODAY.com",
-      "description": "Pink has filed for divorce from motocross racer Carey Hart after more than 20 years of marriage.",
-      "url": "https://www.today.com/popculture/pink-carey-hart-divorce-rcna612459",
-      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/rockcms/2026-12/pink-carey-hart-divorce-en-120826-82dd37.jpg",
+      "title": "Nicky Hilton’s Nanny Ordered the $55 Lobster Salad. Etiquette Experts Are Split on Who Was Rude - TODAY.com",
+      "description": "Nicky Hilton says her former nanny was rude to order a lobster salad from the Ivy. Etiquette experts weigh in on who’s really in the wrong.",
+      "url": "https://www.today.com/food/trends/nicky-hilton-lobster-salad-nanny-etiquette-rcna613679",
+      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/rockcms/2026-12/nicky-hilton-ivy-lobster-salad-2x1-eb-261209-c2319c.jpg",
       "source": "TODAY",
-      "publishedAt": "2026-12-08T16:53:32Z"
+      "publishedAt": "2026-12-09T16:51:55Z"
     },
     {
-      "title": "Mountain lion seen steps away from child walking to Southern California school - ABC News - Breaking News, Latest News and Videos",
+      "title": "Rita Moreno reveals health struggles, admits she's already planned her funeral - Page Six",
+      "description": "The “West Side Story” actress is set to celebrate her 95th birthday on Friday.",
+      "url": "https://pagesix.com/2026/12/09/celebrity-news/rita-moreno-reveals-health-struggles-admits-shes-already-planned-her-funeral/",
+      "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/151532759_2f4235.jpg?quality=75&strip=all&w=1200",
+      "source": "Page Six",
+      "publishedAt": "2026-12-09T16:38:00Z"
+    },
+    {
+      "title": "Gwyneth Paltrow admits she made out with Robert Downey Jr. after he ‘won her attention’ from A-lister - Page Six",
+      "description": "The “Avengers: Doomsday” star appeared on Wednesday’s episode of Paltrow’s podcast, leading with the story about them once “sliding lips.”",
+      "url": "https://pagesix.com/2026/12/09/celebrity-news/gwyneth-paltrow-made-out-with-robert-downey-jr-after-he-won-her-attention-from-a-lister/",
+      "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/gwen.jpg?quality=75&strip=all&w=1200",
+      "source": "Page Six",
+      "publishedAt": "2026-12-09T16:35:00Z"
+    },
+    {
+      "title": "Celeste Rivas Hernandez's family files to dismiss wrongful death lawsuit against singer D4vd - ABC7 Los Angeles",
+      "description": "The family of Celeste Rivas Hernandez has filed paperwork to dismiss its wrongful death lawsuit against the singer D4vd.",
+      "url": "https://abc7.com/post/celeste-rivas-hernandezs-family-files-dismiss-wrongful-death-lawsuit-singer-d4vd/20137342/",
+      "urlToImage": "https://cdn.abcotvs.com/dip/images/18936719_042126-kabc-celeste-family-statement-tn-img.jpg?w=1600",
+      "source": "KABC-TV",
+      "publishedAt": "2026-12-09T16:07:30Z"
+    },
+    {
+      "title": "Netflix’s Best New Movie Has A 96% Rotten Tomatoes Audience Score, With A Catch - Forbes",
       "description": null,
-      "url": "https://abcnews.com/US/mountain-lion-steps-child-walking-southern-california-school/story?id\\\\u003d138754701",
+      "url": "https://www.forbes.com/sites/paultassi/2026/12/09/netflixs-best-new-movie-has-a-96-rotten-tomatoes-audience-score-with-a-catch/",
       "urlToImage": null,
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-08T16:33:59Z"
+      "source": "Forbes",
+      "publishedAt": "2026-12-09T15:53:26Z"
     },
     {
-      "title": "‘Harry Potter’ Trailer: HBO Unveils Full-Length Look At Series - Deadline",
-      "description": "HBO has unveiled the final full-length trailer for its 'Harry Potter' series that premieres on Christmas Day.",
-      "url": "http://deadline.com/2026/12/hbo-unveils-harry-potter-trailer-christmas-premiere-1237244185/",
-      "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/dominic-mclaughlin-harry-potter.jpg?w=1024",
-      "source": "Deadline",
-      "publishedAt": "2026-12-08T16:20:00Z"
+      "title": "Travis Kelce Reveals What Gets Taylor Swift So Riled Up That She Drops the F-Bomb - InStyle",
+      "description": "Travis Kelce said during the December 9 episode of his podcast “New Heights,” that Taylor Swift will drop f-bombs over bad referee calls while watching football. Swift didn’t know anything about the sport when she and Travis started dating in 2023.",
+      "url": "https://www.instyle.com/travis-kelce-taylor-swift-f-bombs-football-12360301",
+      "urlToImage": "https://www.instyle.com/thmb/linqldjy-AYX2YZA05LGMPGFink=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/TravisTaylorSocial-ed981fd5f3c0416592d73d56ac693b7d.jpg",
+      "source": "InStyle",
+      "publishedAt": "2026-12-09T15:43:00Z"
     },
     {
-      "title": "Children’s & Family Emmy Awards 2027 Nominations Revealed – Full List - Deadline",
-      "description": "Here are the nominees for the 2027 Children's & Family Emmy Awards, presented by the National Academy of Television Arts & Sciences.",
-      "url": "http://deadline.com/2026/12/childrens-and-family-emmy-nominations-2027-list-1237243433/",
-      "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/2027-Childrens-Family-Emmys-logo.jpg?w=1024",
-      "source": "Deadline",
-      "publishedAt": "2026-12-08T16:00:00Z"
+      "title": "New Orleans leaders announce new festival following Essence Fest departure - WDSU",
+      "description": "ONYX Festival New Orleans is expected to focus on keeping Black excellence, music and culture in the national spotlight while showcasing New Orleans residents, traditions and talent.",
+      "url": "https://www.wdsu.com/article/new-orleans-essence-festival-replacement-announcement/74652104",
+      "urlToImage": "https://kubrick.htvapps.com/htv-prod/images/3784d2fd-4f08-448b-97be-782e5049b2cd.jpg?crop=1.00xw%3A0.842xh%3B0%2C0&resize=1200%3A*",
+      "source": "WDSU New Orleans",
+      "publishedAt": "2026-12-09T15:36:00Z"
     },
     {
-      "title": "Mindy Kaling Explains Why She Now Feels 'Liberated' - Newser",
-      "description": "Office actor says she's been on GLP-1 weight-loss meds for 4 years, wants to now help bust stigma",
-      "url": "https://www.newser.com/story/401284/mindy-kaling-explains-why-she-now-feels-liberated.html",
-      "urlToImage": "https://cdn.newser.com/image/1729099-12-20261208101103.jpeg",
-      "source": "Newser",
-      "publishedAt": "2026-12-08T15:41:00Z"
+      "title": "The Best Albums of 2026 - The Ringer",
+      "description": "Lots of music was worth celebrating this year—even if it didn’t spend 30 weeks atop the Hot 100",
+      "url": "https://www.theringer.com/2026/12/09/music/best-albums-2026-top-10-charli-xcx-phoebe-bridgers-tinashe",
+      "urlToImage": "https://wp.theringer.com/wp-content/uploads/2026/12/cropped-BestMusic2026_Getty-Ringer-scaled-1.jpg",
+      "source": "The Ringer",
+      "publishedAt": "2026-12-09T15:12:14Z"
     },
     {
-      "title": "James Taylor’s Berkshires Home Burns Down in ‘Catastrophic’ Fire - Rolling Stone",
-      "description": "James Taylor and his family are safe, but his home in Lenox, Massachusetts sustained 'catastrophic damage' in a fire, officials confirmed.",
-      "url": "http://www.rollingstone.com/music/music-news/james-taylor-home-fire-1235671616/",
-      "urlToImage": "https://www.rollingstone.com/wp-content/uploads/2026/12/james-taylor-property-fire.jpg?w=1600&h=900&crop=1",
-      "source": "Rolling Stone",
-      "publishedAt": "2026-12-08T15:18:21Z"
-    },
-    {
-      "title": "Kelly Ripa reveals she forgot 1 major thing for her son’s wedding that even shocked husband Mark Consuelos - Entertainment Weekly",
-      "description": "Kelly Ripa revealed she forgot one major thing for her son Michael Consuelos’ wedding that even shocked husband Mark Consuelos: ‘If you don’t move, it’s gonna be okay.’",
-      "url": "https://ew.com/kelly-ripa-forgot-one-thing-son-michael-wedding-12356486",
-      "urlToImage": "https://ew.com/thmb/kwY7beNTT3Lf51lEBxb-YYdtM0U=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/kelly-ripa-mark-consuelos-063025-a6c49e4888ae4112ae7f07249b3d60e0.jpg",
-      "source": "Entertainment Weekly",
-      "publishedAt": "2026-12-08T15:01:07Z"
-    },
-    {
-      "title": "The 50 Best Latin Albums of 2026 - Rolling Stone",
-      "description": "From Karol G to Chuwi to Álvaro Díaz, Latin and Spanish-language artists expanded their vision and pushed their genres into bold new directions.",
-      "url": "http://www.rollingstone.com/music/music-latin-lists/best-latin-albums-of-2026-1235669137/",
-      "urlToImage": "https://www.rollingstone.com/wp-content/uploads/2026/12/latin-eoy-2026-illo.jpg?crop=0px%2C2px%2C1800px%2C1014px&resize=1600%2C900",
-      "source": "Rolling Stone",
-      "publishedAt": "2026-12-08T15:00:00Z"
-    },
-    {
-      "title": "The Heart to Transfer to Broadway in Spring 2027 - Playbill",
-      "description": "The musical will star Joaquina Kalukango, Heidi Blickenstaff, and Paul Alexander Nolan (who is leaving The Lost Boys ).",
-      "url": "https://playbill.com/article/the-heart-to-transfer-to-broadway-in-spring-2027",
-      "urlToImage": "https://assets.playbill.com/editorial/_facebookOpenGraph/Joaquina-Kalukango-Jason-Tam-The-Heart-at-Roundabout.jpg",
-      "source": "Playbill.com",
-      "publishedAt": "2026-12-08T14:44:00Z"
-    },
-    {
-      "title": "Bill Maher Gets Booed After Making This Joke at Trump’s Kennedy Center Honors - TV Insider",
-      "description": "The 'Real Time' host attended the event to honor songwriter Paul Anka.",
-      "url": "https://www.tvinsider.com/1307752/bill-maher-trump-kennedy-center-honors/",
-      "urlToImage": "https://www.tvinsider.com/wp-content/uploads/2026/12/bill-maher-1420x798.jpg",
-      "source": "TVInsider",
-      "publishedAt": "2026-12-08T14:26:23Z"
-    },
-    {
-      "title": "The 50 Best 2026 Films You Might Have Missed - The Film Stage",
-      "description": "With an awards season and year-end lists that tend to favor films that have been released in the last few months, many things can go overlooked. For our yearly feature highlighting the 50 best titles you might have missed––arriving before our overall top 50––…",
-      "url": "https://thefilmstage.com/the-50-best-2026-films-you-might-have-missed/",
-      "urlToImage": "https://thefilmstage.com/wp-content/uploads/2026/12/50-2026-Films-Might-Have-Missed.jpg",
-      "source": "The Film Stage",
-      "publishedAt": "2026-12-08T14:24:47Z"
-    },
-    {
-      "title": "U2 Add More North American Shows to 2027 World Tour - Consequence of Sound",
-      "description": "Including additional dates in Miami, East Rutherford, Toronto, Foxborough, and Los Angeles.",
-      "url": "https://consequence.net/2026/12/u2-add-more-north-american-shows-to-2027-world-tour/",
-      "urlToImage": "https://consequence.net/wp-content/uploads/2026/12/U2.jpeg",
-      "source": "Consequence.net",
-      "publishedAt": "2026-12-08T14:15:46Z"
-    },
-    {
-      "title": "Police suspect overdose in death of radio host Delilah's daughter - USA Today",
-      "description": "Radio host Delilah's daughter Tanginique Rene-Ortega may have died of an overdose, according to police. Her cause of death remains pending.",
-      "url": "https://www.usatoday.com/story/entertainment/internet-culture/2026/12/08/delilah-daughter-death-overdose/93141708007/",
-      "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/08/USAT/93141739007-getty-images-545385702.jpg?crop=2999,1687,x0,y153&width=2999&height=1687&format=pjpg&auto=webp",
-      "source": "USA Today",
-      "publishedAt": "2026-12-08T14:03:00Z"
-    },
-    {
-      "title": "Nicky Hilton Addresses Criticism After Calling Out Former Nanny for Ordering Lobster Salad - E! News",
-      "description": "Nicky Hilton clarified her comments after saying she was “embarrassed” that her kids’ former nanny ordered a lobster salad at a restaurant: “I think some of you are missing the point.”",
-      "url": "https://www.eonline.com/news/1438684/nicky-hilton-defends-herself-over-comment-about-nanny-ordering-lobster",
-      "urlToImage": "https://akns-images.eonline.com/eol_images/Entire_Site/20261208/66af4100-735f-406e-b9b7-f317560eaf13_1796737498.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
-      "source": "Eonline.com",
-      "publishedAt": "2026-12-08T14:03:00Z"
-    },
-    {
-      "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video - CNBC",
-      "description": "Amazon signs Kai Cenat to a multiyear creator deal spanning Twitch, Prime Video, original shows, livestreams and ad sales.",
-      "url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108565685-1796658627093-gettyimages-2272321354-jj1_8490_1suqxwz0.jpeg?v=1796680618&w=1920&h=1080",
-      "source": "CNBC",
-      "publishedAt": "2026-12-08T14:00:01Z"
-    },
-    {
-      "title": "Andrew Garfield and Jesse Eisenberg Reunite 16 Years After ‘The Social Network’ to Discuss Sam Altman, ‘The Debut’ and Why David Fincher Did So Many Takes - Variety",
-      "description": "'The Social Network' stars Andrew Garfield and Jesse Eisenberg reunite for 'Actors on Actors' to discuss AI, Sam Altman and more.",
-      "url": "https://variety.com/2026/film/features/andrew-garfield-jesse-eisenberg-socal-network-ai-sam-altman-1236966509/",
-      "urlToImage": "https://variety.com/wp-content/uploads/2026/12/Andrew-Garfield-Jesse-Eisenberg-Actors-on-Actors-2.jpg?w=1000&h=563&crop=1",
-      "source": "Variety",
-      "publishedAt": "2026-12-08T14:00:00Z"
-    },
-    {
-      "title": "Sofia Franklyn’s ‘Daddy Issues’ to Become Netflix Movie in Michael De Luca and Pam Abdy’s First Deal at Streamer - Variety",
-      "description": "Sofia Franklyn's memoir, \"Daddy Issues,\" is being turned into a movie at Netflix in Michael De Luca and Pam Abdy's first deal at the streamer.",
-      "url": "https://variety.com/2026/film/news/sofia-franklyn-daddy-issues-netflix-movie-1236968627/",
-      "urlToImage": "https://variety.com/wp-content/uploads/2026/12/sofia-franklyn.jpg?w=1000&h=563&crop=1",
-      "source": "Variety",
-      "publishedAt": "2026-12-08T13:29:00Z"
+      "title": "Presley Gerber boasted of 'last hurrah' in chilling video hours before suspected overdose death - Fox News",
+      "description": "Presley Gerber's final hours appear in a self-recorded video showing him under the influence just before his death at a Santa Monica sober living facility.",
+      "url": "https://www.foxnews.com/entertainment/presley-gerber-boasted-last-hurrah-chilling-video-hours-before-suspected-overdose-death",
+      "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/09/presley-walker-gerber-infinite-icon-visual-memoir.jpg",
+      "source": "Fox News",
+      "publishedAt": "2026-12-09T15:08:10Z"
     }
   ]
 }
