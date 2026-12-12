@@ -1,143 +1,159 @@
 {
-  "updatedAt": "2026-12-11T23:16:18.296Z",
+  "updatedAt": "2026-12-12T21:58:15.550Z",
   "country": "us",
   "category": "general",
   "articles": [
     {
-      "title": "Critical Windows vulnerability is under mass exploitation by dozens of adversaries - Ars Technica",
-      "description": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-      "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg",
+      "title": "Milwaukee police responding to shooting with ‘multiple’ victims at Islamic center - CNN",
+      "description": "Police were responding Friday to a shooting at an Islamic center in Milwaukee, where there were possibly “multiple victims,” the mayor’s office told the Associated Press.",
+      "url": "https://www.cnn.com/2026/12/11/us/milwaukee-police-islamic-center-shooting-report",
+      "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/screenshot-2026-12-11-at-3-18-17-pm.png?c=16x9&q=w_800,c_fill",
+      "source": "CNN",
+      "publishedAt": "2026-12-11T20:05:51Z"
+    },
+    {
+      "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data - Ars Technica",
+      "description": "This week, state epidemiologists announced a unified definition for measles deaths.",
+      "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
+      "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/GettyImages-2271874300-1152x648.jpg",
       "source": "Ars Technica",
-      "publishedAt": "2026-12-10T21:02:53Z"
+      "publishedAt": "2026-12-11T19:49:32Z"
     },
     {
-      "title": "Michigan is reportedly finalizing a deal to hire Wake Forest’s Jake Dickert - NBC Sports",
-      "description": "College football coaches demand loyalty to the team.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/michigan-is-reportedly-finalizing-a-deal-to-hire-wake-forests-jake-dickert",
-      "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/1a3572d/2147483647/strip/true/crop/4934x2775+0+257/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4a%2F17%2F86ba3b7b4b74af79e00667189281%2F2309085704.jpg",
-      "source": "NBCSports.com",
-      "publishedAt": "2026-12-10T20:55:46Z"
-    },
-    {
-      "title": "Trial delayed for teen accused of provoking chef’s fatal NYC subway attack - NBC News",
-      "description": "A trial against the 15-year-old girl accused of instigating a fatal subway attack against immigrant chef Liang Jie Cai last month was delayed on Thursday as the suspect’s lawyers argued that she was actually a victim.",
-      "url": "https://www.nbcnews.com/news/us-news/trial-delayed-teen-accused-provoking-chefs-fatal-nyc-subway-attack-rcna613781",
-      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261206-Liang-Jie-Cai-march-vl-1153a-50c657.jpg",
-      "source": "NBC News",
-      "publishedAt": "2026-12-10T20:23:01Z"
-    },
-    {
-      "title": "Expert Predictions: Week 14 Picks for Vikings at Patriots - New England Patriots",
-      "description": "Experts share their picks for the Patriots Week 14 matchup against the Minnesota Vikings.",
-      "url": "https://www.patriots.com/news/expert-predictions-week-14-picks-for-vikings-at-patriots",
-      "urlToImage": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/m0lechdaqxjd8dz2regm",
-      "source": "Patriots.com",
-      "publishedAt": "2026-12-10T19:42:23Z"
-    },
-    {
-      "title": "Stock Market Today: Stocks Slide After CPI Data Cements Expectations of Fed Hikes - WSJ",
-      "description": "The November Consumer Price Index Report showed annual inflation remained high at 3.7%. Follow along for the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
-      "url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026",
-      "urlToImage": "https://images.wsj.net/im-937522/social",
-      "source": "The Wall Street Journal",
-      "publishedAt": "2026-12-10T19:27:00Z"
-    },
-    {
-      "title": "Why Trump is targeting the American Bar Association - CNN",
-      "description": "The Trump administration says its move to strip the American Bar Association of its decades-long ability to accredit law schools is about the ABA having violated federal regulations. But it’s part of a longstanding political campaign to bring the legal establ…",
-      "url": "https://www.cnn.com/2026/12/10/politics/trump-american-bar-association",
-      "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2308579859.jpg?c=16x9&q=w_800,c_fill",
-      "source": "CNN",
-      "publishedAt": "2026-12-10T19:26:36Z"
-    },
-    {
-      "title": "Justice Department charges UFC fighters with agreeing to rig their fights for bribes - CNN",
-      "description": "The Justice Department has charged former Ultimate Fighting Championship (UFC) fighters, a trainer and two professional gamblers for working to allegedly rig fights and use non-public information to place hundreds of thousands of dollars in bets on the mixed-…",
-      "url": "https://www.cnn.com/2026/12/10/politics/justice-department-ufc-fighters-bribes-charges",
-      "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2281307211.jpg?c=16x9&q=w_800,c_fill",
-      "source": "CNN",
-      "publishedAt": "2026-12-10T19:19:45Z"
-    },
-    {
-      "title": "Judge won’t disqualify himself in Kohberger’s bid to withdraw guilty plea to college murders - AP News",
-      "description": "An Idaho judge says he won't disqualify himself from Bryan Kohberger’s bid to withdraw his guilty plea for the murders of four University of Idaho students. On Thursday, Judge Steven Hippler denied the motion for a new judge, saying there was no basis for a s…",
-      "url": "https://apnews.com/article/bryan-kohberger-idaho-murders-university-judge-45bed626507cd1b17671402687c6d9f0",
-      "urlToImage": "https://dims.apnews.com/dims4/default/e7635df/2147483647/strip/true/crop/3802x2534+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F81%2Fe3%2F5e5d77a758287508f7bf26ba316d%2F51facc3e05944779a7e8fd5af7bc958e",
-      "source": "Associated Press",
-      "publishedAt": "2026-12-10T19:18:00Z"
-    },
-    {
-      "title": "Gemini in Chrome can now automatically apply saved AI skills - TechCrunch",
-      "description": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/07/google-chrome-logo-hand.jpg?resize=1200,800",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-10T18:49:39Z"
-    },
-    {
-      "title": "Russian ballistic missiles rock Kyiv, key infrastructure reportedly hit, at least 3 injured - The Kyiv Independent",
-      "description": "After the first wave of ballistic missile attacks on Kyiv at around 8 p.m. local time, Russia launched another wave at around 8:50 p.m.",
-      "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/",
-      "urlToImage": "https://assets.kyivindependent.com/content/images/2026/01/GettyImages-2255514626.jpg",
-      "source": "Kyivindependent.com",
-      "publishedAt": "2026-12-10T18:45:22Z"
-    },
-    {
-      "title": "Luigi Mangione must face state murder trial, New York court rules - BBC",
-      "description": "Mangione has admitted in federal court to killing a health insurance executive, but his lawyers argue he should not face a second trial for the same murder.",
-      "url": "https://www.bbc.com/news/articles/crz6q2v1vd34o",
-      "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/0829/live/12758010-f4be-11f1-adce-d13ac0b54061.jpg",
+      "title": "Senate moves closer to avert US government shutdown - BBC",
+      "description": "The Senate advances spending legislation already passed by the House, paving the way for a final vote later on Friday.",
+      "url": "https://www.bbc.com/news/articles/cwj0538ngd21o",
+      "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
       "source": "BBC News",
-      "publishedAt": "2026-12-10T17:31:39Z"
+      "publishedAt": "2026-12-11T19:48:16Z"
     },
     {
-      "title": "Here's the inflation breakdown for November 2026 — in one chart - CNBC",
-      "description": "The consumer price index declined in November on the back of lower gasoline prices. However, inflation rose for certain staples like food and electricity.",
-      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108557847-1795470041887-gettyimages-2306011634-1579397-me-grocery-shopping-thanksgiving-eat-0008.jpeg?v=1795470152&w=1920&h=1080",
-      "source": "CNBC",
-      "publishedAt": "2026-12-10T16:46:10Z"
+      "title": "Measles cases surpass 7,000 in the US with infections confirmed in 45 states: CDC - ABC News - Breaking News, Latest News and Videos",
+      "description": null,
+      "url": "https://abcnews.com/Health/measles-cases-surpass-7000-us-infections-confirmed-45/story?id\\\\u003d138844382",
+      "urlToImage": null,
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-11T19:13:17Z"
     },
     {
-      "title": "Joint mission reaches Mercury after technical error, \"tense silence\" and nearly decade-long journey - CBS News",
-      "description": "The European Space Agency shared a photo of Mercury to celebrate the successful separation of two spacecraft.",
-      "url": "https://www.cbsnews.com/news/bepicolombo-spacecraft-mercury-orbit-esa-photo/",
-      "urlToImage": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/10/36af0aa9-8fb3-44ea-9d58-04d604ccb472/thumbnail/1200x630/95488aadbe95cc4cd032ee7ea3b6cf6c/bepicolombo-mpo-simbio-sys-first-mercury-image-2026-10-18-media-9a2dd926-query-ded0b972.jpg",
+      "title": "Trump says Putin agreed to holiday ceasefire and prisoner swap with Ukraine - CBS News",
+      "description": "President Trump said Friday that Russian President Vladimir Putin agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas.",
+      "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/",
+      "urlToImage": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/11/40e4ffe6-f2a9-4d45-a2fd-b0db0a27e69e/thumbnail/1200x630g2/bb0daec3c94f8a71e60ca483f1e0fa8a/gettyimages-2305266300.jpg",
       "source": "CBS News",
-      "publishedAt": "2026-12-10T16:25:00Z"
+      "publishedAt": "2026-12-11T18:15:00Z"
     },
     {
-      "title": "Alito warns deportation battles ‘could go on forever’ if challengers prevail - Fox News",
-      "description": "Supreme Court Justice Sam Alito warned deportation challenges \"could go on forever\" as justices weigh Trump's third-country deportation policy.",
-      "url": "https://www.foxnews.com/politics/alito-warns-deportation-battles-could-go-forever-if-challengers-prevail",
-      "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/samuel-alito.jpg",
-      "source": "Fox News",
-      "publishedAt": "2026-12-10T16:22:39Z"
+      "title": "This is Microsoft’s new Windows 11 wallpaper - The Verge",
+      "description": "Microsoft is launching new backgrounds inspired by the original Windows 11 ‘Bloom.’",
+      "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/windows11prowallpaper.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "source": "The Verge",
+      "publishedAt": "2026-12-11T18:10:38Z"
     },
     {
-      "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces - AP News",
-      "description": "Ukrainian President Volodymyr Zelenskyy says Russia is preparing more destabilization operations in Europe and increasing its military presence in its Kaliningrad exclave. He cited Ukrainian military intelligence reports. Zelenskyy’s claims camr hours after P…",
-      "url": "https://apnews.com/article/russia-ukraine-war-zelenskyy-putin-7521281d02c9b62857019f89f89c70ca",
-      "urlToImage": "https://dims.apnews.com/dims4/default/59d4c9a/2147483647/strip/true/crop/5760x3840+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F77%2F68%2Fcd922ad8fe6704342403e5e93ac9%2F6323eb11f2a743eab653fefcba6c04ac",
-      "source": "Associated Press",
-      "publishedAt": "2026-12-10T16:07:00Z"
+      "title": "2027 FIFA Women's World Cup: USWNT drawn with Philippines, Republic of Ireland, Sweden; Brazil faces New Zealand in opening match - Yahoo Sports",
+      "description": "The World Cup field is nearly set. Now it's time to find out what awaits the USWNT in Brazil.",
+      "url": "https://sports.yahoo.com/soccer/live/2027-fifa-womens-world-cup-uswnt-drawn-with-philippines-republic-of-ireland-sweden-brazil-faces-new-zealand-in-opening-match-174921302.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/8fc39013d5cd93dd470a8bd3fcbc19e31e13349d8290f9efaa6c1b1f17e99bff/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fed-121026-women-s-world-cup-draw_9997.jpg",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-11T18:01:22Z"
     },
     {
-      "title": "In an image from NASA’s Roman telescope, an astronomer discovers a new galaxy - NBC News",
-      "description": "In an image from NASA’s Nancy Grace Roman Space Telescope, an astronomer found a never-before-seen dwarf galaxy. A flurry of new findings like this are expected in the coming weeks.",
-      "url": "https://www.nbcnews.com/science/space/nasa-roman-space-telescope-image-new-galaxy-rcna613792",
-      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261209-new-galawy-roman-telescope-ew-530p-71de48.jpg",
+      "title": "Democrats demand DOJ explain why TikTok money diverted to Trump construction projects - The Washington Post",
+      "description": "Sen. Patty Murray and other lawmakers also want TikTok’s CEO to explain whether the company knew about the plan.",
+      "url": "https://www.washingtonpost.com/politics/2026/12/11/democrats-demand-doj-explain-why-tiktok-money-diverted-trump-construction-projects/",
+      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/64J7WMCG7Q77YJMG6OXF6MJJL4.JPG&w=1440",
+      "source": "The Washington Post",
+      "publishedAt": "2026-12-11T17:55:34Z"
+    },
+    {
+      "title": "Customers locked out of their retirement accounts for more than a week after cyber incident at major 401(k) provider - CNN",
+      "description": "Customers have been locked out of their retirement accounts at Principal Financial for the past nine days, the latest in a string of cybersecurity events disrupting daily life.",
+      "url": "https://www.cnn.com/2026/12/11/investing/millions-of-customers-locked-out-of-their-savings-after-service-disruption-at-401-k-investment-firm",
+      "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/usatsi-30538062.jpg?c=16x9&q=w_800,c_fill",
+      "source": "CNN",
+      "publishedAt": "2026-12-11T17:18:39Z"
+    },
+    {
+      "title": "What Was the Cause of Death for Punch, the Beloved Viral Monkey? - TODAY.com",
+      "description": "Fans around the world are mourning the loss of Punch, the beloved monkey at a Japanese zoo that went viral for bonding with a stuffed orangutan toy after being abandoned by his mother.",
+      "url": "https://www.today.com/health/news/punch-monkey-cause-death-explained-rcna614072",
+      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/rockcms/2026-02/punch-the-monkey-lc-260220-537566.jpg",
+      "source": "TODAY",
+      "publishedAt": "2026-12-11T17:10:51Z"
+    },
+    {
+      "title": "Jake Dickert won't coach Wake Forest in CFP - ESPN",
+      "description": "Jake Dickert won't coach Wake Forest in the College Football Playoff, the school announced Friday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50752767/jake-dickert-coach-wake-forest-cfp",
+      "urlToImage": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1211%2Fr1758727_1296x729_16%2D9.jpg",
+      "source": "ESPN",
+      "publishedAt": "2026-12-11T17:07:00Z"
+    },
+    {
+      "title": "Justin Timberlake still isn’t sorry about what happened with Britney Spears - CNN",
+      "description": "For the first time since Britney’s 2023 memoir, Justin Timberlake is sharing his side of the story in the new Apple TV docuseries, ‘Timberlake.’",
+      "url": "https://www.cnn.com/2026/12/11/entertainment/justin-timberlake-britney-spears-docuseries",
+      "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2255584.jpg?c=16x9&q=w_800,c_fill",
+      "source": "CNN",
+      "publishedAt": "2026-12-11T17:01:41Z"
+    },
+    {
+      "title": "Tyson Fury vs. Anthony Joshua fight predictions, odds and expert picks for epic showdown in Wales - CBS Sports",
+      "description": "The long-awaited showdown between two of Britain's biggest stars finally goes down on Friday night",
+      "url": "https://www.cbssports.com/boxing/news/tyson-fury-vs-anthony-joshua-fight-predictions-odds-undercard-expert-picks/",
+      "urlToImage": "https://sportshub.cbsistatic.com/i/r/2026/12/10/32e72da9-cd0b-4409-a014-9b190bde015d/thumbnail/1200x675/c25616a570eda9145fa6635d9eb27c11/tyson-fury-anthony-joshua-smirk.jpg",
+      "source": "CBS Sports",
+      "publishedAt": "2026-12-11T16:30:00Z"
+    },
+    {
+      "title": "The Game Awards 2026 big announcements: 'The Witcher IV' date, new 'BioShock,' and remakes galore - Mashable",
+      "description": "'GTA 6' swept the awards with eight trophies, including Game of the Year.",
+      "url": "https://mashable.com/entertainment/game-awards-2026-announcements-gta-6-bioshock-witcher-4",
+      "urlToImage": "https://helios-i.mashable.com/imagery/articles/01ssofnTzcE1oIirD81LSHM/hero-image.fill.size_1200x675.v1796981126.png",
+      "source": "Mashable",
+      "publishedAt": "2026-12-11T16:24:41Z"
+    },
+    {
+      "title": "Google puts AI on your face with new smart glasses - Yahoo Finance",
+      "description": "Google is hoping AI and sleek designs will turn its smart glasses into a winner.",
+      "url": "https://finance.yahoo.com/technology/article/google-puts-ai-on-your-face-with-new-smart-glasses-161345647.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/197ba6d3b91f301d3c94aaa5dc0cbfec8ee7b6b08b2ab0cf319cf8bd89c9027c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fscreenshot-2026-12-11-at-104307-am_3791.png",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-11T16:13:45Z"
+    },
+    {
+      "title": "'Today' Intruder Pleads Guilty to Hate Crime After Craig Melvin Incident: Report - TV Insider",
+      "description": "Andrew Truelove was arrested in July for bypassing the morning show's security.",
+      "url": "https://www.tvinsider.com/1325784/today-intruder-pleads-guilty-hate-crime-charges-craig-melvin-incident/",
+      "urlToImage": "https://www.tvinsider.com/wp-content/uploads/2026/12/Andrew-Truelove-Craig-Melvin-1420x798.jpg",
+      "source": "TVInsider",
+      "publishedAt": "2026-12-11T16:03:20Z"
+    },
+    {
+      "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up - CNBC",
+      "description": "The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.",
+      "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108568509-1796929222877-A_Hemp_Harvest_As_Croptober_Is_Going_Up_In_Smoke_A-1229089827-Getty.jpg?v=1797013517&w=1920&h=1080",
+      "source": "CNBC",
+      "publishedAt": "2026-12-11T16:02:48Z"
+    },
+    {
+      "title": "Republicans agree to delay SNAP and Medicaid cuts in Trump’s ‘big, beautiful bill’ - NBC News",
+      "description": "President Donald Trump and top Republicans have agreed to delay two central components of their signature legislative achievement of the last two years.",
+      "url": "https://www.nbcnews.com/politics/congress/republicans-agree-delay-snap-medicaid-cuts-trumps-big-beautiful-bill-rcna613960",
+      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261125-donald-trump-vl-749p-336590.jpg",
       "source": "NBC News",
-      "publishedAt": "2026-12-10T16:00:00Z"
+      "publishedAt": "2026-12-11T15:56:00Z"
     },
     {
-      "title": "“I give her a lot of credit,” President Donald Trump said. - Politico",
-      "description": "“I give her a lot of credit,” President Donald Trump said.",
-      "url": "https://www.politico.com/live-updates/2026/12/10/congress/trump-praises-aoc-01204298",
-      "urlToImage": "https://www.politico.com/dims4/default/e931796/2147483647/resize/1200x/quality/90/?url=https%3A%2F%2Fstatic.politico.com%2Fd7%2F26%2Fd706f750492986b5d99585867c1e%2Fu-s-congress-37.jpg",
-      "source": "Politico",
-      "publishedAt": "2026-12-10T15:33:31Z"
+      "title": "The Geminid meteor shower peaks this weekend: What to know - ABC News - Breaking News, Latest News and Videos",
+      "description": null,
+      "url": "https://abcnews.com/US/geminid-meteor-shower-peaks-weekend/story?id\\\\u003d138844472",
+      "urlToImage": null,
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-11T15:39:36Z"
     }
   ]
 }
