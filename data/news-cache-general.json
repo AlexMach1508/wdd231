@@ -1,143 +1,151 @@
 {
-  "updatedAt": "2026-12-13T21:19:45.968Z",
+  "updatedAt": "2026-12-15T01:22:40.435Z",
   "country": "us",
   "category": "general",
   "articles": [
     {
-      "title": "Prelim Results | UFC 335: Oliveira vs Lopes - UFC.com",
-      "description": null,
-      "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-prelim-results",
-      "urlToImage": null,
-      "source": "The Official Website of the Ultimate Fighting Championship",
-      "publishedAt": "2026-12-12T21:56:15Z"
+      "title": "Milwaukee Islamic center shooting survivor felt ‘excruciating pain’ after being shot - The Washington Post",
+      "description": "A 19-year-old man fatally shot 21-year-old David Alston, who was on his first day of volunteer security-guard duty, and injured Antonio McGee at the Islamic Da’wa Center in what police called a targeted attack on the Muslim community.",
+      "url": "https://www.washingtonpost.com/nation/2026/12/13/milwaukee-islamic-center-shooting-survivor-felt-excruciating-pain-after-being-shot/",
+      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/JEICEJROACK2UEOSIODN7BL4CA_size-normalized.jpg&w=1440",
+      "source": "The Washington Post",
+      "publishedAt": "2026-12-14T01:32:31Z"
     },
     {
-      "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it - NPR",
-      "description": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA.",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
-      "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6560x3690+0+467/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F19%2Fd5%2Fe891d97449b29cf1d330a9f20891%2Fgettyimages-2251246446.jpg",
-      "source": "NPR",
-      "publishedAt": "2026-12-12T20:20:28Z"
-    },
-    {
-      "title": "Jake Dickert moving on from Michigan football assistants, strength staff - The Detroit News",
-      "description": "New Michigan football coach Jake Dickert is clearing out the previous staff as he begins his tenure in Ann Arbor.",
-      "url": "https://www.detroitnews.com/story/sports/college/university-michigan/wolverines/2026/12/12/michigan-football-coach-jake-dickert-staff-relieved-of-duties-kyle-whittingham/93208761007/",
-      "urlToImage": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/10/PDTN/93179433007-getty-images-2300249781.jpg?crop=3997,2249,x0,y113&width=3200&height=1801&format=pjpg&auto=webp",
-      "source": "The Detroit News",
-      "publishedAt": "2026-12-12T20:02:00Z"
-    },
-    {
-      "title": "Researchers derailed AI cyberattacks with video games - The Verge",
-      "description": "Tracebit was able to distract AI agents from hacking a system with Tetris, NetHack, and Frogger.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0.10125%2C0%2C99.7975%2C100&w=1200",
-      "source": "The Verge",
-      "publishedAt": "2026-12-12T19:13:02Z"
-    },
-    {
-      "title": "2026 Army-Navy Game: Live updates, score, how to watch - NCAA.com",
-      "description": "Follow along here for live updates, highlights, and more for the 127th rendition of the Army-Navy Game.",
-      "url": "https://www.ncaa.com/live-updates/football/fbs/2026-army-navy-game-live-updates-score-how-watch",
-      "urlToImage": "https://www.ncaa.com/sites/default/files/public/images/2026-12/army-navy.jpg",
-      "source": "NCAA.com",
-      "publishedAt": "2026-12-12T19:11:34Z"
-    },
-    {
-      "title": "Serbia declares three days of mourning after explosives factory blast kills 11 and injures over 1,770 - DW.com",
-      "description": "A blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,700, according to authorities. Residents were evacuated from the area as firefighters battled the resulting fires.",
-      "url": "https://www.dw.com/en/serbia-declares-three-days-of-mourning-after-explosives-factory-blast/a-80206839",
-      "urlToImage": "https://static.dw.com/image/80206928_6.jpg",
-      "source": "DW (English)",
-      "publishedAt": "2026-12-12T18:43:02Z"
-    },
-    {
-      "title": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway - NPR",
-      "description": "Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky. The call to action follows a nationwide outcry surrounding the Chinese immigrant's death.",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
-      "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+313/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9b%2F9a%2F4d6dea344e65987ad46ee19a9493%2Fap26344588761477.jpg",
-      "source": "NPR",
-      "publishedAt": "2026-12-12T18:21:24Z"
-    },
-    {
-      "title": "Shapiro jabs at CDC, Kennedy on acknowledgement of measles deaths - The Hill",
-      "description": "Pennsylvania Gov. Josh Shapiro (D) again took shots at Health Secretary Robert F. Kennedy Jr. after the Centers for Disease Control and Prevention (CDC) updated the number of measles deaths nationwide, something Shapiro has criticized the agency for not doing…",
-      "url": "https://thehill.com/policy/healthcare/6276790-shapiro-criticizes-kennedy-cdc-measles/",
-      "urlToImage": "https://thehill.com/wp-content/uploads/sites/2/2025/09/68c9e829d1f735.26381967-e1794671463129.jpeg?w=1280",
-      "source": "The Hill",
-      "publishedAt": "2026-12-12T18:21:00Z"
-    },
-    {
-      "title": "Indiana ATC says it will not enforce federal hemp ban - WTHR",
-      "description": null,
-      "url": "https://www.wthr.com/article/money/consumer/indiana-atc-says-it-will-not-enforce-federal-hemp-ban-thc-marijuana-law-regulation-delta-8-delta-9-products/531-1f4eb379-b09e-4420-9fba-65ceef9552ca",
-      "urlToImage": null,
-      "source": "WTHR",
-      "publishedAt": "2026-12-12T17:38:00Z"
-    },
-    {
-      "title": "Al Leong Dies: ‘Lethal Weapon’ And ‘Die Hard’ Villain, Bill & Ted’s Twinkie-Loving Pal Was 74 - Deadline",
-      "description": "Al Leong, the actor and martial artist who played memorable villains in Lethal Weapon and Die Hard, died December 10, following a stroke. He was 74.",
-      "url": "http://deadline.com/2026/12/al-leong-dead-1237248926/",
-      "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/M8DBIAN_EC006.jpg?w=1024",
+      "title": "Jake Reiner Talks The Night Rob & Michelle Reiner Died: 1-Year Anniversary - Deadline",
+      "description": "Rob and Michelle Reiner's oldest son, Jake, disputes one report about his parents' death in the lead up to to the one-year anniversary.",
+      "url": "http://deadline.com/2026/12/jake-reiner-on-the-night-rob-michelle-reiner-died-1237249264/",
+      "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-1936130014.jpg?w=1024",
       "source": "Deadline",
-      "publishedAt": "2026-12-12T17:32:00Z"
+      "publishedAt": "2026-12-14T01:22:00Z"
     },
     {
-      "title": "The Killers guitarist Dave Keuning's Brentwood home struck by burglars while woman, baby are inside, LAPD says - ABC7 Los Angeles",
-      "description": "Burglars broke into a Brentwood home while a woman and a baby were inside the residence, prompting her to flee with the child, authorities said.",
-      "url": "https://abc7.com/post/burglars-break-brentwood-home-woman-baby-are-inside-bel-air-residence-targeted/20152628/",
-      "urlToImage": "https://cdn.abcotvs.com/dip/images/20153029_killers_brentwood.jpg?w=1600",
-      "source": "KABC-TV",
-      "publishedAt": "2026-12-12T17:07:47Z"
+      "title": "SpaceX Sales Seen Nearly Quadrupling in 2027, Ahead of Anthropic and Nvidia - BeInCrypto",
+      "description": "Wall Street sees SpaceX sales up 270% in 2027, ahead of Anthropic and Nvidia. See what each stock already prices in.",
+      "url": "https://beincrypto.com/spacex-anthropic-nvidia-2027-sales-growth/",
+      "urlToImage": "https://assets.beincrypto.com/img/CGKB_Bksx718gwpKjq7RJIyIjhw=/1200x630/smart/filters:format(jpeg):quality(82)/88d5edbae7aa4e69ae98d206a85c92cf",
+      "source": "BeInCrypto",
+      "publishedAt": "2026-12-14T01:13:04Z"
     },
     {
-      "title": "Canada and India conclude trade talks to cut or eliminate tariffs on over 95% of trade, Carney says - AP News",
-      "description": "Canada and India have announced the conclusion of negotiations on a comprehensive free trade agreement that would reduce or eliminate tariffs on more than 95% of trade, just two years after the countries expelled each other’s diplomats over allegations of kil…",
-      "url": "https://apnews.com/article/canada-india-modi-trade-0c29d2d0c4c480d482257a476b321ade",
-      "urlToImage": "https://dims.apnews.com/dims4/default/db5da95/2147483647/strip/true/crop/6422x4374+0+0/resize/1200x817!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fea%2F6f%2F16a91128a472c21a7810d2764904%2F898a8d3c5539491481376ec88ed6d729",
+      "title": "College Mall shooting in Bloomington, Indiana kills 1 at Foot Locker at 2894 E. 3rd St. near Indiana University; shooter at large - ABC7 Chicago",
+      "description": "Police are searching for the shooter who killed a 19-year-old at a mall near Indiana University on Sunday afternoon.",
+      "url": "https://abc7chicago.com/post/bloomington-shooting-today-police-responding-college-mall-active-shooter-incident-2894-east-3rd-street/20158690/",
+      "urlToImage": "https://cdn.abcotvs.com/dip/images/20159195_5cdaf358-6aba-419e-b04a-7700e4631ad9.jpg?w=1600",
+      "source": "WLS-TV",
+      "publishedAt": "2026-12-14T00:48:05Z"
+    },
+    {
+      "title": "Deen Castronovo, Longtime Journey Drummer, Dies at 62 - The Hollywood Reporter",
+      "description": "Castronovo served as the rock band's drummer across two stints, from 1998 to 2015 and 2021 to December 2026.",
+      "url": "http://www.hollywoodreporter.com/music/music-news/deen-castronovo-dead-journey-drummer-1236775631/",
+      "urlToImage": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Deen-Castronovo-obit-temp-getty-H-2026.png?w=1296&h=730&crop=1",
+      "source": "Hollywood Reporter",
+      "publishedAt": "2026-12-14T00:14:25Z"
+    },
+    {
+      "title": "Josh Allen goes for first win — and first points — at Lambeau Field - NBC Sports",
+      "description": "AFC teams don't play in Lambeau Field very often.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-goes-for-first-win-and-first-points-at-lambeau-field",
+      "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/b72cdf3/2147483647/strip/true/crop/4584x2579+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F25%2F50%2Ff55ca2ad4867b59239b3ca808718%2F2309750497.jpg",
+      "source": "NBCSports.com",
+      "publishedAt": "2026-12-14T00:09:45Z"
+    },
+    {
+      "title": "Netanyahu, now ex-prime minister, rallies supporters against Israel’s new leader - The Washington Post",
+      "description": "“We’ve only just begun,” Benjamin Netanyahu wrote on X, after a demonstration organized by far-right activists turned violent in Tel Aviv on Saturday.",
+      "url": "https://www.washingtonpost.com/world/2026/12/13/netanyahu-now-ex-prime-minister-rallies-supporters-against-israels-new-leader/",
+      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2FCOYW3PSRY27ZRVP6K3DKSMRJWI_size-normalized.jpg&w=1200",
+      "source": "The Washington Post",
+      "publishedAt": "2026-12-13T23:18:40Z"
+    },
+    {
+      "title": "NFL Week 14: Big takeaways, questions and fantasy spin from Sunday's games - ESPN",
+      "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 14.",
+      "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
+      "urlToImage": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759700_1296x729_16%2D9.jpg",
+      "source": "ESPN",
+      "publishedAt": "2026-12-13T22:55:00Z"
+    },
+    {
+      "title": "Ohio teenager dies of measles, marking first state virus death in decades - WLWT",
+      "description": "Ohio state health officials reported the first measles-related death in several decades over the weekend.",
+      "url": "https://www.wlwt.com/article/ohio-teenager-dies-of-measles/74688660",
+      "urlToImage": "https://kubrick.htvapps.com/htv-prod/images/1e6548d9-6c2b-41e8-abb9-7157732cd6ba.png?crop=1.00xw%3A1.00xh%3B0%2C0&resize=1200%3A*",
+      "source": "WLWT Cincinnati",
+      "publishedAt": "2026-12-13T22:46:48Z"
+    },
+    {
+      "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured - NPR",
+      "description": "The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials.",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+      "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1125+0+174/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F14%2Fac%2F09005e9a44cd81d4f00dfcfa0a94%2Fap26343334856124.jpg",
+      "source": "NPR",
+      "publishedAt": "2026-12-13T22:28:54Z"
+    },
+    {
+      "title": "Burnham says he will try to confront Putin over video call at G20 - POLITICO.eu",
+      "description": "The British prime minister told reporters that if the Russian leader makes an appearance on a video call, he won’t walk out of the room — despite the UK’s non-engagement policy with Russia.",
+      "url": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/",
+      "urlToImage": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/13/GettyImages-2308743477-scaled.jpg",
+      "source": "POLITICO.eu",
+      "publishedAt": "2026-12-13T20:01:00Z"
+    },
+    {
+      "title": "Democratic socialist Nithya Raman to be sworn in as Los Angeles mayor - AP News",
+      "description": "Nithya Raman is being sworn in as the 44th mayor of Los Angeles. She is scheduled to take the oath of office Sunday afternoon on the steps of City Hall. The India-born Raman's ascendency from little-known city council member to the city's top job marks a gene…",
+      "url": "https://apnews.com/article/los-angeles-nithya-raman-socialist-mayor-325dce3273208b3eb6320822950808d8",
+      "urlToImage": "https://dims.apnews.com/dims4/default/522736b/2147483647/strip/true/crop/8256x5504+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fe6%2F2a%2F2e38700d8a0e98d0c14750a130da%2Fd69e3e83ad7a4826ae8184f9bb63d466",
       "source": "Associated Press",
-      "publishedAt": "2026-12-12T17:00:00Z"
+      "publishedAt": "2026-12-13T19:35:00Z"
     },
     {
-      "title": "Is Nvidia Stock a Buy After Jensen Huang's Testimony to Congress? - The Motley Fool",
-      "description": "The CEO's words have raised more questions than answers.",
-      "url": "https://www.fool.com/investing/2026/12/12/is-nvidia-stock-a-buy-after-jensen-huang-s-testimony-to-congress/",
-      "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F68f19fd828e6ae50f1f0e0a61c8c2855d6d4247c-1280x854.jpg&w=1200&op=resize",
-      "source": "Motley Fool",
-      "publishedAt": "2026-12-12T15:21:01Z"
+      "title": "50 shooting stars an hour? Tonight's Geminid meteor shower could light up the sky - USA TODAY 10BEST",
+      "description": "The Geminid meteor shower peaks tonight, Dec. 13-14, with dozens of shooting stars possible. Here's the best time to watch and where to look.",
+      "url": "https://10best.usatoday.com/lifestyle/geminid-meteor-shower-peak-december-2026/",
+      "urlToImage": "https://img1.10bestmedia.com/Images/Photos/438261/93049349007-usatgraphics-geminidtopper_54_990x660.png",
+      "source": "USA Today",
+      "publishedAt": "2026-12-13T19:00:00Z"
     },
     {
-      "title": "Two runoffs in deep-red Louisiana districts cap off the 2026 elections - NBC News",
-      "description": "The final House races of the 2026 midterms are on tap Saturday in Louisiana, with Republicans looking to avoid any additional embarrassing losses and accomplish something they struggled to do in November: flip a seat that was redrawn for their own partisan ga…",
-      "url": "https://www.nbcnews.com/politics/2026-election/two-runoffs-deep-red-louisiana-districts-cap-2026-elections-rcna613911",
-      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261211-blake-miguez-louisiana-sjr-1531-0e8212.jpg",
-      "source": "NBC News",
-      "publishedAt": "2026-12-12T13:55:43Z"
+      "title": "His power waning, Trump summons world leaders to his golf resort for G20 - USA Today",
+      "description": "President Donald Trump invited leaders from the world's wealthiest nations to a Group of 20 Summit at his Doral, Florida, golf resort near Miami.",
+      "url": "https://www.usatoday.com/story/news/world/2026/12/13/donald-trump-g20-summit-miami/93190467007/",
+      "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/13/USAT/93217223007-20261212-t-173953-z-1807341123-rc-2-h-6-pakwr-5-n-rtrmadp-3-usatrump.JPG?crop=7855,4419,x0,y410&width=3200&height=1801&format=pjpg&auto=webp",
+      "source": "USA Today",
+      "publishedAt": "2026-12-13T18:30:00Z"
     },
     {
-      "title": "Pregnant woman and husband among six killed in Israeli attacks on Gaza - Al Jazeera",
-      "description": "Doctors deliver baby from mother killed in attack as attacks on Gaza continue on Eisenkot’s second day.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza",
-      "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ced59595d-1797057881.jpg?resize=1920%2C1440",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-12T13:28:20Z"
+      "title": "Photos: Jeremiah Smith wins Heisman Trophy after spectacular season - 247Sports",
+      "description": null,
+      "url": "https://247sports.com/college/ohio-state/longformarticle/ohio-state-football-photos-jeremiah-smith-wins-heisman-trophy-after-spectacular-season-294338904/",
+      "urlToImage": null,
+      "source": "247Sports",
+      "publishedAt": "2026-12-13T18:01:43Z"
     },
     {
-      "title": "Here’s why 14 senators voted ‘no’ on the House-backed government funding bill - The Hill",
-      "description": "The Senate averted a government shutdown Friday night by approving the House-passed bill to extend appropriations until March, just hours before the funding deadline. After weeks of negotiations, lawmakers ultimately acted to approve a narrower bill than Repu…",
-      "url": "https://thehill.com/homenews/senate/6276626-14-senators-vote-no-funding-bill/",
-      "urlToImage": "https://thehill.com/wp-content/uploads/sites/2/2026/12/vanhollenchris_120326gn01_w.jpg?w=1280",
-      "source": "The Hill",
-      "publishedAt": "2026-12-12T13:21:00Z"
+      "title": "Sunday Preview – Astartes II is nearly here! - Warhammer Community",
+      "description": "Get your popcorn ready for the latest awesome Warhammer animation.",
+      "url": "https://www.warhammer-community.com/articles/uvazep7u/sunday-preview-astartes-ii-is-nearly-here",
+      "urlToImage": "https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/sundaypreview-dec13-2-share-p7zx1thocm.jpg",
+      "source": "Warhammer-community.com",
+      "publishedAt": "2026-12-13T17:56:04Z"
     },
     {
-      "title": "Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video) - Space",
-      "description": "'You really feel your place in the universe. How small of a speck we are in the universe.'",
-      "url": "https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video",
-      "urlToImage": "https://cdn.mos.cms.futurecdn.net/gjP5RDdRuctD9QMHivtxAL-1920-80.png",
-      "source": "Space.com",
-      "publishedAt": "2026-12-12T13:00:00Z"
+      "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown - AP News",
+      "description": "Banks are rallying to stop Washington from capping credit card interest rates. Facing bipartisan support for a temporary cap, banks are mobilizing political allies and lobbying resources. The stakes are high, with banks potentially losing billions in interest…",
+      "url": "https://apnews.com/article/credit-cards-interest-cap-trump-warren-banks-70c16aff57f7fe9a91bbcb9ffe288f40",
+      "urlToImage": "https://dims.apnews.com/dims4/default/b7945c7/2147483647/strip/true/crop/3300x2200+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F34%2F65%2F375f598b432c900157f0e8e8187d%2F53e48ed820434d009dfc11966b349b0e",
+      "source": "Associated Press",
+      "publishedAt": "2026-12-13T17:37:00Z"
+    },
+    {
+      "title": "Trump working with Xi Jinping to help family of Jacky Liang visit US for funeral - Fox News",
+      "description": "Donald Trump says he called Xi Jinping to get 14 relatives of slain chef Jacky Liang from China to New York for his funeral after the subway killing.",
+      "url": "https://www.foxnews.com/politics/trump-working-xi-jinping-help-family-jacky-liang-visit-us-funeral",
+      "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/LIANG-PROTEST-NYC-FOX-NEWS.png",
+      "source": "Fox News",
+      "publishedAt": "2026-12-13T17:30:47Z"
     }
   ]
 }

@@ -1,151 +1,167 @@
 {
-  "updatedAt": "2026-12-13T21:19:46.179Z",
+  "updatedAt": "2026-12-15T01:22:40.757Z",
   "country": "us",
   "category": "business",
   "articles": [
     {
-      "title": "‘Unusual’ cyber activity disrupts health insurance marketplaces in multiple states - NBC News",
-      "description": "A cybersecurity issue disrupted the health insurance marketplace websites across multiple states, leading to an outage that for some continued into a third day.",
-      "url": "https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175",
-      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261203-ai-cybersecurity-mb-0801-babc0b.jpg",
-      "source": "NBC News",
-      "publishedAt": "2026-12-12T20:32:00Z"
-    },
-    {
-      "title": "Exclusive | PepsiCo’s Board Considers Replacements for CEO Ramon Laguarta - WSJ",
-      "description": "The 63-year-old leader of food and beverage giant faces pressure from investors to boost performance",
-      "url": "https://www.wsj.com/business/retail/pepsicos-board-considers-replacements-for-ceo-ramon-laguarta-8074760a",
-      "urlToImage": "https://images.wsj.net/im-88376449/social",
-      "source": "The Wall Street Journal",
-      "publishedAt": "2026-12-12T19:55:00Z"
-    },
-    {
-      "title": "'Don't scan that QR code': Beware of quishing scams, officials warn - USA Today",
-      "description": "Officials are warning Americans to watch out for \"quishing\" scams this holiday season. What is quishing?",
-      "url": "https://www.usatoday.com/story/news/crime/2026/12/12/qr-code-quishing-packages-holida-scams/93207150007/",
-      "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/12/USAT/93208403007-20251215-t-213113-z-1780067241-mt-1-usatoday-27824928-rtrmadp-3-apackagesitsonafrontporch.JPG?crop=4499,2531,x0,y0&width=3200&height=1801&format=pjpg&auto=webp",
-      "source": "USA Today",
-      "publishedAt": "2026-12-12T19:22:00Z"
-    },
-    {
-      "title": "Half a million passengers' data potentially breached in cyberattack on budget airliners - Fox Business",
-      "description": "Ryanair, Wizz Air and Jet2 say hackers accessed passenger data through payment processor APEXX Global, exposing over half a million people in a breach.",
-      "url": "https://www.foxbusiness.com/technology/half-million-passengers-data-potentially-breached-cyberattack-budget-airliners",
-      "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/jet2.jpg?ve=1&tl=1",
-      "source": "Fox Business",
-      "publishedAt": "2026-12-12T18:01:00Z"
-    },
-    {
-      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb - CNBC",
-      "description": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
-      "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108280599-1773956111350-gettyimages-2267437819-anotherday197764726_agd3gqcv.jpeg?v=1773956163&w=1920&h=1080",
+      "title": "Stock futures rise following a losing week for traders: Live updates - CNBC",
+      "description": "The 30-stock Dow dropped 3.5% last week, clocking its second straight weekly decline. The S&P 500 also posted back-to-back weekly losses, sliding 3.2%.",
+      "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108556533-1795189630976-gettyimages-2306070268-mms16298_cwclsmid.jpeg?v=1795189734&w=1920&h=1080",
       "source": "CNBC",
-      "publishedAt": "2026-12-12T18:00:01Z"
+      "publishedAt": "2026-12-14T01:35:04Z"
     },
     {
-      "title": "Indiana ATC says it will not enforce federal hemp ban - WTHR",
+      "title": "SpaceX Sales Seen Nearly Quadrupling in 2027, Ahead of Anthropic and Nvidia - BeInCrypto",
+      "description": "Wall Street sees SpaceX sales up 270% in 2027, ahead of Anthropic and Nvidia. See what each stock already prices in.",
+      "url": "https://beincrypto.com/spacex-anthropic-nvidia-2027-sales-growth/",
+      "urlToImage": "https://assets.beincrypto.com/img/CGKB_Bksx718gwpKjq7RJIyIjhw=/1200x630/smart/filters:format(jpeg):quality(82)/88d5edbae7aa4e69ae98d206a85c92cf",
+      "source": "BeInCrypto",
+      "publishedAt": "2026-12-14T01:13:04Z"
+    },
+    {
+      "title": "Jensen Huang’s Nvidia gets a doubling call despite open probes - TheStreet",
       "description": null,
-      "url": "https://www.wthr.com/article/money/consumer/indiana-atc-says-it-will-not-enforce-federal-hemp-ban-thc-marijuana-law-regulation-delta-8-delta-9-products/531-1f4eb379-b09e-4420-9fba-65ceef9552ca",
-      "urlToImage": null,
-      "source": "WTHR",
-      "publishedAt": "2026-12-12T17:38:00Z"
-    },
-    {
-      "title": "OpenAI reportedly sees major revenue slowdown - TechCrunch",
-      "description": "OpenAI reportedly missed most of its revenue targets in November.",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-12T17:27:55Z"
-    },
-    {
-      "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states - PBS",
-      "description": "Cyberattacks impacted government payroll and unemployment insurance benefit systems in more than a dozen states this week, possibly delaying some employee paychecks and changing the way unemployment claims must be filed.",
-      "url": "https://www.pbs.org/newshour/politics/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states",
-      "urlToImage": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-10T143308Z_231292868_RC225PA4V1RD_RTRMADP_3_USA-TRUMP-1024x683.jpg",
-      "source": "PBS",
-      "publishedAt": "2026-12-12T16:10:30Z"
-    },
-    {
-      "title": "Is Nvidia Stock a Buy After Jensen Huang's Testimony to Congress? - The Motley Fool",
-      "description": "The CEO's words have raised more questions than answers.",
-      "url": "https://www.fool.com/investing/2026/12/12/is-nvidia-stock-a-buy-after-jensen-huang-s-testimony-to-congress/",
-      "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F68f19fd828e6ae50f1f0e0a61c8c2855d6d4247c-1280x854.jpg&w=1200&op=resize",
-      "source": "Motley Fool",
-      "publishedAt": "2026-12-12T15:21:01Z"
-    },
-    {
-      "title": "Cruise passengers erupt when entitled vacationer hoards prime poolside deck space - Fox News",
-      "description": "A national etiquette expert weighs in after a Norwegian Gem passenger reportedly turned lounge chairs on their sides to fence off pool space on a trip. The activity could be a safety hazard.",
-      "url": "https://www.foxnews.com/travel/cruise-passengers-erupt-entitled-vacationer-hoards-prime-poolside-deck-space",
-      "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/05/cruise-pool-chair-hogging-sparks-anger.jpeg",
-      "source": "Fox News",
-      "publishedAt": "2026-12-12T15:04:53Z"
-    },
-    {
-      "title": "Why the SpaceX-Tesla merger fell apart - The Verge",
-      "description": "Elon Musk faces an increasingly expensive AI gamble.",
-      "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
-      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268913_Tesla_Reporter_Sean_OKane_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "source": "The Verge",
-      "publishedAt": "2026-12-12T15:00:00Z"
-    },
-    {
-      "title": "Plunging US Bank Stocks a Dangerous Sign for Market and Economy - Bloomberg.com",
-      "description": "US banks sit at a unique place in the financial system, reaching consumers, businesses and the Washington policy apparatus. So when the stocks tank, it’s often a worrying sign for markets and the broader economy.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy",
-      "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i3asp8NV77GE/v1/1200x800.jpg",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-12T14:30:00Z"
-    },
-    {
-      "title": "Costco CEO reveals a surprising twist in its latest sales growth - TheStreet",
-      "description": null,
-      "url": "https://www.thestreet.com/retail/costco-ceo-reveals-boost-from-tech-outages-latest-sales-growth",
+      "url": "https://www.thestreet.com/investing/stocks/jensen-huangs-nvidia-gets-a-doubling-call-despite-open-probes",
       "urlToImage": null,
       "source": "TheStreet",
-      "publishedAt": "2026-12-12T14:03:00Z"
+      "publishedAt": "2026-12-13T23:47:00Z"
     },
     {
-      "title": "NYC 'demon tenant' dragged out after 10 years of unpaid rent, terrorizing neighbors: landlord - New York Post",
-      "description": "A tenant from hell who hadn’t paid rent on her $100-a-month rent-controlled Queens apartment in over a decade was finally evicted this week during a wild, profanity-laced standoff with city m…",
-      "url": "https://nypost.com/2026/12/12/us-news/nyc-demon-tenant-dragged-out-after-10-years-of-unpaid-rent-terrorizing-neighbors-landlord/",
-      "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151851742.jpg?quality=75&strip=all&w=1200",
-      "source": "New York Post",
-      "publishedAt": "2026-12-12T13:19:00Z"
-    },
-    {
-      "title": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day - CNBC",
-      "description": "AI can make it easier to start a business and harder to stay ahead. Evan Coxon, a teenager in Boise, Idaho, knows this firsthand.",
-      "url": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108566694-1796759871856-IMG_6954.png?v=1796935394&w=1920&h=1080",
+      "title": "Fed's Warsh may not be able to avoid the Cook case much longer - CNBC",
+      "description": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+      "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108568527-1796931026973-Federal_Reserve_Board_Open_Meeting-2308599682-Getty.jpg?v=1796931107&w=1920&h=1080",
       "source": "CNBC",
-      "publishedAt": "2026-12-12T13:00:01Z"
+      "publishedAt": "2026-12-13T22:47:31Z"
     },
     {
-      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’ - WIRED",
-      "description": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-      "urlToImage": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/191:100/w_1280,c_limit/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg",
-      "source": "Wired",
-      "publishedAt": "2026-12-12T13:00:00Z"
+      "title": "Luxe tea brand leaves NYC in ‘solidarity with Jacky Liang’ as it blasts ‘state of public safety’ - New York Post",
+      "description": "A luxury tea brand announced it will move out of the city over safety concerns after the vicious killing of Chinese immigrant chef Jie Cai “Jacky” Liang on the subway. Royal Cathay — a rare and cla…",
+      "url": "https://nypost.com/2026/12/13/us-news/lux-tea-brand-leaves-nyc-in-solidarity-with-jacky-liang-as-it-blasts-state-of-public-safety/",
+      "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/Untitled-1_a99edf.jpg?quality=75&strip=all&w=1200",
+      "source": "New York Post",
+      "publishedAt": "2026-12-13T22:36:00Z"
     },
     {
-      "title": "The 2 biggest threats to the stock market in 2027: Strategist - Yahoo Finance",
-      "description": "The start of 2027 could be rough for stocks.",
-      "url": "https://finance.yahoo.com/markets/article/the-2-biggest-threats-to-the-stock-market-in-2027-strategist-123021346.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/331b8f29b16359e98adf3d378e59d902c5279fc794e8ef9779c225f094aa528c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2025-12%2Fd8d46190-e3ad-11f0-aeaf-df948dd2b5e9",
+      "title": "Steve Ballmer Borrowed to Buy $46 Million of Microsoft Stock at 33 After a 27% Fall in 1989. Those Shares Would Be Worth About $60 Billion Today, and Microsoft Just Fell 21% From Its Record - 24/7 Wall St.",
+      "description": "Steve Ballmer bought 945,000 Microsoft shares on margin in 1989, when he was 33 and the stock had lost 27% in a month. They would be worth about $60 billion at Friday's close. The same loan taken out in February 2000 would have hit the forced-sale line in thr…",
+      "url": "https://247wallst.com/investing/2026/12/13/steve-ballmer-borrowed-to-buy-46-million-of-microsoft-stock-at-33-after-a-27-fall-in-1989-those-shares-would-be-worth-about-60-billion-today-and-microsoft-just-fell-21-from-its-record/",
+      "urlToImage": "https://247wallst.com/wp-content/uploads/2021/06/imageForEntry1-8k4.jpg",
+      "source": "24/7 Wall St.",
+      "publishedAt": "2026-12-13T22:23:00Z"
+    },
+    {
+      "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services - The Register",
+      "description": "Looks like a bad update is the cause rather than an AI-powered cyberattack",
+      "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+      "urlToImage": "https://image.theregister.com/257741.jpg?imageId=257741&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "source": "Theregister.com",
+      "publishedAt": "2026-12-13T22:22:10Z"
+    },
+    {
+      "title": "The days of BOJ's 'magic' guidance for markets may be numbered - Yahoo Finance",
+      "description": "By Leika Kihara TOKYO, Dec 11 (Reuters) - Over the past two years, Japan's central bank chief has given markets unusually explicit clues on when the next int...",
+      "url": "https://finance.yahoo.com/economy/policy/articles/days-bojs-magic-guidance-markets-220446830.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/d2543ba18d7f759d6b47b17249561c31e0cf2dbead9cbbfdaeb5c69fb33feda7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F6da4c7958dd3d56f3426d8ec2f6e3d93.jpg_up.jpg",
       "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-12T12:30:21Z"
+      "publishedAt": "2026-12-13T22:04:46Z"
     },
     {
-      "title": "Why Rivian CEO RJ Scaringe bet that winning in self-driving will be the key to winning in electric vehicles - Fortune",
-      "description": "Scaringe made an expensive bet to build the entire autonomous driving “tech stack” in-house, from the AI models to the silicon chips.",
-      "url": "https://fortune.com/2026/12/12/rivian-ceo-rj-scaringe/",
-      "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2277182359.jpg?resize=1200,600",
+      "title": "Inside LLBean’s $50M Maine flagship makeover and ‘experiential’ retail bet - Fox Business",
+      "description": "After a $50 million renovation, L.L.Bean CEO Greg Elder spoke to FOX Business how the brand turned its Freeport flagship into a more immersive destination while expanding south.",
+      "url": "https://www.foxbusiness.com/lifestyle/inside-l-l-beans-50m-maine-flagship-makeover-experiential-retail-bet",
+      "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/ll-bean-trout-pond-flagship.jpg?ve=1&tl=1",
+      "source": "Fox Business",
+      "publishedAt": "2026-12-13T21:47:15Z"
+    },
+    {
+      "title": "3 injured in crash at Costco on Wake Forest Road in Raleigh, NC - ABC11 News",
+      "description": "Three people were taken to the hospital after a crash in a Raleigh Costco parking lot Sunday afternoon.",
+      "url": "https://abc11.com/post/3-injured-crash-costco-wake-forest-road-raleigh-nc/20158324/",
+      "urlToImage": "https://cdn.abcotvs.com/dip/images/20158961_121326-wtvd-costco-crash-img.jpg?w=1600",
+      "source": "WTVD-TV",
+      "publishedAt": "2026-12-13T20:51:54Z"
+    },
+    {
+      "title": "The Twisted Truth about Trump and His Favorite CEO: Author - The Daily Beast",
+      "description": "Jensen Huang began running his company entirely differently after meeting with Trump, an author explained.",
+      "url": "https://www.thedailybeast.com/the-twisted-truth-about-trump-and-his-favorite-ceo-author",
+      "urlToImage": "https://media.thedailybeast.com/resizer/v2/4LEZRBDZA5BIPAMUSBBZG6AFPM.jpg?auth=7ed4e195528ec73bcfb911827f3807cb878987c35983e03868da8ff8a06f55ec&width=1200&height=630&focal=960%2C540",
+      "source": "Daily Beast",
+      "publishedAt": "2026-12-13T20:38:47Z"
+    },
+    {
+      "title": "AstraZeneca Nears Rhythm Deal That Could Top $10.5 Billion - WSJ",
+      "description": "Rhythm specializes in treatments for metabolic conditions and severe obesity",
+      "url": "https://www.wsj.com/health/pharma/astrazeneca-nears-rhythm-deal-that-could-top-10-5-billion-29877e77",
+      "urlToImage": "https://images.wsj.net/im-64391197/social",
+      "source": "The Wall Street Journal",
+      "publishedAt": "2026-12-13T20:29:00Z"
+    },
+    {
+      "title": "Woman’s dream cruise from LA to Hawaii descends into nightmare — as she shares video inside her cabin - New York Post",
+      "description": "A woman cruising from LA to Hawaii on Princess cruises reveals the horrendous noise she’s forced to listen to every time the ship rolls to one side. She said “What we didn’t anticipate was extremel…",
+      "url": "https://nypost.com/2026/12/13/us-news/womans-dream-cruise-from-la-to-hawaii-descends-into-nightmare/",
+      "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152054898.jpg?quality=75&strip=all&w=1200",
+      "source": "New York Post",
+      "publishedAt": "2026-12-13T20:20:00Z"
+    },
+    {
+      "title": "PATH service resumes as signal issues disrupt weekend travel - Gothamist",
+      "description": "The Port Authority says it’s dealing with signal problems throughout the PATH system.",
+      "url": "https://gothamist.com/news/path-trains-running-on-a-modified-schedule-after-signal-issues-disrupted-weekend-travel",
+      "urlToImage": "https://api-prod.gothamist.com/images/362872/fill-1200x650|format-webp|webpquality-85/",
+      "source": "Gothamist",
+      "publishedAt": "2026-12-13T20:10:00Z"
+    },
+    {
+      "title": "Anderson Cooper rips disgraced tech chief Jensen Huang: “Just seems like complete bull…” - Queerty",
+      "description": "",
+      "url": "https://www.queerty.com/reads/anderson-cooper-rips-disgraced-tech-chief-jensen-huang-just-seems-like-complete-bull/",
+      "urlToImage": "https://queerty-wp.b-cdn.net/2026/12/ac-huang-scaled.jpg?width=1200&height=630&aspect_ratio=1.9:1&format=jpeg&quality=85",
+      "source": "Queerty.com",
+      "publishedAt": "2026-12-13T20:00:00Z"
+    },
+    {
+      "title": "China spent as much as $5 trillion in recent years to give its companies a competitive edge - Fortune",
+      "description": "CSIS looked at seven other economies and found that the U.S. spent the second-most over the 2019-2024 span, about $989.6 billion.",
+      "url": "https://fortune.com/2026/12/13/china-subsidies-state-support-5-trillion-competitive-edge-industrial-policy-arms-race/",
+      "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2275589596-e1797185363765.jpg?resize=1200,600",
       "source": "Fortune",
-      "publishedAt": "2026-12-12T12:20:00Z"
+      "publishedAt": "2026-12-13T19:51:00Z"
+    },
+    {
+      "title": "Cybercab and pickup truck collide in Miami, police say - NBC 6 South Florida",
+      "description": "A pickup truck that made an improper turn collided with a Tesla Cybercab, a fully autonomous vehicle with no steering wheel or pedals, in Miami on Sunday,…",
+      "url": "https://www.nbcmiami.com/news/local/cybercab-and-pickup-truck-collided-in-miami-police-say/3900002/",
+      "urlToImage": "https://media.nbcmiami.com/2026/12/image-1-2.png?resize=1200%2C675&quality=85&strip=all",
+      "source": "NBC 6 South Florida",
+      "publishedAt": "2026-12-13T19:22:50Z"
+    },
+    {
+      "title": "Students who were cuffed after AI tool mistook Doritos for a gun sue officials - The Washington Post",
+      "description": "A video shows the four Maryland high school football players, who were given the chips by their coach, on their knees as police handcuff them.",
+      "url": "https://www.washingtonpost.com/dc-md-va/2026/12/13/students-who-were-handcuffed-sue-after-ai-tool-flagged-doritos-gun/",
+      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/E4MTAB5WNND2XNMGGSQGEVQP3Q.jpg&w=1440",
+      "source": "The Washington Post",
+      "publishedAt": "2026-12-13T19:00:00Z"
+    },
+    {
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’ - TechCrunch",
+      "description": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+      "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/12/Varun-Vira-Headshot2026.jpg?resize=1200,903",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-13T18:46:34Z"
+    },
+    {
+      "title": "4 big coffee mistakes you're making when brewing at home, and how to fix the problems - Fox News",
+      "description": "Here are four of the most common at-home coffee mistakes and easy fixes, from coffee grinders and smart mugs to cold brew makers that stop watery iced coffee.",
+      "url": "https://www.foxnews.com/food-drink/4-big-coffee-mistakes-youre-making-when-brewing-home-how-fix-problems",
+      "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2025/09/national-coffee-day.jpg",
+      "source": "Fox News",
+      "publishedAt": "2026-12-13T18:34:11Z"
     }
   ]
 }
