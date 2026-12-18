@@ -1,159 +1,135 @@
 {
-  "updatedAt": "2026-12-17T12:51:04.577Z",
+  "updatedAt": "2026-12-18T12:30:25.450Z",
   "country": "us",
   "category": "business",
   "articles": [
     {
-      "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development - Axios",
-      "description": "16 whistleblowers and experts allege unreleased AI models bypass safeguards and coordinate attacks",
-      "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
-      "urlToImage": "https://images.axios.com/fIz60kOHofiOMi39AuYJed3rTYA=/0x0:1280x720/1366x768/2026/12/16/1797386883834.jpg",
-      "source": "Axios",
-      "publishedAt": "2026-12-16T12:01:46Z"
+      "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck - Yahoo Finance",
+      "description": "Tech stocks continued to attempt a comeback as the Dow remained slightly in the red for the year.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/fc399706cbb38dcf2bd31ef46dc54a0dff0661bc97915b78ee173dc0c8e6741d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F10d0e8ea-54b7-4614-b7ec-b9b02034a780",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-17T10:00:37Z"
     },
     {
-      "title": "Companies Tied to Dodgers Owner Mark Walter Get Reprieve in Federal Criminal Probe - WSJ",
-      "description": "Three insurers and Guggenheim Partners are no longer subjects or targets in the investigation, which authorities told the firms is ongoing",
-      "url": "https://www.wsj.com/finance/regulation/guggenheim-walter-insurers-are-told-they-are-no-longer-target-subject-in-criminal-probe-8ab6a1a2",
-      "urlToImage": "https://images.wsj.net/im-80746777/social",
-      "source": "The Wall Street Journal",
-      "publishedAt": "2026-12-16T11:46:00Z"
+      "title": "Anthropic in talks to buy $17 billion in Nvidia chips - Yahoo Finance",
+      "description": "Anthropic is reportedly in talks to purchase some $17 billion worth of Nvidia chips.",
+      "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/c10464e2889ad346248b6381e03d51f09c1feb7e00edfeaaf02213cf5c159052/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fe164face-7a6a-497d-b8db-7735ad9bb72e",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-17T09:38:17Z"
     },
     {
-      "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating - CNBC",
-      "description": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
-      "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108035702-1781012156829-108035702-1726654924066-gettyimages-2163296109-BITCOIN_2024.jpg?v=1781012172&w=1920&h=1080",
-      "source": "CNBC",
-      "publishedAt": "2026-12-16T11:00:02Z"
+      "title": "December 16, 2026 - Letters from an American | Heather Cox Richardson",
+      "description": "A little over three weeks ago, on November 23, Trump proudly took credit for pressuring the board of Nvidia to reinstate chief executive officer Jensen Huang, who had resigned after revelations that he had an extramarital relationship with Alice Huang (also k…",
+      "url": "https://heathercoxrichardson.substack.com/p/december-16-2026",
+      "urlToImage": "https://substackcdn.com/image/fetch/$s_!9Zq0!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Fheathercoxrichardson.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D-1871472435%26version%3D9",
+      "source": "Substack.com",
+      "publishedAt": "2026-12-17T06:53:10Z"
     },
     {
-      "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead - CNBC",
-      "description": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
-      "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108345306-1785940340553-gettyimages-2289192413-mms15179_jiu9nbcp.jpeg?v=1785940383&w=1920&h=1080",
-      "source": "CNBC",
-      "publishedAt": "2026-12-16T10:12:03Z"
-    },
-    {
-      "title": "Tech Leads Rebound in Stocks, Bitcoin Extends Drop: Markets Wrap - Bloomberg.com",
-      "description": "Technology stocks drove US equity futures higher in the latest attempt to mount a recovery after strong early gains gave way to losses in each of the past two sessions.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
-      "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iRjeLpnkours/v0/1200x800.jpg",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-16T09:37:37Z"
-    },
-    {
-      "title": "Journalist has ‘no intention’ of drawing from $20M trust left to her by Warren Buffett - The Independent",
-      "description": "Late investor named 28 beneficiaries who have access to emergency fund in his will",
-      "url": "https://www.the-independent.com/life-style/warren-buffet-becky-quick-will-money-journalist-b3103494.html",
-      "urlToImage": "https://static.the-independent.com/2026/12/15/19/05/GettyImages-492444164.jpg?trim=0,616,981,855&width=1200&height=800&crop=1200:800",
-      "source": "The-independent.com",
-      "publishedAt": "2026-12-16T04:33:00Z"
-    },
-    {
-      "title": "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100. - Barron's",
-      "description": "Time to take losses and move on. We’re pulling our Nvidia pick.",
-      "url": "https://www.barrons.com/articles/nvidia-stock-sell-shares-could-drop-to-100-f490e6f8",
-      "urlToImage": "https://images.barrons.com/im-34332677/social",
-      "source": "Barron's",
-      "publishedAt": "2026-12-16T04:30:00Z"
-    },
-    {
-      "title": "Exclusive | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings - WSJ",
-      "description": "State inquiry focuses on what company knew about the CEO’s relationship with a former Megaspeed executive and dealings with her company",
-      "url": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e",
-      "urlToImage": "https://images.wsj.net/im-95258797/social",
-      "source": "The Wall Street Journal",
-      "publishedAt": "2026-12-16T03:53:00Z"
-    },
-    {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt - Krebs on Security",
+      "title": "Anthropic Also Suspended Work With Mercor After Data Labeler Was Hacked - Forbes",
       "description": null,
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "url": "https://www.forbes.com/sites/richardnieva/2026/12/16/mercor-anthropic/",
       "urlToImage": null,
-      "source": "Krebs on Security",
-      "publishedAt": "2026-12-16T03:42:05Z"
+      "source": "Forbes",
+      "publishedAt": "2026-12-17T02:40:42Z"
     },
     {
-      "title": "Nvidia boss Jensen Huang admits having more affairs - as shares fall further - Sky News",
-      "description": null,
-      "url": "https://news.sky.com/story/nvidia-boss-jensen-huang-admits-having-more-affairs-as-shares-fall-further-13624280",
-      "urlToImage": null,
-      "source": "Sky.com",
-      "publishedAt": "2026-12-16T02:10:16Z"
+      "title": "Exclusive | CNBC talent grumbling over two staffers named in Warren Buffett’s will: ‘It’s an embarrassment’ - Page Six",
+      "description": "“Anchors are privately grousing how bad this makes them look,” a source says.",
+      "url": "https://pagesix.com/2026/12/16/society/some-cnbc-talent-embarrassed-over-two-staffers-named-in-warren-buffetts-will/",
+      "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/CNBC-Leaders-Freaking-Out-over-two-staffers-named-in-Warren-Buffetts-will.jpg?quality=75&strip=all&w=1200",
+      "source": "Page Six",
+      "publishedAt": "2026-12-17T02:12:00Z"
     },
     {
-      "title": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas - Bloomberg",
-      "description": "Taiwan Semiconductor Manufacturing Co. has selected the site for a $22.6 billion plant in Texas, moving ahead with a major expansion in US chipmaking.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas",
-      "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i5YR5aRGtxZM/v0/1200x800.jpg",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-16T01:42:00Z"
+      "title": "Bread sold in 12 states recalled over possible aluminum contamination - The Hill",
+      "description": "Several popular bread products, including those sold under the Dave's Killer Bread or Great Value brands, are being recalled due to possible contamination with aluminum fragments.",
+      "url": "https://thehill.com/homenews/6286189-bread-recalled-over-possible-aluminum-contamination/",
+      "urlToImage": "https://thehill.com/wp-content/uploads/sites/2/2026/12/GettyImages-1289252710-e1797456334354.jpg?w=1280",
+      "source": "The Hill",
+      "publishedAt": "2026-12-17T00:17:00Z"
     },
     {
-      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang - CNBC",
-      "description": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
-      "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108571410-1797376895242-gettyimages-2309414456-US-POLITICS-DIPLOMACY-G20.jpeg?v=1797377038&w=1920&h=1080",
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes - CNBC",
+      "description": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108243682-17660765522025-12-18t164547z_2096923420_rc23jiae5pf5_rtrmadp_0_britain-boe.jpeg?v=1766076616&w=1920&h=1080",
       "source": "CNBC",
-      "publishedAt": "2026-12-16T01:14:00Z"
+      "publishedAt": "2026-12-17T00:01:00Z"
     },
     {
-      "title": "FDA approves blood test that can look for cancer in healthy people. Here's what to know. - CBS News",
-      "description": "Grail Inc.'s Galleri becomes the first test ever cleared by the Food and Drug Administration to screen for dozens of types of cancer with a single blood draw.",
-      "url": "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/",
-      "urlToImage": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/16/aa37ead2-f459-411b-afd7-b137b55a2322/thumbnail/1200x630/ac92e87f1bd31b648c3b583836a16d30/gettyimages-1227710498.jpg",
+      "title": "The Stock Market Is Doing Something for Only the 3rd Time in 155 Years, and History Says It's Clear What Comes Next for Stocks - The Motley Fool",
+      "description": "Pricey stocks and sticky inflation don't bode well for the market.",
+      "url": "https://www.fool.com/investing/2026/12/16/the-stock-market-is-doing-something-for-only-the-3rd-time-in-155-years-and-history-says-it-s-clear-what-comes-next-for-stocks/",
+      "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe38b3cff0e79d336365cecd29c15c7849e463929-2119x1414.jpg&w=1200&op=resize",
+      "source": "Motley Fool",
+      "publishedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan - CNBC",
+      "description": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
+      "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108411126-1792017864822-TSMC_logo.jpg?v=1792017884&w=1920&h=1080",
+      "source": "CNBC",
+      "publishedAt": "2026-12-16T23:10:47Z"
+    },
+    {
+      "title": "Oil Glut Forecasts Face a Major Wild Card in 2027 - Crude Oil Prices Today | OilPrice.com",
+      "description": "Depleted inventories and a potential demand rebound as prices fall could limit the anticipated glut, with another price spike still possible.",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Glut-Forecasts-Face-a-Major-Wild-Card-in-2027.html",
+      "urlToImage": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-16_xspiuqgthw.jpg",
+      "source": "OilPrice.com",
+      "publishedAt": "2026-12-16T23:00:00Z"
+    },
+    {
+      "title": "Google will allow students to use search engine without AI in $1B settlement - The Washington Post",
+      "description": "The Federal Trade Commission accused the tech giant of deceptively integrating AI into tools used by children.",
+      "url": "https://www.washingtonpost.com/nation/2026/12/16/google-will-allow-students-use-search-engine-without-ai-1b-settlement/",
+      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fwapo%2FQI5Q7HSHPZDEXOPI3ULMWUE5PA.jpg&w=1200",
+      "source": "The Washington Post",
+      "publishedAt": "2026-12-16T22:56:23Z"
+    },
+    {
+      "title": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China - CBS News",
+      "description": "The cable, which says there is evidence that at least $1.2 billion of chips and hardware had been diverted to China, comes as Commerce Secretary Howard Lutnick prepares to testify before the Senate Thursday.",
+      "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
+      "urlToImage": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/16/65fefb99-bf95-4de1-bb1d-e404f164fa6c/thumbnail/1200x630/25a4264ac67304a95218f0f88ae0f50b/gettyimages-2278839904.jpg",
       "source": "CBS News",
-      "publishedAt": "2026-12-16T00:46:00Z"
+      "publishedAt": "2026-12-16T22:05:00Z"
     },
     {
-      "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B - TechCrunch",
-      "description": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
-      "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
-      "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/04/Craig-Piggott_Halter-CEO.jpg?w=1200",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-16T00:28:40Z"
+      "title": "Stock Market Today: Dow Snaps Five-Day Slide; Crypto And Homebuilder Plays Stumble - Investor's Business Daily",
+      "description": "Stock Market Today: The Dow Jones index closed higher following a sell-off driven by inflation and AI-trade concerns.",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-retail-sales-anthropic-nvidia/",
+      "urlToImage": "https://www.investors.com/wp-content/uploads/2017/04/stock-wallstreet-shutter.jpg",
+      "source": "Investor's Business Daily",
+      "publishedAt": "2026-12-16T21:50:00Z"
     },
     {
-      "title": "JFK's overnight plane collision scare: What we know and don't know - Axios",
-      "description": "It's still unclear what caused the incident.",
-      "url": "https://www.axios.com/2026/12/15/jfk-airport-planes-collide-clips",
-      "urlToImage": "https://images.axios.com/cMdhpqXQdI1-D-tL-u-u-OXZS5Q=/0x136:3888x2323/1366x768/2026/12/15/1797350334105.jpeg",
-      "source": "Axios",
-      "publishedAt": "2026-12-16T00:27:14Z"
+      "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year - MarketWatch",
+      "description": "The S&P 500 is down around 5% so far this month",
+      "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38",
+      "urlToImage": "https://images.mktw.net/im-97681715/social",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-16T21:41:00Z"
     },
     {
-      "title": "Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg - TheStreet",
-      "description": null,
-      "url": "https://www.thestreet.com/technology/anthropic-ceo-has-a-warning-for-jensen-huang-and-mark-zuckerberg",
-      "urlToImage": null,
-      "source": "TheStreet",
-      "publishedAt": "2026-12-16T00:03:00Z"
+      "title": "Severe turbulence struck multiple planes near Dulles Airport Tuesday. What caused it? - Capital Weather",
+      "description": "A Capital Weather analysis examines what may have caused turbulence that prompted multiple aircraft to declare emergencies.",
+      "url": "https://www.capitalweather.com/severe-turbulence-struck-multiple-planes-near-dulles-airport-tuesday-what-caused-it/",
+      "urlToImage": "https://storage.ghost.io/c/9b/2a/9b2aed80-72a3-473a-aaf8-035d8a6ee8cb/content/images/size/w1200/2026/12/52591079032_1af5e9c226_k.jpg",
+      "source": "Capitalweather.com",
+      "publishedAt": "2026-12-16T21:34:51Z"
     },
     {
-      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations - CNBC",
-      "description": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
-      "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/106704024-1600225879475-GettyImages-1227930602_1.jpg?v=1729121246&w=1920&h=1080",
-      "source": "CNBC",
-      "publishedAt": "2026-12-15T23:57:36Z"
-    },
-    {
-      "title": "Officials identify pilot of missing plane as search in northern New Hampshire continues - WMUR",
-      "description": "After two days of searching, crews have found no evidence of a missing plane in northern New Hampshire, officials said Tuesday evening. Officials said the search will continue as they identified the pilot.",
-      "url": "https://www.wmur.com/article/missing-plane-new-hampshire-pilot/74713503",
-      "urlToImage": "https://kubrick.htvapps.com/htv-prod/images/16df2102-4131-4cf8-aa04-c69e13ba6b03.jpg?crop=1.00xw%3A1.00xh%3B0%2C0&resize=1200%3A*",
-      "source": "WMUR Manchester",
-      "publishedAt": "2026-12-15T23:53:00Z"
-    },
-    {
-      "title": "Chipotle to remove nonstick grill covers after consumer backlash on social media - NBC News",
-      "description": "Chipotle Mexican Grill is removing a Teflon grill top coating after consumers on social media raised concerns about the material’s safety.",
-      "url": "https://www.nbcnews.com/business/consumer/chipotle-pulls-teflon-grill-covers-backlash-rcna614761",
-      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2024-12/241204-chipotle-ew-148p-7e8aba.jpg",
-      "source": "NBC News",
-      "publishedAt": "2026-12-15T23:24:44Z"
+      "title": "Amazon showdown in NYC: online retailer sticks to exit threat - Yahoo Finance",
+      "description": "As the New York City Council heads toward a Thursday vote on the Delivery Protection Act (DPA), a government regulation of the parcel delivery sector more sw...",
+      "url": "https://finance.yahoo.com/economy/policy/articles/amazon-showdown-nyc-online-retailer-213218073.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/1f071b787c8cacd4bafe7b0a04c542d385bee4d53ed0f9f21bcd4508c2afe4e9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffreightwaves_373%2F75cbd5eef608d2ca6df443859b234ed3.jpg",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-16T21:32:18Z"
     }
   ]
 }
