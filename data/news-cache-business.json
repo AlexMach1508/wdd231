@@ -1,167 +1,151 @@
 {
-  "updatedAt": "2026-12-20T11:59:09.866Z",
+  "updatedAt": "2026-12-21T14:56:43.385Z",
   "country": "us",
   "category": "business",
   "articles": [
     {
-      "title": "Column | 3 smart moves to copy from Warren Buffett’s $160 billion will - The Washington Post",
-      "description": "The surprisingly simple way Buffett wanted his wife’s $100 million invested.",
-      "url": "https://www.washingtonpost.com/business/2026/12/19/here-are-3-things-copy-warren-buffetts-160-billion-will/",
-      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/346HI6F6XBDX3KD7XYQM3FXPJE.jpg&w=1440",
-      "source": "The Washington Post",
-      "publishedAt": "2026-12-19T10:02:31Z"
+      "title": "Amazon’s Super Sunday sale: 18 of the best deals from Apple, Yeti, Ugg, Ninja, Columbia and more up to 50% off - Yahoo",
+      "description": "Spotted: An adorable Lego build, snuggly Ugg throw and more gift-worthy markdowns that should arrive in time.",
+      "url": "https://shopping.yahoo.com/deals/article/amazons-super-sunday-sale-18-of-the-best-deals-from-apple-yeti-ugg-ninja-columbia-and-more-up-to-50-off-130905727.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/b535a46e8ac65882cbac86b7b442de420a4a34b45de61fd75e18982c142b40a8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Feffccca5-35f5-44bd-bf65-d00dc37fbe6a",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-20T13:04:10Z"
     },
     {
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety - NPR",
-      "description": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png",
+      "title": "Roads closed, subways backed up after Brooklyn sinkhole leaves building 'off center' - Gothamist",
+      "description": "Dozens were evacuated and subway service saw severe delays and suspensions",
+      "url": "https://gothamist.com/news/brooklyn-sinkhole-slows-subway-lines-and-forces-water-shutoffs",
+      "urlToImage": "https://api-prod.gothamist.com/images/362989/fill-1200x650|format-webp|webpquality-85/",
+      "source": "Gothamist",
+      "publishedAt": "2026-12-20T13:00:00Z"
+    },
+    {
+      "title": "Trump’s son and daughter-in-law pitched this gold dealer. The SEC says it misled retirees. - The Washington Post",
+      "description": "In an agreement former SEC attorneys called unusual, Goldco and its executives would pay $6.1 million in penalties, with none of the money going to investors.",
+      "url": "https://www.washingtonpost.com/politics/2026/12/20/trump-promoted-gold-dealer-goldco-reaches-61-million-sec-deal/",
+      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/VRS6UWTQADCMZS6UWGOIJ6CDEA.jpg&w=1440",
+      "source": "The Washington Post",
+      "publishedAt": "2026-12-20T12:33:04Z"
+    },
+    {
+      "title": "CEO SUNDAY: How Warby Parker’s Neil Blumenthal is leading the company into the smart-glasses era - Fox Business",
+      "description": "From donating 25 million pairs to launching AI smart glasses, Neil Blumenthal shares why Warby Parker’s next chapter still comes down to the details.",
+      "url": "https://www.foxbusiness.com/retail/ceo-sunday-how-warby-parkers-neil-blumenthal-leading-company-smart-glasses-era",
+      "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/neil-blumenthal-ceo-warby-parker-2.jpg?ve=1&tl=1",
+      "source": "Fox Business",
+      "publishedAt": "2026-12-20T12:00:00Z"
+    },
+    {
+      "title": "Four people taken to hospital after hit-and-run crash on Wake Forest Road - WRAL",
+      "description": "A car with a driver and three passengers were waiting at a red light at Wake Forest Road and New Hope Church Road when they were hit by a pickup truck from behind. All three were taken to the hospital, and the driver of the pickup ran from the scene.",
+      "url": "https://www.wral.com/news/local/four-people-hospitalized-hit-and-run-wake-forest-road-raleigh-december-2026/",
+      "urlToImage": "https://images.wral.com/642191af-0f20-4db0-bdde-87adb7c28390?fpx=40&fpy=38&w=1200&h=630&height=630",
+      "source": "WRAL.com",
+      "publishedAt": "2026-12-20T11:45:32Z"
+    },
+    {
+      "title": "OpenAI faces harsher demands from lenders as doubts about its future grow - Financial Times",
+      "description": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
+      "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6\\\\u003d1",
+      "urlToImage": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F1ad99f87-85f7-49f4-95bc-a2ce38fdfc53.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
+      "source": "Financial Times",
+      "publishedAt": "2026-12-20T11:00:01Z"
+    },
+    {
+      "title": "Export controls are the new hottest issue in AI: What to watch this week - Yahoo Finance",
+      "description": "The week before Christmas may have a light calendar, but a volatile — if resurgent — stock market still has a lot on its mind. Here's a preview.",
+      "url": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/99f295470cef9bf284a86c35d08500afac0255fea0b5ea6ca63cd99a018a27f2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fba1801e3-ad75-484f-9d13-0157e06f77b1",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-20T11:00:00Z"
+    },
+    {
+      "title": "Air France pilot makes wrong turn after takeoff. What controllers discovered raises questions - Cleveland.com",
+      "description": null,
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUWdJVE50Q1BZRWR1SG1qbjVjQmJ3Zm51bjlXbk1RVmpsbFNfZ3AwdWJ6T05fTS01ZkRzQnlyeU9WZkJEVEZ5TUpHSnhubWNPTXdMc0JQTzlVVUs1aDdEUnZ3MnhHTHhUYmV5MjBWVEx3bVhtSHdqYTgwQzVsZVduS2oyRTlpTDZ2WHRiYXNHRjREMmdjdEl0NllHQnN5bERQckZ0dE40SUUtdjBUMnc4aGMtdWRWRFJ1NWlvMWVITVljMjd5NDZremFMU2ktY3ZxY3fSAeYBQVVfeXFMTWk4LXR0Vm5qcGRCN1NGcGdRLUgyUDczWk5oaUlRaVlBNHZHWkhwaXVHcXh3eklqQTFnbVZkZFFJVGU5U2NUMng2cFB4b2lsNHB6V3BQTDE1Sjh4T0RoRl93UVZ6TG9lNzBRWEloT3F0ZUNoaUdIdC0xa24zWlQwOVdSWWxDTmV1UHd5bk1zellOdV9ieFBjM0RZbGZtYmFfWi1yS3k0cEMwNE5VNGxySlpSVDFkdW84aXB0cE9PVHQydEhYMTI2R3dQRUVrdW5SYVRNTHNscC1HQXlSdzZROU1mQy00c3c?oc=5",
+      "urlToImage": null,
+      "source": "Google News",
+      "publishedAt": "2026-12-20T11:00:00Z"
+    },
+    {
+      "title": "Nike’s Comeback Remains a Shot in the Dark - WSJ",
+      "description": null,
+      "url": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb",
+      "urlToImage": null,
+      "source": "The Wall Street Journal",
+      "publishedAt": "2026-12-20T10:30:00Z"
+    },
+    {
+      "title": "How to claim a free $1,000 for your 401(k) - USA Today",
+      "description": "Americans with lower incomes can claim $1,000 from the federal government every year, starting in 2027. To qualify, you need only save for retirement.",
+      "url": "https://www.usatoday.com/story/money/personal-finance/2026/12/20/savers-match-free-money-for-401ks-and-iras/93269935007/",
+      "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2025/04/02/USAT/82780204007-b-9316481965-z-1-20150305193323-000-gdra-4-vc-8310.jpg?crop=1599,900,x0,y344&width=1599&height=900&format=pjpg&auto=webp",
+      "source": "USA Today",
+      "publishedAt": "2026-12-20T10:04:00Z"
+    },
+    {
+      "title": "What to know about Trump Accounts — and its $1,000 gift - NPR",
+      "description": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+      "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x2268+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2Fab%2F8f27a6524bfb9f0bc072a42420ae%2F3.jpeg",
       "source": "NPR",
-      "publishedAt": "2026-12-19T10:00:00Z"
+      "publishedAt": "2026-12-20T10:00:00Z"
     },
     {
-      "title": "Vaccine shows promise in treating bladder cancer, developers say - The Washington Post",
-      "description": "Moderna and Merck said the encouraging findings came from an interim analysis of an early-stage clinical trial that is still underway.",
-      "url": "https://www.washingtonpost.com/health/2026/12/18/vaccine-shows-promise-treating-bladder-cancer-developers-say/",
-      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2FYACITID25AI63O4X6R6UORTLTI_size-normalized.jpg&w=1200",
-      "source": "The Washington Post",
-      "publishedAt": "2026-12-19T07:06:28Z"
+      "title": "Year in a word: P(doom) - Financial Times",
+      "description": "Quasi-statistical attempt to rate humanity’s chances of surviving an AI apocalypse",
+      "url": "https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6\\\\u003d1",
+      "urlToImage": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F484e850b-93b3-4f24-a21d-f36dfb0682dd.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
+      "source": "Financial Times",
+      "publishedAt": "2026-12-20T05:00:02Z"
     },
     {
-      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay - CNBC",
-      "description": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
-      "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108574505-1797596390656-gettyimages-2160675715-vcg111505643036.jpeg?v=1797596564&w=1920&h=1080",
-      "source": "CNBC",
-      "publishedAt": "2026-12-19T06:00:01Z"
+      "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos) - Space",
+      "description": "The tanking test occurred on Friday (Dec. 18).",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/yr5KUWqabunti4AkZ9LVB8-2048-80.jpg",
+      "source": "Space.com",
+      "publishedAt": "2026-12-20T05:00:00Z"
     },
     {
-      "title": "Why NeeDoh squishies have made ‘every month like Christmas’ for small toy stores - AP News",
-      "description": "NeeDoh squishies are high on many Christmas wish lists for the second year in a row. Industry experts say that kind of staying power is unusual for a trendy toy. Demand for the colorful brand of squeezable, stretchy and collectible cubes, balls and other shap…",
-      "url": "https://apnews.com/article/needoh-squishies-toy-stores-holiday-gifts-7a6a11365db27c4cd3b6c00866fb14e9",
-      "urlToImage": "https://dims.apnews.com/dims4/default/10216ce/2147483647/strip/true/crop/4810x3206+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fee%2F14%2Fe6343f7a912337655a17e9c184ae%2F5ba8dab8a464405c83fe68bde8a51708",
-      "source": "Associated Press",
-      "publishedAt": "2026-12-19T05:01:00Z"
+      "title": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival - Electrek",
+      "description": "Facing down a “critical” existential crisis, Volvo Cars is buying time by transferring control of two major manufacturing facilities to...",
+      "url": "http://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/",
+      "urlToImage": "https://electrek.co/wp-content/uploads/sites/3/2026/12/chengdu.jpg?quality=82&strip=all&resize=1200,628",
+      "source": "Electrek",
+      "publishedAt": "2026-12-20T03:47:00Z"
     },
     {
-      "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy - AP News",
-      "description": "As Nvidia now confronts a growing scandal over China’s access to its technology, the company’s fortunes have implications for 401(k) accounts nationwide and the American economy itself. Long before CEO Jensen Huang’s extramarital affair with a suspected Chine…",
-      "url": "https://apnews.com/article/nvidia-wall-street-ai-chips-economy-china-68622370e9d2b3d9fe4c260a390e2d9f",
-      "urlToImage": "https://dims.apnews.com/dims4/default/4316d2e/2147483647/strip/true/crop/3622x2415+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F1d%2F5b%2F4f3578022be4108bd9ec22f586d1%2Fe770e25ad613438eb3229338c3cd0d02",
-      "source": "Associated Press",
-      "publishedAt": "2026-12-19T05:00:00Z"
+      "title": "Amazon warns NYC delivery law could cost 5,000 jobs, add $5 per order - NewsNation",
+      "description": "Supporters say the law improves worker safety and corporate accountability, while Amazon warns that the changes could add up to $5 per order.",
+      "url": "https://www.newsnationnow.com/business/nyc-delivery-protection-act-law-amazon-ups/",
+      "urlToImage": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2025/12/AP25038635172066-e1764891658741.jpg?w=1280",
+      "source": "Newsnationnow.com",
+      "publishedAt": "2026-12-20T03:27:49Z"
     },
     {
-      "title": "Google DeepMind Safety Researcher Resigns, Warns of ‘AI Chernobyl’ - Gizmodo",
-      "description": "Neel Nanda joins a growing list of resignations from frontier labs over AI safety.",
-      "url": "https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503",
-      "urlToImage": "https://gizmodo.com/app/uploads/2026/10/Google-DeepMind-1200x675.jpg",
-      "source": "Gizmodo.com",
-      "publishedAt": "2026-12-19T04:02:57Z"
+      "title": "Warren Buffett makes a rare tax move for his $100,000 staff gifts - TheStreet",
+      "description": null,
+      "url": "https://www.thestreet.com/taxes/warren-buffett-makes-a-rare-tax-move-for-his-100000-staff-gifts",
+      "urlToImage": null,
+      "source": "TheStreet",
+      "publishedAt": "2026-12-20T00:47:00Z"
     },
     {
-      "title": "LAX ground stop: Partial radar outage prompts FAA to issue ground stop at Los Angeles International Airport - ABC7 Los Angeles",
-      "description": "A ground stop was issued at Los Angeles International Airport on Friday amid reports of a partial radar outage.",
-      "url": "https://abc7.com/post/lax-ground-stop-partial-radar-outage-prompts-faa-issue-los-angeles-international-airport/20177229/",
-      "urlToImage": "https://cdn.abcotvs.com/dip/images/14919718_new-breaking-news.jpg?w=1600",
-      "source": "KABC-TV",
-      "publishedAt": "2026-12-19T03:00:00Z"
-    },
-    {
-      "title": "New details emerge about Trump administration’s role in Nvidia CEO’s reinstatement - MS NOW",
-      "description": "A letter obtained by MS NOW reveals that Vice President JD Vance’s national security adviser told Nvidia’s board representatives that Jensen Huang’s return posed no national security risk.",
-      "url": "https://www.ms.now/news/nvidia-letter-new-details-trump-administrations-role-jensen-huang-reinstatement",
-      "urlToImage": "https://www.ms.now/wp-content/uploads/2026/12/261218-jensen-huang-nvidia-ceo-tech-technology-chips-ai-artificial-intelligence-es.webp?crop=165px,36px,1257px,660px&w=1200&h=630",
-      "source": "MS Now",
-      "publishedAt": "2026-12-19T02:57:49Z"
-    },
-    {
-      "title": "Cybersecurity leaders are not alright - TechCrunch",
-      "description": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-      "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-19T02:45:00Z"
-    },
-    {
-      "title": "House sets Monday votes on chip export controls amid Nvidia scandal - Politico",
-      "description": "Versions of all five measures were included in drafts of the defense package.",
-      "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774",
-      "urlToImage": "https://www.politico.com/dims4/default/2eeef08/2147483647/resize/1200x/quality/90/?url=https%3A%2F%2Fstatic.politico.com%2F31%2F5e%2F5551c0aa477888b9e0518cfc4d49%2Fu-s-congress-4871.jpg",
-      "source": "Politico",
-      "publishedAt": "2026-12-19T02:19:04Z"
-    },
-    {
-      "title": "Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out - WSJ",
-      "description": "Executives are hiring negotiators and printing crucial records on paper amid increasing hacks",
-      "url": "https://www.wsj.com/tech/cybersecurity/cyberattacks-are-suddenly-everywhereand-ceos-are-freaking-out-7e3dd131",
-      "urlToImage": "https://images.wsj.net/im-56996991/social",
-      "source": "The Wall Street Journal",
-      "publishedAt": "2026-12-19T02:00:00Z"
-    },
-    {
-      "title": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance - Bloomberg",
-      "description": "In mid-October, just weeks before hackers stole $6.3 billion from the crypto exchange Binance, a little-known startup called CITA Lab published advice on how companies could strengthen their defenses against cyberattacks.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance",
-      "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iXbUcrbREo9M/v0/1200x800.jpg",
+      "title": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout - Bloomberg.com",
+      "description": "Wall Street keeps betting on a revival in Chinese stocks. China keeps disappointing it.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/wall-street-s-china-stock-bets-go-awry-after-20-market-rout",
+      "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/isN9UdqRBNy8/v0/1200x800.jpg",
       "source": "Bloomberg",
-      "publishedAt": "2026-12-19T00:20:00Z"
+      "publishedAt": "2026-12-20T00:00:00Z"
     },
     {
-      "title": "Exclusive | Kroger Hires Former Walmart Executive to Pick Products and Set Prices - WSJ",
-      "description": null,
-      "url": "https://www.wsj.com/business/retail/kroger-hires-former-walmart-executive-to-pick-products-and-set-prices-e0cbd95d",
-      "urlToImage": null,
-      "source": "The Wall Street Journal",
-      "publishedAt": "2026-12-18T23:27:00Z"
-    },
-    {
-      "title": "Chicago crime: Tony Rosero files lawsuit against McDonald's after alleged attack by teens at restaurant in Belmont Cragin - ABC7 Chicago",
-      "description": "A man has filed a lawsuit against McDonald's after he was allegedly beaten by a group of teenagers while trying to protect an elderly customer at a restaurant in Chicago's Belmont Cragin neighborhood last month.",
-      "url": "https://abc7chicago.com/post/chicago-crime-tony-rosero-files-lawsuit-mcdonalds-alleged-attack-teens-restaurant-belmont-cragin/20176586/",
-      "urlToImage": "https://cdn.abcotvs.com/dip/images/20176559_121826-wls-garcia-mcdonalds-beating-5p-vid.jpg?w=1600",
-      "source": "WLS-TV",
-      "publishedAt": "2026-12-18T23:22:49Z"
-    },
-    {
-      "title": "Trump says he would like to fire Federal Reserve governor Lisa Cook - The Washington Post",
-      "description": "Earlier this week, a White House panel met to determine whether Cook should remain on the board of the central bank.",
-      "url": "https://www.washingtonpost.com/politics/2026/12/18/trump-says-he-would-like-fire-federal-reserve-governor-lisa-cook/",
-      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fwapo%2FD47NJRFMU2JYU5HNMQP4XF26DQ.jpg&w=1200",
+      "title": "N.Y. governor to veto nation’s strictest ban on algorithmic pricing - The Washington Post",
+      "description": "The bill aimed to ban companies from charging users different prices based on their shopping history or personal characteristics.",
+      "url": "https://www.washingtonpost.com/business/2026/12/19/ny-governor-veto-nations-strictest-ban-algorithmic-pricing/",
+      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/MHCHM2EGGWITMZMZK62OW4SYQQ_size-normalized.jpg&w=1440",
       "source": "The Washington Post",
-      "publishedAt": "2026-12-18T23:09:48Z"
-    },
-    {
-      "title": "Stock Market News Dec. 17, 2026: Nasdaq exits correction territory, Dow and S&P 500 climb as stocks stage best 3-day rally since April 2025 - MarketWatch",
-      "description": "Catch up on the U.S. market action from Friday after stocks capped off a strong three-day rebound rally and the Nasdaq Composite exited correction territory.",
-      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-micron-results-record-9-trillion-contracts",
-      "urlToImage": "https://images.mktw.net/im-51746529/social",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-18T22:53:00Z"
-    },
-    {
-      "title": "Physical Media Sales Soar for First Time in Years Amid PlayStation's Unpopular Decision to Kill Discs in 2028 - IGN",
-      "description": "Sales for vinyl records, CDs, and DVDs are on the rise — a trend that’s making gamers give Sony some side-eye amid the company’s staunch decision to kill physical game discs.",
-      "url": "https://www.ign.com/articles/physical-media-sales-are-the-highest-theyve-been-in-years-amid-playstations-decision-to-kill-discs-in-2028",
-      "urlToImage": "https://assets-prd.ignimgs.com/2026/07/31/gettyimages-2186493403-1785487186283.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "source": "IGN",
-      "publishedAt": "2026-12-18T22:41:15Z"
-    },
-    {
-      "title": "Buyers facing ‘historically low’ housing affordability - The Hill",
-      "description": "{beacon} Business & Economy Business & Economy   The Big Story  Buyers facing ‘historically low’ housing affordability  Mortgage rates dipped this week, but the housing market is stalled heading into 2027.  © Seth Wenig, Associated Press The average 30-year m…",
-      "url": "https://thehill.com/newsletters/business-economy/6292036-buyers-facing-historically-low-housing-affordability/",
-      "urlToImage": "https://thehill.com/wp-content/uploads/sites/2/2026/01/housing_construction_02222024_AP24053721207942-1.jpg?w=1280",
-      "source": "The Hill",
-      "publishedAt": "2026-12-18T22:22:00Z"
-    },
-    {
-      "title": "Housing Looks Awful. These Housing-Related Stocks Don’t. - WSJ",
-      "description": null,
-      "url": "https://www.wsj.com/finance/stocks/housing-looks-awful-these-housing-related-stocks-dont-b1e4a211",
-      "urlToImage": null,
-      "source": "The Wall Street Journal",
-      "publishedAt": "2026-12-18T22:10:11Z"
+      "publishedAt": "2026-12-19T23:04:06Z"
     }
   ]
 }

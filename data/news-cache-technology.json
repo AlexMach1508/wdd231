@@ -1,159 +1,167 @@
 {
-  "updatedAt": "2026-12-20T11:59:09.793Z",
+  "updatedAt": "2026-12-21T14:56:43.229Z",
   "country": "us",
   "category": "technology",
   "articles": [
     {
-      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI - CNBC",
-      "description": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
-      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108556547-1795190092364-gettyimages-2305402107-GTA_VI_RELEASE.jpeg?v=1795190131&w=1920&h=1080",
-      "source": "CNBC",
-      "publishedAt": "2026-12-19T09:46:52Z"
+      "title": "Column | 4 surprisingly hopeful things we learned about the brain this year - The Washington Post",
+      "description": "As a former neuroscientist, I was encouraged by discoveries that show how our brains can adapt and recover.",
+      "url": "https://www.washingtonpost.com/wellness/2026/12/20/4-surprisingly-hopeful-things-we-learned-about-brain-this-year/",
+      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/RXIM2EOC6VABZDN5UODQEKICJQ.jpg&w=1440",
+      "source": "The Washington Post",
+      "publishedAt": "2026-12-20T10:34:52Z"
     },
     {
-      "title": "Type: Null and Silvally arrive in Pokémon GO during Pokémon GO Tour: Alola! - Pokémon GO",
+      "title": "Retro Recap: Phantasy Star, Ridge Racer & DOOM - All The Classic Gaming News From The Past Week - Time Extension",
       "description": null,
-      "url": "https://pokemongo.com/news/type-null-and-silvally",
-      "urlToImage": "https://lh3.googleusercontent.com/NCL1kW8htN12kfIOm8fpyJZVWEaScVG1eYlWZa9JIjGvZ2M1a51980HGsodYGV6B3jy7BW-wzrqBnYy4b4WTrnDJ7ZFvqxEqgtZkXCjK3fQ",
-      "source": "Pokemongo.com",
-      "publishedAt": "2026-12-19T00:29:01Z"
-    },
-    {
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems - The Verge",
-      "description": "Apps Lab fixes a couple of the biggest issues with the Googlebooks, including allowing you to run the full desktop version of Chrome.",
-      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
-      "source": "The Verge",
-      "publishedAt": "2026-12-18T23:47:42Z"
-    },
-    {
-      "title": "GTA 6′ s Rubber-Banding Problem Has Ruined Racing For Me - Kotaku",
-      "description": "Rockstar auto-know better, but GTA 6’s races suck",
-      "url": "https://kotaku.com/gta-6s-rubber-banding-problem-has-ruined-racing-for-me-2001010852",
-      "urlToImage": "https://kotaku.com/app/uploads/2026/08/large.jpg",
-      "source": "Kotaku",
-      "publishedAt": "2026-12-18T23:00:46Z"
-    },
-    {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension - TechCrunch",
-      "description": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "urlToImage": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-18T22:19:44Z"
-    },
-    {
-      "title": "OpenAI’s Latest Model Sees the World Around You, Screams - Gizmodo",
-      "description": "The company is still trying to figure out the reason behind the “statistically significant” uptick in “violative gore responses.”",
-      "url": "https://gizmodo.com/openais-latest-model-sees-the-world-around-you-screams-2000854420",
-      "urlToImage": "https://gizmodo.com/app/uploads/2026/12/DigitalScream2-1200x675.jpg",
-      "source": "Gizmodo.com",
-      "publishedAt": "2026-12-18T22:10:54Z"
-    },
-    {
-      "title": "BMW drops another gas car as its Neue Klasse EVs roll out - Electrek",
-      "description": "BMW is making more changes to its lineup as it prepares for a new generation of vehicles, with another gas-powered...",
-      "url": "http://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-klasse-evs-roll-out/",
-      "urlToImage": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-230i-discontinued.jpeg?quality=82&strip=all&resize=1200,628",
-      "source": "Electrek",
-      "publishedAt": "2026-12-18T21:41:00Z"
-    },
-    {
-      "title": "Gather your crew for Wishiwashi’s debut during the Gone Fishing event! - Pokémon GO",
-      "description": null,
-      "url": "https://pokemongo.com/news/gone-fishing-2027",
-      "urlToImage": "https://lh3.googleusercontent.com/NWr8Iy0Oru3Vh0DSN--snAKL3_rCS5OV15g81-kQk-W2OJeFroCvyXLW78-HHgcmSVj0wavnVqtofEw-6rQoxfyPjY43IZLg32m6g8_1PA",
-      "source": "Pokemongo.com",
-      "publishedAt": "2026-12-18T21:13:48Z"
-    },
-    {
-      "title": "Alphabet Stock: Google’s Powerful New Gemini AI Agent Could Unlock Billions in Revenue - Barchart.com",
-      "description": "Google is turning Gemini into an AI agent that can manage everyday tasks, potentially giving Alphabet a new way to monetize its vast consumer ecosystem.",
-      "url": "https://www.barchart.com/story/news/9355690/alphabet-stock-googles-powerful-new-gemini-ai-agent-could-unlock-billions-in-revenue",
-      "urlToImage": "https://media.barchart.com/contributors-admin/common-images/images/Tech%20(Ecommerce%2C%20Social%20Media%2C%20etc.)/Alphabet%20Inc_%20and%20Google%20logos%20by%20IgorGolovinov%20via%20Shutterstock.jpg",
-      "source": "Barchart.com",
-      "publishedAt": "2026-12-18T20:42:32Z"
-    },
-    {
-      "title": "iOS 27.3’s redesigned Apple Health app requires newer iPhone model - 9to5Mac",
-      "description": "iOS 27.3 introduces an all-new Apple Health experience, but you'll need an AI-compatible iPhone to get it. Here's why.",
-      "url": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/",
-      "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/apple-health-app-ios-27-3-heart.jpg?quality=82&strip=all&resize=1200,628",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-18T20:42:00Z"
-    },
-    {
-      "title": "Best of Asking Eric: Daughter’s bad life choices have me raising her child instead of living my life - MLive.com",
-      "description": null,
-      "url": "https://www.mlive.com/advice/2026/12/best-of-asking-eric-daughters-bad-life-choices-have-me-raising-her-child-instead-of-living-my-life.html",
+      "url": "https://www.timeextension.com/features/retro-recap-phantasy-star-ridge-racer-and-doom-all-the-classic-gaming-news-from-the-past-week",
       "urlToImage": null,
-      "source": "mlive.com",
-      "publishedAt": "2026-12-18T20:00:00Z"
+      "source": "Timeextension.com",
+      "publishedAt": "2026-12-20T10:00:00Z"
     },
     {
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday - The Verge",
-      "description": "Vampire Party is a new game from the developers of Vampire Survivors where you throw rocks at your opponents. It’s out now on Steam.",
-      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-      "source": "The Verge",
-      "publishedAt": "2026-12-18T19:01:12Z"
+      "title": "Xbox gets seven new games next week, including Warhounds - TrueAchievements",
+      "description": "Next week, Warhounds, Cast n Chill, Gold Mining Simulator - Definitive Edition, and four more new games launch across Xbox consoles and Xbox PC.",
+      "url": "https://www.trueachievements.com/news/new-xbox-games-december-21",
+      "urlToImage": "https://www.trueachievements.com/imgs/182091/xbox-gets-seven-new-games-next-week-including-warhounds.jpg",
+      "source": "TrueAchievements",
+      "publishedAt": "2026-12-20T09:04:23Z"
     },
     {
-      "title": "Watch Astartes II on Warhammer TV right now - Warhammer Community",
-      "description": "The Warhammer 40,000 animation is out – go and watch it!",
-      "url": "https://www.warhammer-community.com/articles/jpg4yvfa/watch-astartes-ii-on-warhammer-tv-right-now",
-      "urlToImage": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/astartes2_watchnow-date18-2-share-ys8jevr1ju.jpg",
-      "source": "Warhammer-community.com",
-      "publishedAt": "2026-12-18T18:57:17Z"
+      "title": "Final Fantasy Embarks on Journey With Kentucky Fried Chicken - Anime News Network",
+      "description": "Not made with real Chocobo // Kentucky Fried Chicken Japan (KFC) and massively popular video game series Final Fantasy announced a collaboration on Friday....",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-19/final-fantasy-embarks-on-journey-with-kentucky-fried-chicken/.245019",
+      "urlToImage": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHI/cms/interest.3/245019/ff-kfc-2026.jpg",
+      "source": "Anime News Network",
+      "publishedAt": "2026-12-20T04:30:00Z"
     },
     {
-      "title": "Stranger Than Heaven's PS5 Demo Roasted, as RGG Studio Boss Is Put on Blast - Push Square",
-      "description": "A tough 24 hours",
-      "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heavens-ps5-demo-roasted-as-rgg-studio-boss-is-put-on-blast",
-      "urlToImage": "https://images.pushsquare.com/1b2c01ecf45fb/1280x720.jpg",
+      "title": "We Asked Pro Painters How to Get Neater Edges With a Roller—Here’s How They Use Painter’s Tape - The Spruce",
+      "description": "Professional painters share how painter’s tape on a roller, proper taping, and angled brushwork can help create cleaner paint edges.",
+      "url": "https://www.thespruce.com/how-to-use-painters-tape-on-a-roller-12363640",
+      "urlToImage": "https://www.thespruce.com/thmb/LFgbonaYvr-PqjpX2umhJPacTeQ=/2124x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-1352062298-f2d8265d18184330ab2f0a8da046012e.jpg",
+      "source": "Thespruce.com",
+      "publishedAt": "2026-12-20T03:43:00Z"
+    },
+    {
+      "title": "5 Fun Gift Ideas For Anyone Who Loves Gadgets - SlashGear",
+      "description": "Gift ideas for gadget lovers include the Xteink X4 Pro e-reader, Sony MDR-3R headphones, Trimui Brick, Kodak Charmera, and Time Timer Home MOD.",
+      "url": "https://www.slashgear.com/2345208/gadget-lover-gift-ideas/",
+      "urlToImage": "https://www.slashgear.com/img/gallery/5-fun-gift-ideas-for-anyone-who-loves-gadgets/l-intro-1796847306.jpg",
+      "source": "SlashGear",
+      "publishedAt": "2026-12-20T01:45:00Z"
+    },
+    {
+      "title": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled - Push Square",
+      "description": "Laufey's Collector's Box and FlexStrike among them",
+      "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
+      "urlToImage": "https://images.pushsquare.com/e7cb289ce9ab3/1280x720.jpg",
       "source": "Push Square",
-      "publishedAt": "2026-12-18T18:45:00Z"
+      "publishedAt": "2026-12-20T01:00:00Z"
     },
     {
-      "title": "GTA 6′ s Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More - Kotaku",
-      "description": "Keep in mind that all of these mods are built on top of a version of GTA 6 that was vibe-coded from a leaked Xbox build",
-      "url": "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775",
-      "urlToImage": "https://kotaku.com/app/uploads/2026/12/GTa-6-modding.jpg",
+      "title": "A Private, Self-Hosted 5G Network On Consumer Hardware - Hackaday",
+      "description": "Over the last few decades, cellular networks have allowed a large percentage of humanity to have always-on access to the world’s information. Generally, these networks are built and run by hu…",
+      "url": "https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/",
+      "urlToImage": "https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg",
+      "source": "Hackaday",
+      "publishedAt": "2026-12-20T00:00:00Z"
+    },
+    {
+      "title": "Vampire Survivors Creators Throw A Free Party Game On Steam - Kotaku",
+      "description": "Hurry up and grab Poncle's latest little oddball Vampire Party before the sun rises and its discount turns to ash",
+      "url": "https://kotaku.com/the-vampire-survivors-go-3d-in-free-surprise-party-game-on-steam-2001011131",
+      "urlToImage": "https://kotaku.com/app/uploads/2026/12/vampireparty-1131x675.jpg",
       "source": "Kotaku",
-      "publishedAt": "2026-12-18T18:30:03Z"
+      "publishedAt": "2026-12-19T23:51:53Z"
     },
     {
-      "title": "Samsung brings HDR10+ GAMING to GeForce NOW in first half of 2027 - VideoCardz.com",
-      "description": "Supported games will adjust HDR output to match the capabilities of compatible displays. Ambient light sensors will also help tune brightness and contrast.",
-      "url": "https://videocardz.com/newz/samsung-brings-hdr10-gaming-to-geforce-now-in-first-half-of-2027",
-      "urlToImage": "https://cdn.videocardz.com/1/2026/12/SAMSUNG-HDR10-PLUS-GEFORCE-NOW.webp",
-      "source": "Videocardz.com",
-      "publishedAt": "2026-12-18T18:00:27Z"
+      "title": "Final Fantasy 7 remake series director says the project has been financially successful, but was \"very risky\" - Nintendo Everything",
+      "description": "According to Final Fantasy 7 Remake series director Naoki Hamaguchi, the project has been a financial success, though it was nonetheless “very risky.” Hamaguchi said in a recent interview that splitting a remake into multiple parts also means “putting your co…",
+      "url": "https://nintendoeverything.com/final-fantasy-7-remake-series-director-says-the-project-has-been-financially-successful-but-was-very-risky/",
+      "urlToImage": "https://nintendoeverything.com/wp-content/uploads/Final-Fantasy-7-Remake-series-risky-financial-success.jpg",
+      "source": "Nintendoeverything.com",
+      "publishedAt": "2026-12-19T23:03:46Z"
     },
     {
-      "title": "The Best Video Games of 2026 - Bloomberg",
-      "description": "From GTA VI to Big Walk, here are our favorite games of the year",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/the-best-video-games-of-2026",
-      "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iTScTZqLTLJI/v0/1200x675.jpg",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-18T18:00:01Z"
+      "title": "Novel Way to Slow AI Hacks: Distract Bots With Games - Newser",
+      "description": "Study suggests intruders can waste a lot of time playing Tetris and Frogger",
+      "url": "https://www.newser.com/story/401690/novel-way-to-slow-ai-hacks-distract-bots-with-games.html",
+      "urlToImage": "https://cdn.newser.com/image/1731353-12-20261219165118.jpeg",
+      "source": "Newser",
+      "publishedAt": "2026-12-19T22:21:00Z"
     },
     {
-      "title": "Without Kratos, God of War Laufey Is a Bold, Exciting Opportunity to Expand His Universe - IGN",
-      "description": "The God of War universe is now bigger than just Greek and Norse mythology, and Laufey's journey in 2027 is a great opportunity to explore just how far beyond Kratos's story it can expand.",
-      "url": "https://www.ign.com/articles/without-kratos-god-of-war-laufey-is-a-bold-exciting-opportunity-to-expand-his-universe",
-      "urlToImage": "https://assets-prd.ignimgs.com/2026/12/15/lookback-lookforward-god-of-war-laufey-blogroll-1797336876923.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "title": "Apple is building Siri AI agents to run on your device - 9to5Mac",
+      "description": "A new Apple job listing details work on Siri AI agents that can complete tasks on your device, with a billion users in mind.",
+      "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
+      "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/Seeing-Siri-AI-in-action-has-me-excited-for-the-future.jpg?quality=82&strip=all&resize=1200,628",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-19T22:11:00Z"
+    },
+    {
+      "title": "Tales of the Abyss Reprise dev explains why Luke is now the only playable character - Nintendo Everything",
+      "description": "Tales of the Abyss Reprise producer Yuki Ishikawa has commented on the decision to have Luke be the only playable character in the game. This is a big change from the first release of the RPG. In the original version, you were able to play as a variety of cha…",
+      "url": "https://nintendoeverything.com/tales-of-the-abyss-reprise-dev-explains-why-only-luke-is-playable/",
+      "urlToImage": "https://nintendoeverything.com/wp-content/uploads/Tales-of-the-Abyss-Reprise-why-only-Luke-is-playable.jpg",
+      "source": "Nintendoeverything.com",
+      "publishedAt": "2026-12-19T21:48:35Z"
+    },
+    {
+      "title": "James Bond Will Return In a ‘007 First Light’ Sequel - Gizmodo",
+      "description": "Less than a year after launch, IO Interactive's '007 First Light' already has a sequel guaranteed.",
+      "url": "https://gizmodo.com/james-bond-will-return-in-a-007-first-light-sequel-2000854418",
+      "urlToImage": "https://gizmodo.com/app/uploads/2025/09/007-bondgame-hed-1200x675.jpg",
+      "source": "Gizmodo.com",
+      "publishedAt": "2026-12-19T19:50:50Z"
+    },
+    {
+      "title": "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev - IGN",
+      "description": "The secret identity of the developer behind viral indie game Megabonk has been revealed to be none other than YouTuber DaniDev.",
+      "url": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
+      "urlToImage": "https://assets-prd.ignimgs.com/2025/10/06/megabonk-quickreview-blogroll-1759785792647.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "source": "IGN",
-      "publishedAt": "2026-12-18T18:00:00Z"
+      "publishedAt": "2026-12-19T19:28:19Z"
     },
     {
-      "title": "Christmas Clash HS Invite - Brackets - FloWrestling",
-      "description": "Watch Christmas Clash HS Invite live on FloWrestling!",
-      "url": "https://www.flowrestling.org/events/16636383-christmas-clash-hs-invite/brackets",
-      "urlToImage": "https://www.trackwrestling.com/images/gb_50.png",
-      "source": "Flowrestling.org",
-      "publishedAt": "2026-12-18T17:42:45Z"
+      "title": "Atlus Launches Metaphor: ReFantazio Localization Survey Seeking Feedback on Writing, Dialogue, and Character Portrayals - Noisy Pixel",
+      "description": "Atlus has launched a new 15-minute Metaphor: ReFantazio localization survey, seeking player feedback on dialogue quality, grammatical issues, unnatural writing, character portrayals, and potentially offensive dialogue across different regions. The survey is a…",
+      "url": "https://noisypixel.net/metaphor-refantazio-localization-survey-writing-dialogue-feedback/",
+      "urlToImage": "https://noisypixel.net/wp-content/uploads/2024/07/metaphor-re-fantazio-1-1.png",
+      "source": "Noisy Pixel",
+      "publishedAt": "2026-12-19T19:10:55Z"
+    },
+    {
+      "title": "This Might Be the World’s Most Primitive Racing Game - The Drive",
+      "description": "It barely seems like a video game today, but in the 1970s, Mattel's Auto Race was on the cutting edge of gaming tech.",
+      "url": "https://www.thedrive.com/news/this-might-be-the-worlds-most-primitive-racing-game",
+      "urlToImage": "https://www.thedrive.com/wp-content/uploads/2026/12/935835454_1185019970705321_7000049514489008465_n.jpeg?quality=85&w=1200",
+      "source": "The Drive",
+      "publishedAt": "2026-12-19T19:00:00Z"
+    },
+    {
+      "title": "'This Is an Inside Job': PS5's Social Engineering Scandal Gets Bleaker by the Day - Push Square",
+      "description": "Accusations of user info being leaked or sold",
+      "url": "https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day",
+      "urlToImage": "https://images.pushsquare.com/e8508b331f174/1280x720.jpg",
+      "source": "Push Square",
+      "publishedAt": "2026-12-19T18:30:00Z"
+    },
+    {
+      "title": "These 12 Four-Door Sedans Are Ready To Take On Any Sports Car - CarScoops",
+      "description": "These days, there are more than a few four-door sedans that can take on the sports car segment. These 12 are our picks for the current best-of-the-best.",
+      "url": "https://www.carscoops.com/2345210/four-door-sedans-take-on-sports-cars/",
+      "urlToImage": "https://www.carscoops.com/img/gallery/these-12-four-door-sedans-are-ready-to-take-on-any-sports-car/l-intro-1796926895.jpg",
+      "source": "CarScoops",
+      "publishedAt": "2026-12-19T18:00:00Z"
+    },
+    {
+      "title": "NVIDIA may release the GeForce RTX 6090 and GeForce RTX 6080 in February 2027. - GameGPU",
+      "description": "NVIDIA is preparing to announce GeForce RTX 60 series graphics cards based on the Rubin architecture with GR202, GR203, GR204, and GR206 chips and up to 32 GB of GDDR7.",
+      "url": "https://en.gamegpu.com/news/zhelezo/nvidia-mozhet-vypustit-geforce-rtx-6090-i-geforce-rtx-6080-v-fevrale-2027-goda",
+      "urlToImage": "https://gamegpu.com/images/1_2026/NEWS/Q4/Dec/19/rtx_60_1_gpu.webp",
+      "source": "Gamegpu.com",
+      "publishedAt": "2026-12-19T17:56:07Z"
     }
   ]
 }
