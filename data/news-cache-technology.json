@@ -1,167 +1,159 @@
 {
-  "updatedAt": "2026-12-23T13:35:17.717Z",
+  "updatedAt": "2026-12-24T13:41:03.236Z",
   "country": "us",
   "category": "technology",
   "articles": [
     {
-      "title": "Major Xbox Network outage leaves players unable to sign in or play games online - TrueAchievements",
-      "description": null,
-      "url": "https://www.trueachievements.com/news/xbox-network-outage-down-december-2026",
-      "urlToImage": null,
-      "source": "TrueAchievements",
-      "publishedAt": "2026-12-22T11:24:27Z"
+      "title": "The last-minute gift guide for a tech nerd who already has everything - 9to5Google",
+      "description": "Gifting is definitely more of an art than a science, so we’ve rounded up a handful of our favorite products,...",
+      "url": "http://9to5google.com/2026/12/23/some-gifts-that-might-be-perfect-for-the-tech-nerd-who-already-has-everything/",
+      "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gifts-for-tech-nerds.jpg?quality=82&strip=all&resize=1200,628",
+      "source": "9to5google.com",
+      "publishedAt": "2026-12-23T13:41:00Z"
     },
     {
-      "title": "Can Microsoft Finally ‘De-Enshittify’ Windows 11? - Gizmodo",
-      "description": null,
-      "url": "https://gizmodo.com/microsoft-windows-11-fixes-2000854273",
-      "urlToImage": null,
-      "source": "Gizmodo.com",
-      "publishedAt": "2026-12-22T11:00:00Z"
+      "title": "Return to Tallarn with the new Journal Tactica - Warhammer Community",
+      "description": "The Warhammer: The Horus Heresy Studio chats about the new rules supplement.",
+      "url": "https://www.warhammer-community.com/articles/f85xplor/return-to-tallarn-with-the-new-journal-tactica",
+      "urlToImage": "https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/thh_botp2-dec23-2-share-0rewnql3qf.jpg",
+      "source": "Warhammer-community.com",
+      "publishedAt": "2026-12-23T12:56:08Z"
     },
     {
-      "title": "LPDIMM Memory Integrates LPDDR5 DRAM on Pluggable SODIMM Sticks, Brings 20% Lower Cost & 60% Power Reduction While Offering Similar or Better Performance - Wccftech",
-      "description": "Longsys developed a new memory form factor which it's calling LPDIMM, as it combines LPDDR5 DRAM with SODIMM sticks for cost effectiveness.",
-      "url": "https://wccftech.com/lpdimm-memory-lpddr5-dram-pluggable-sodimm-sticks-lower-cost-better-performance/",
-      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/LPDIMM-Memory.jpg",
-      "source": "Wccftech",
-      "publishedAt": "2026-12-22T07:25:44Z"
-    },
-    {
-      "title": "Metacritic Reveals \"The Worst Video Games Of 2026\" - Nintendo Life",
-      "description": "Did you play any of these games?",
-      "url": "https://www.nintendolife.com/news/2026/12/metacritic-reveals-the-worst-video-games-of-2026",
-      "urlToImage": "https://images.nintendolife.com/f4a8efe8681d7/1280x720.jpg",
-      "source": "Nintendo Life",
-      "publishedAt": "2026-12-22T06:30:00Z"
-    },
-    {
-      "title": "Galaxy S27's Exynos 2700 chip goes official with up to 33% more powerful GPU - SamMobile",
-      "description": "Samsung unveils the 2nm Exynos 2700 with up to 19% faster CPU, 50% better AI efficiency, 8K APV video, and improved thermals.",
-      "url": "https://www.sammobile.com/news/galaxy-s27-exynos-2700-chip-official-33-percent-more-powerful-gpu/",
-      "urlToImage": "https://www.sammobile.com/wp-content/uploads/2026/12/Samsung-Exynos-2700-Processor.jpg",
-      "source": "SamMobile",
-      "publishedAt": "2026-12-22T03:44:00Z"
-    },
-    {
-      "title": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns - Nintendo Life",
-      "description": "Here are the best-selling games of November in the US",
-      "url": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
-      "urlToImage": "https://images.nintendolife.com/e579e5955660a/1280x720.jpg",
-      "source": "Nintendo Life",
-      "publishedAt": "2026-12-22T03:30:00Z"
-    },
-    {
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks - The Hacker News",
-      "description": "Apple patches CVE-2026-145459, an iOS code execution flaw that may have been exploited in sophisticated attacks against targeted individuals.",
-      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1600/apple-iphone.jpg",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers - The Hacker News",
+      "description": "In tests, a DNSSEC flaw let BIND, Knot Resolver and PowerDNS Recursor mark forged addresses for nonexistent parent-zone names as authenticated.",
+      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKSCynIuNbXm-43phJhhIp1x-kJKrVoGSNt_cBiygzxv_7lkYzNb973NSjSIv6HBkVp0A03EjYpmtiGQmeyyBoMALYS4nttM1XGqFHudwQACBZfXQEfxN9AIrVfCT5Wv5h-Y8Oa1p4vgDsK8Ee8The2CFaTg97P98VB3xEAxUMPKGmoDyDgAzNbJolW2I/s1600/dnssec.jpg",
       "source": "Internet",
-      "publishedAt": "2026-12-22T02:39:00Z"
+      "publishedAt": "2026-12-23T12:56:00Z"
     },
     {
-      "title": "Asus ROG Announce a Range of Exciting New OLED Monitors for CES 2027 - TFTCentral",
-      "description": "All the latest news and announcements from Asus from CES 2027, including loads of new OLED monitors and exciting new features",
-      "url": "https://tftcentral.co.uk/articles/asus-rog-announce-a-range-of-exciting-new-oled-monitors-for-ces-2027",
-      "urlToImage": "https://tftcentral.co.uk/wp-content/uploads/2026/12/ROG-Swift-OLED-PG32UCDN_scenario-2-featured.jpg",
-      "source": "Tftcentral.co.uk",
-      "publishedAt": "2026-12-22T02:00:00Z"
+      "title": "Ars Technica’s top video games of 2026 - Ars Technica",
+      "description": "Wait, were there games released this year that weren't GTA VI?",
+      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+      "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-games-2026-1152x648.jpg",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-23T12:00:48Z"
     },
     {
-      "title": "UPDATE: 'I'm Truly Sorry' Says RGG Studio Head In Response To Backlash At Recent Comments Regarding Female Yakuza Players - Game Informer",
-      "description": "Ahead of the launch of RGG Studio's highly anticipated game Stranger Than Heaven, the head of the Yakuza developer is under fire for his stance on creating for female fans. - Game Informer",
-      "url": "https://gameinformer.com/2026/12/17/update-im-truly-sorry-says-rgg-studio-head-in-response-to-backlash-at-recent-comments",
-      "urlToImage": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/17/b807c1e9/Yokoyama.jpg.webp",
+      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users - CNBC",
+      "description": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+      "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108576477-1797974454500-gettyimages-2308901660-XGETI_TC_128723.jpeg?v=1797974494&w=1920&h=1080",
+      "source": "CNBC",
+      "publishedAt": "2026-12-23T12:00:01Z"
+    },
+    {
+      "title": "Ex-Rockstar Dev Says AI Makes Grand Theft Auto VI the Last “90% Human-Engineered” Game, as a “GTA-Lite” Nears in 18 Months - Wccftech",
+      "description": "Ex-Rockstar dev Joe Rubino says Grand Theft Auto VI may be the last 90% human-engineered game and predicts a GTA-lite in 18 months",
+      "url": "https://wccftech.com/ex-rockstar-dev-ai-grand-theft-auto-vi-last-human-engineered-game/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI-Last-Human-Engineered-Game-1920x1080.jpeg",
+      "source": "Wccftech",
+      "publishedAt": "2026-12-23T11:48:34Z"
+    },
+    {
+      "title": "Apple just revealed how much babying its iPhone Duo needs - PhoneArena",
+      "description": null,
+      "url": "https://www.phonearena.com/news/steps-to-take-care-of-iphone-duo_id185737",
+      "urlToImage": null,
+      "source": "PhoneArena",
+      "publishedAt": "2026-12-23T07:35:07Z"
+    },
+    {
+      "title": "Hollow Knight: Silksong free expansion ‘Steelslayer’ announced - Gematsu",
+      "description": "Team Cherry has announced Hollow Knight: Silksong free expansion “Steelslayer.” It will launch in 2027.",
+      "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+      "urlToImage": "https://www.gematsu.com/wp-content/uploads/2026/12/Steelslayer-Ann_12-23-26.jpg",
+      "source": "Gematsu",
+      "publishedAt": "2026-12-23T05:19:19Z"
+    },
+    {
+      "title": "Sonic Racing: CrossWorlds X Evangelion Year Two DLC Launches Next Month - Nintendo Life",
+      "description": "\"Drift through Tokyo-III\"",
+      "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month",
+      "urlToImage": "https://images.nintendolife.com/f653836494c83/1280x720.jpg",
+      "source": "Nintendo Life",
+      "publishedAt": "2026-12-23T03:45:00Z"
+    },
+    {
+      "title": "Resident Evil Requiem Producer Shares New Details About Echoes of Spencer - GamerBraves",
+      "description": null,
+      "url": "https://www.gamerbraves.com/resident-evil-requiem-producer-shares-new-details-about-echoes-of-spencer/",
+      "urlToImage": null,
+      "source": "Gamerbraves.com",
+      "publishedAt": "2026-12-23T03:24:14Z"
+    },
+    {
+      "title": "Galaxy Watch Ultra Gets Big One UI 9 Update - Droid Life",
+      "description": null,
+      "url": "https://www.droid-life.com/2026/12/22/galaxy-watch-ultra-gets-big-one-ui-9-update/",
+      "urlToImage": null,
+      "source": "Droid Life",
+      "publishedAt": "2026-12-23T00:28:41Z"
+    },
+    {
+      "title": "The 6 things we want most from GTA 6 Online - PC Gamer",
+      "description": "Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/BMnB7YBg5GGG7phGyXkC5a-2560-80.jpg",
+      "source": "PC Gamer",
+      "publishedAt": "2026-12-23T00:18:56Z"
+    },
+    {
+      "title": "VODKA's unofficial GTA VI PC port disappears from GitHub after Take-Two DMCA notice - Inven Global",
+      "description": "GitHub has disabled VODKA, a project that Take-Two Interactive says helps run leaked console builds of Grand Theft Auto VI on PC, after processing a copyright takedown notice from the publisher posted",
+      "url": "https://www.invenglobal.com/articles/30359/vodkas-unofficial-gta-vi-pc-port-disappears-from-github-after-take-two-dmca-notice",
+      "urlToImage": "https://static.invenglobal.com/upload/image/2026/12/23/i1797984456213514.jpeg",
+      "source": "InvenGlobal",
+      "publishedAt": "2026-12-23T00:11:29Z"
+    },
+    {
+      "title": "Professor Layton and the New World of Steam Review: Lacking Innovation - Game Informer",
+      "description": "Professor Layton and the New World of Steam (Switch 2) Review – 6.5/10: I wish the famed detective had returned with more of a splash, but Layton's latest is just a mild puff of steam. - Game Informer",
+      "url": "https://gameinformer.com/review/professor-layton-and-the-new-world-of-steam/lacking-innovation",
+      "urlToImage": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/22/0670258a/professor_layton_and_the_new_world_of_steam_4.jpg.webp",
       "source": "Gameinformer.com",
-      "publishedAt": "2026-12-22T00:46:10Z"
+      "publishedAt": "2026-12-22T23:14:00Z"
     },
     {
-      "title": "You Can Claim These Free Steam Games in December 2026 - Forbes",
-      "description": null,
-      "url": "https://www.forbes.com/sites/brianmazique/2026/12/21/pc-players-can-grab-these-free-steam-games-and-holiday-giveaways-before-december-ends/",
-      "urlToImage": null,
-      "source": "Forbes",
-      "publishedAt": "2026-12-22T00:39:13Z"
+      "title": "Microsoft Isn’t Done Cutting Windows 11’s RAM Usage, With More Optimizations Coming In January 2027 Alongside Welcome Quality-Of-Life Improvements - Wccftech",
+      "description": "Microsoft will test further Windows 11 RAM usage reductions in January 2027, alongside ongoing improvements to Windows Search and Bluetooth audio.",
+      "url": "https://wccftech.com/microsoft-isnt-done-cutting-windows-11s-ram-usage-with-more-optimizations-coming-in-january-2027-alongside-welcome-quality-of-life-improvements/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-11.jpg",
+      "source": "Wccftech",
+      "publishedAt": "2026-12-22T22:00:19Z"
     },
     {
-      "title": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing] - 9to5Google",
-      "description": "The monthly “Google System Release Notes” primarily detail what’s new in Play services, Play Store, and Play system update across...",
-      "url": "http://9to5google.com/2026/12/21/december-2026-google-system-updates/",
-      "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2025/01/google-play-services-2.jpg?quality=82&strip=all&resize=1200,628",
-      "source": "9to5google.com",
-      "publishedAt": "2026-12-21T23:45:00Z"
+      "title": "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working - IGN",
+      "description": "Rockstar Games attempted to have GTA 6's endgame take place after the events of the main story, but felt it wasn't working.",
+      "url": "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working",
+      "urlToImage": "https://assets-prd.ignimgs.com/2026/12/22/gta-6-jason-bruised-1797971760039.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "source": "IGN",
+      "publishedAt": "2026-12-22T21:01:24Z"
     },
     {
-      "title": "Samsung Introduces Bottom Audio Channel With Premium 2027 Soundbar - CNET",
-      "description": "The Samsung HW-Q1000J is a Dolby Atmos soundbar that makes footsteps sound like they're coming from below you.",
-      "url": "https://www.cnet.com/tech/samsung-bottom-audio-channel-premium-2027-soundbar/",
-      "urlToImage": "https://www.cnet.com/wp-content/uploads/sites/2/Samsung-Q1000J.jpg",
-      "source": "CNET",
-      "publishedAt": "2026-12-21T23:09:00Z"
+      "title": "Saber’s CEO talks unfiltered about Star Wars: Knights of the Old Republic remakes, their mysterious Jurassic Park game and more - Game File | Stephen Totilo",
+      "description": "We even briefly discussed the future of SnowRunner.",
+      "url": "https://www.gamefile.news/p/sabers-ceo-on-kotor-remake-jurassic-park-survival-turok",
+      "urlToImage": "https://substackcdn.com/image/fetch/$s_!1ROV!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F05afc5f7-1410-4488-a6e2-aa0c5c18ede8_1920x1080.jpeg",
+      "source": "Gamefile.news",
+      "publishedAt": "2026-12-22T19:48:46Z"
     },
     {
-      "title": "1972 Oldsmobile 442 Hardtop in Pinehurst Green Heads to Bring a Trailer With a 455 Rocket V8 - stupidDOPE",
-      "description": null,
-      "url": "https://stupiddope.com/2026/12/1972-oldsmobile-442-hardtop-coupe-bring-a-trailer-lot-280911/",
-      "urlToImage": null,
-      "source": "Stupiddope.com",
-      "publishedAt": "2026-12-21T22:56:47Z"
+      "title": "60+ Of The Best Switch 1 & 2 Games Discounted In Nintendo's 'Play The Hits' Sale (North America) - Nintendo Life",
+      "description": "Every game we scored 9/10 or higher",
+      "url": "https://www.nintendolife.com/guides/60plus-of-the-best-switch-1-and-2-games-discounted-in-nintendos-play-the-hits-sale-north-america",
+      "urlToImage": "https://images.nintendolife.com/aa4bfdf59ce96/1280x720.jpg",
+      "source": "Nintendo Life",
+      "publishedAt": "2026-12-22T19:41:17Z"
     },
     {
-      "title": "Reading on the go? These mini e-readers will fit in your pocket - NBC News",
-      "description": "Looking for a small e-reader? These pocket-size picks fit in a jacket or bag, hold your whole library and let you read anywhere without phone distractions.",
-      "url": "https://www.nbcnews.com/select/shopping/best-pocket-e-readers-rcna615823",
-      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261221-ereaders-worth-it-dj-main-0f84eb.jpg",
-      "source": "NBC News",
-      "publishedAt": "2026-12-21T22:52:40Z"
-    },
-    {
-      "title": "Essay | Why Scientists Believe a Multiverse Is Possible - WSJ",
-      "description": "The quantum physics underlying one of the universe’s most out-there theories",
-      "url": "https://www.wsj.com/science/physics/the-real-quantum-physics-behind-hollywoods-multiverse-obsession-fd59bc36",
-      "urlToImage": "https://images.wsj.net/im-71778709/social",
-      "source": "The Wall Street Journal",
-      "publishedAt": "2026-12-21T22:31:32Z"
-    },
-    {
-      "title": "Final Fantasy X Is The Platonic Ideal Of A Final Fantasy Game - Kotaku",
-      "description": "25 years later, it’s still Square Enix’s best",
-      "url": "https://kotaku.com/final-fantasy-x-is-the-platonic-ideal-of-a-final-fantasy-game-2001011743",
-      "urlToImage": "https://kotaku.com/app/uploads/2026/12/ffx-event-018.jpg",
-      "source": "Kotaku",
-      "publishedAt": "2026-12-21T22:20:45Z"
-    },
-    {
-      "title": "‘Star Wars: Knights of the Old Republic’ Remake Team on Player Character Changes, ‘Very Difficult 24 Hours’ Amid Pre-Game Awards Leak - Variety",
-      "description": "The \"Star Wars: Knights of the Old Republic\" remake team responds to the pre-Game Awards leak and explains new player character details.",
-      "url": "https://variety.com/2026/gaming/news/star-wars-knights-of-the-old-republic-leak-player-details-1236981651/",
-      "urlToImage": "https://variety.com/wp-content/uploads/2026/12/Star-Wars-Knights-of-the-Old-Republic.jpg?w=1000&h=563&crop=1",
-      "source": "Variety",
-      "publishedAt": "2026-12-21T21:53:00Z"
-    },
-    {
-      "title": "An AI Bro Used AI to Rip Off a Game that an Indie Developer Spent Five Years of His Life Making to Punish Him For Being Against AI - Futurism",
-      "description": "An AI booster bragged about cloning an indie developer's game so he could teach them a lesson for being anti-AI.",
-      "url": "https://futurism.com/artificial-intelligence/ai-steal-video-game-anti-ai",
-      "urlToImage": "https://futurism.com/wp-content/uploads/2026/12/ai-bros-rip-off-game-indie-developer.jpg?quality=85&w=1200",
-      "source": "Futurism",
-      "publishedAt": "2026-12-21T20:27:00Z"
-    },
-    {
-      "title": "Apple will launch 22+ new products next year, here’s what’s coming - 9to5Mac",
-      "description": "Apple has a huge roadmap of new products rumored to launch in 2027. Here's everything that's coming next year.",
-      "url": "https://9to5mac.com/2026/12/21/apple-will-launch-22-new-products-next-year-heres-whats-coming/",
-      "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/iphone-19-pro-20-anniversary-max.jpg?quality=82&strip=all&resize=1200,628",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-21T19:53:00Z"
-    },
-    {
-      "title": "Google Home update brings big Automations upgrade, Nest Cam video improvements - 9to5Google",
-      "description": "Just a few days after its last update, Google Home is rolling out another update with a big upgrade for...",
-      "url": "http://9to5google.com/2026/12/21/google-home-automations-help-me-create-update/",
-      "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/google-home-ask-home-1.jpg?quality=82&strip=all&resize=1200,628",
-      "source": "9to5google.com",
-      "publishedAt": "2026-12-21T19:15:00Z"
+      "title": "Google’s Green Light AI cuts traffic stops up to 30% with no new gear - Chrome Unboxed",
+      "description": "We spend a lot of time around here talking about AI on phones, laptops, and inside the browser, so it is genuinely refreshing when Google pulls back the curtain on a project tackling something far more tangible - like the misery of hitting four red lights in …",
+      "url": "https://chromeunboxed.com/googles-green-light-ai-cuts-traffic-stops-up-to-30-with-no-new-gear/",
+      "urlToImage": "https://chromeunboxed.com/wp-content/uploads/2026/12/GoogleGreenLight.webp",
+      "source": "Chrome Unboxed",
+      "publishedAt": "2026-12-22T19:39:36Z"
     }
   ]
 }
