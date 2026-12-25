@@ -1,135 +1,143 @@
 {
-  "updatedAt": "2026-12-24T13:41:03.312Z",
+  "updatedAt": "2026-12-25T13:33:05.232Z",
   "country": "us",
   "category": "business",
   "articles": [
     {
-      "title": "US economy grew at a 4.3% pace in third quarter - Fox Business",
-      "description": null,
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04TENOaHd2STRyRV9YdkpvYm1CMEE0RkJ4bm53RzhQUU1MdDk0eWw0dkhEc05MZW5mNGpSQ3NwRHRjWk1wX0RrYUZzS2FEUkNOQTVNcURMZXdOSGRRN3RlQ3JYeFVyekRRSUpxRtIBckFVX3lxTFAzLTdlLWFETWVaV3BxQU83cmV3RDBva1BnSzllak5hMnlYMF9jVGh0aF9fT3FpeHMwVk5FSUlaNlM4OVY0UERWU3FDYjlfdHJsQWR4MzBOWUZIckZGR2R2akZfdF9xa1BHbnVhdk0yRkNCZw?oc=5",
-      "urlToImage": null,
-      "source": "Google News",
-      "publishedAt": "2026-12-23T13:41:00Z"
-    },
-    {
-      "title": "Trump warns China chip curbs could force trade war, hinting at veto - Axios",
-      "description": "The House and Senate passed the package of curbs unanimously earlier this week.",
-      "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto",
-      "urlToImage": "https://images.axios.com/CP3edCfbCmW9_YdNnuMZnFtHaAc=/0x622:7260x4705/1366x768/2026/12/23/1798026173639.jpeg",
-      "source": "Axios",
-      "publishedAt": "2026-12-23T12:34:33Z"
-    },
-    {
-      "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race - CNBC",
-      "description": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
-      "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108576307-1797958743810-JJ_Photo_Springhouse_Scientist_0626.jpg?v=1797959150&w=1920&h=1080",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands - CNBC",
+      "description": "A Dutch court on Thursday ordered Meta to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed a threat to privacy.",
+      "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108200613-1758197176145-gettyimages-2235448391-META_CONNECT.jpeg?v=1764692125&w=1920&h=1080",
       "source": "CNBC",
-      "publishedAt": "2026-12-23T12:00:01Z"
+      "publishedAt": "2026-12-24T11:39:39Z"
     },
     {
-      "title": "Subaru tops best car brands for 2027. Tesla makes a big leap - USA Today",
-      "description": "Consumer Reports ranked 30 automakers for 2027. Subaru finished first, Tesla climbed to fifth and Jeep landed last. See the rankings.",
-      "url": "https://www.usatoday.com/story/cars/research/2026/12/23/consumer-reports-best-car-brands-2027-rankings/93337011007/",
-      "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/04/02/USAT/89433499007-20260401-cars-nyc-auto-show-wildest-0052.jpg?crop=5999,3375,x0,y312&width=3200&height=1801&format=pjpg&auto=webp",
-      "source": "USA Today",
-      "publishedAt": "2026-12-23T11:53:00Z"
+      "title": "Altman says AI 'models now smarter than people in important ways,' calls for regulation - Mashable",
+      "description": "Not the warmest and fuzziest holiday message.",
+      "url": "https://mashable.com/tech/altman-ai-models-smarter-than-people-calls-regulation",
+      "urlToImage": "https://helios-i.mashable.com/imagery/articles/001XbmXiz3I8i1Z1PrHlgD8/hero-image.fill.size_1200x675.v1798068366.jpg",
+      "source": "Mashable",
+      "publishedAt": "2026-12-24T10:40:54Z"
     },
     {
-      "title": "Allstate cut hundreds of tech jobs the week before its cyber nightmare began - Business Insider",
-      "description": "Allstate responded to a weekslong cyberattack with a tech team that had just been shrunk.",
-      "url": "https://www.businessinsider.com/allstate-laid-off-tech-it-team-before-outage-ai-cyberattack-2026-12#article",
-      "urlToImage": "https://i.insider.com/6b2ad545f01f46e4f1d6dae4?width=1200&format=jpeg",
-      "source": "Business Insider",
-      "publishedAt": "2026-12-23T11:00:00Z"
+      "title": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap - Bloomberg.com",
+      "description": "The S&P 500 is on track for its first back-to-back weekly gains since early September as a recovery in artificial intelligence stocks builds further in the run-up to Christmas.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
+      "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iDUCzqZD3OTs/v0/1200x800.jpg",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-24T08:42:26Z"
     },
     {
-      "title": "What's next for Starship? SpaceX rocket is headed to the historic Space Coast - Space",
-      "description": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
-      "urlToImage": "https://cdn.mos.cms.futurecdn.net/NyRSEAjUPHx5iWokh9z2fg-2560-80.jpg",
-      "source": "Space.com",
-      "publishedAt": "2026-12-23T11:00:00Z"
+      "title": "Could Nvidia Stock Really Fall to $62 a Share? - The Motley Fool",
+      "description": "Once upon a time, Nvidia's earnings shrank by more than half in a single year. Could it happen again?",
+      "url": "https://www.fool.com/investing/2026/12/24/could-nvidia-stock-really-fall-to-62-a-share/",
+      "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1a4bae1da4a05d0d0e00a764e0d498057cecc411-3240x2160.jpg&w=1200&op=resize",
+      "source": "Motley Fool",
+      "publishedAt": "2026-12-24T07:17:01Z"
     },
     {
-      "title": "Scoop: New AI breakthroughs cut encryption's survival clock - Axios",
-      "description": "A wave of AI-assisted cryptography research is upending corporate upgrade timelines.",
-      "url": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
-      "urlToImage": "https://images.axios.com/KBdykMetwY-nORoVpTS8tyOLmtQ=/1366x768/smart/2025/04/21/185755-1745261875204.jpg",
-      "source": "Axios",
-      "publishedAt": "2026-12-23T10:20:07Z"
+      "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates - CNBC",
+      "description": "Investors were encouraged by the extended truce, which is a small thaw in increasingly chilly conditions in the U.S.-China chip trade.",
+      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108576906-1798046336839-NYSE_Traders-OB-Photo-AS-20261222-PRESS-08.jpg?v=1798046422&w=1920&h=1080",
+      "source": "CNBC",
+      "publishedAt": "2026-12-24T05:40:55Z"
     },
     {
-      "title": "How Amazon coders are reckoning with the biggest question of their careers - Business Insider",
-      "description": "Amazon CEO Andy Jassy's push for a leaner company is turning software engineers into managers of AI agents and reshaping their career prospects.",
-      "url": "https://www.businessinsider.com/amazon-ai-reset-career-ladder-software-engineers-2026-12#article",
-      "urlToImage": "https://i.insider.com/6b2a8e62f01f46e4f1d6d8b6?width=1200&format=jpeg",
-      "source": "Business Insider",
-      "publishedAt": "2026-12-23T10:12:00Z"
+      "title": "Power outage catches travelers off guard at RDU Airport - WRAL",
+      "description": "A power outage left parts of Raleigh-Durham International Airport in the dark for several hours Wednesday night amid the holiday travel rush before lights came back on in Terminal 1 around 10:45 p.m.",
+      "url": "https://www.wral.com/news/local/rdu-airport-power-outage-december-2026/",
+      "urlToImage": "https://assets.wral.com/e1cb0c7e-7b88-4be5-ac2b-eaf4a5272be2?w=1200&h=630&height=630",
+      "source": "WRAL.com",
+      "publishedAt": "2026-12-24T04:02:36Z"
     },
     {
-      "title": "‘We can survive off-grid’: Sam Altman has reinforced basements and a $2.2 million ranch power plan - Fortune",
-      "description": "The OpenAI CEO says he has reinforced basements, but nothing he would call a bunker. “There’s no bunker with firearms on the wall,” he said.",
-      "url": "https://fortune.com/2026/12/23/sam-altman-napa-valley-ranch-bunker-openai/",
-      "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2297240251.jpg?resize=1200,600",
-      "source": "Fortune",
-      "publishedAt": "2026-12-23T10:09:00Z"
+      "title": "Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows - CNBC",
+      "description": "Japan's finance ministry plans to sell $1.04 trillion in government bonds in the fiscal year starting next April.",
+      "url": "https://www.cnbc.com/2026/12/24/japan-to-keep-annual-government-bond-sales-steady-at-1-trillion-in-next-fiscal-year-document-shows.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108079843-1735173180425-2024-12-25T083716Z_2060792424_RC27WBAUULME_RTRMADP_3_JAPAN-ECONOMY-BUDGET.JPG?v=1735173243&w=1920&h=1080",
+      "source": "CNBC",
+      "publishedAt": "2026-12-24T02:18:00Z"
     },
     {
-      "title": "Before patients can get psychedelics, the DEA has to relax its regulations - NPR",
-      "description": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
-      "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+104/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb0%2F24%2F7916ac214b89b0c171e17c3dca97%2Fgettyimages-2198739378.jpg",
-      "source": "NPR",
-      "publishedAt": "2026-12-23T10:00:00Z"
+      "title": "Here's Where Nvidia Will Be by 2030 - The Motley Fool",
+      "description": "Nvidia's business could triple to quadruple if its projection is right.",
+      "url": "https://www.fool.com/investing/2026/12/23/heres-where-nvidia-will-be-by-2030/",
+      "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F74372854f62bf251461904d7211cf8a30d4d81e8-1280x720.png&w=1200&op=resize",
+      "source": "Motley Fool",
+      "publishedAt": "2026-12-24T02:15:00Z"
     },
     {
-      "title": "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes - WSJ",
+      "title": "McDonald’s worker beaten unconscious after drink-order dispute - KOB 4",
+      "description": "A McDonald's worker was beaten unconscious over a wrong drink order — and a child witnessed it all.",
+      "url": "https://www.kob.com/new-mexico/mcdonalds-worker-beaten-unconscious-after-drink-order-dispute/",
+      "urlToImage": "https://www.kob.com/wp-content/uploads/2026/12/McDonalds-worker-beaten-unconscious-after-drink-order-dispute.jpg",
+      "source": "KOB",
+      "publishedAt": "2026-12-24T01:54:11Z"
+    },
+    {
+      "title": "Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It - WSJ",
       "description": null,
-      "url": "https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be",
+      "url": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672",
       "urlToImage": null,
       "source": "The Wall Street Journal",
-      "publishedAt": "2026-12-23T10:00:00Z"
+      "publishedAt": "2026-12-24T01:00:00Z"
     },
     {
-      "title": "Warren’s credit card push threatens to split Democrats - Politico",
-      "description": "The incoming Senate Banking chair wants to capitalize on Trump’s support for credit card interest rate caps. Not all Democrats are on board.",
-      "url": "https://www.politico.com/news/2026/12/23/warren-dems-credit-card-fight-01225119",
-      "urlToImage": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2Fe7%2F89%2F6668fd7c49b18c97327110b2d9b8%2Fu-s-congress-6216.jpg",
-      "source": "Politico",
-      "publishedAt": "2026-12-23T09:45:00Z"
-    },
-    {
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks - BleepingComputer",
-      "description": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild.",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/12/23/servicenow.jpg",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-23T09:34:17Z"
-    },
-    {
-      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks - Bloomberg.com",
-      "description": "Gold edged lower as signs US inflation was moderating did little to change the case for the Federal Reserve to continue hiking interest rates.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
-      "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iffpOvnQ_OI8/v1/1200x800.jpg",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-23T09:22:47Z"
-    },
-    {
-      "title": "Jeff Bezos' divorce cost $5.3 million per day of marriage. MacKenzie Scott is giving it away faster - Fortune",
-      "description": "She donated more than $26 billion between the July 2019 divorce and December 2025, which works out to roughly $11 million a day.",
-      "url": "https://fortune.com/2026/12/23/jeff-bezos-divorce-cost-5-3-million-per-day-he-was-married-mackenzie-scott-philanthropy-26-billion/",
-      "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2297228123-e1797972302613.jpg?resize=1200,600",
-      "source": "Fortune",
-      "publishedAt": "2026-12-23T08:04:00Z"
-    },
-    {
-      "title": "Tesla facing wrongful death lawsuit after Illinois doctor decapitated in Autopilot crash - Fox Business",
-      "description": "The family of an Illinois doctor is suing Tesla for fraud and wrongful death after his Model 3 drove underneath a semi-truck while on Autopilot, shearing off the roof and killing him.",
-      "url": "https://www.foxbusiness.com/technology/tesla-facing-wrongful-death-lawsuit-after-illinois-doctor-decapitated-autopilot-crash",
-      "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/tesla-autopilot-crash.png?ve=1&tl=1",
+      "title": "Judge blocks NYC courier law days after Mamdani-backed delivery overhaul passes - Fox Business",
+      "description": "A federal judge in Manhattan issued a preliminary injunction halting New York City's Local Law 34 courier-deactivation rules for Amazon, Uber and Instacart.",
+      "url": "https://www.foxbusiness.com/politics/judge-blocks-nyc-courier-law-days-after-mamdani-backed-delivery-overhaul-passes",
+      "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/amazon-uber-eats-nyc-law-dec-2026.jpg?ve=1&tl=1",
       "source": "Fox Business",
-      "publishedAt": "2026-12-23T07:13:00Z"
+      "publishedAt": "2026-12-24T00:47:00Z"
+    },
+    {
+      "title": "Walmart's digital price tags test consumer trust and spark fears of higher costs - PBS",
+      "description": "As Americans scramble to wrap up their last-minute holiday shopping, some consumers are worried that retailers are collecting data about them to charge higher prices. Economics correspondent Paul Solman went to Walmart for a firsthand look.",
+      "url": "https://www.pbs.org/newshour/show/walmarts-digital-price-tags-test-consumer-trust-and-spark-fears-of-higher-costs",
+      "urlToImage": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/price-1024x683.jpg",
+      "source": "PBS",
+      "publishedAt": "2026-12-23T23:30:32Z"
+    },
+    {
+      "title": "Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer - Yahoo Finance",
+      "description": "Nvidia (NasdaqGS:NVDA) is reported to have received a planned US$250b chip order from SpaceX for 2027. The proposed purchase could make SpaceX Nvidia's large...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-reported-250-billion-220946760.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/9a40ecd0a68b78beea47e34d053daf091f9842d15181c72d5beec5f4b4c388d9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fe6251d5b66a3d9915d9c3c1b9b27c900.jpg",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-23T22:09:46Z"
+    },
+    {
+      "title": "America’s most affordable new EV is finally rolling off the assembly line [video] - Electrek",
+      "description": "After years of teasers, prototypes, grand openings, and promises of a back-to-basics pickup that won’t cost a fortune, Slate Auto’s...",
+      "url": "http://electrek.co/2026/12/23/americas-most-affordable-new-ev-is-finally-rolling-off-the-assembly-line-video/",
+      "urlToImage": "https://electrek.co/wp-content/uploads/sites/3/2026/12/slate_MAIN.jpg?quality=82&strip=all&resize=1200,628",
+      "source": "Electrek",
+      "publishedAt": "2026-12-23T22:06:00Z"
+    },
+    {
+      "title": "U.S. Stocks Rise as AI Optimism Returns - WSJ",
+      "description": null,
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd",
+      "urlToImage": null,
+      "source": "The Wall Street Journal",
+      "publishedAt": "2026-12-23T21:56:00Z"
+    },
+    {
+      "title": "University Village sells for $776M - The Seattle Times",
+      "description": "The sale price is one of the largest commercial real estate deals the region has seen, a major sign of optimism for Seattle-area retail.",
+      "url": "https://www.seattletimes.com/business/real-estate/university-village-is-sold-to-retail-group-simon-property-for-776m/",
+      "urlToImage": "https://images.seattletimes.com/wp-content/uploads/2026/12/12232026_U-Village_tzr_122338.jpg?d=1200x630",
+      "source": "The Seattle Times",
+      "publishedAt": "2026-12-23T21:21:29Z"
+    },
+    {
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer - The Verge",
+      "description": "Tesla delivered its first driverless Cybercab to a private buyer in Austin, Texas, beating its 2027 deadline and a bet with MKBHD. Here are the major restrictions, subscription fees, and unanswered questions surrounding the $29,995 robotaxi.",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&strip=all&crop=0%2C10.737777045019%2C100%2C78.524445909961&w=1200",
+      "source": "The Verge",
+      "publishedAt": "2026-12-23T21:09:22Z"
     }
   ]
 }

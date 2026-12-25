@@ -1,159 +1,167 @@
 {
-  "updatedAt": "2026-12-24T13:41:03.236Z",
+  "updatedAt": "2026-12-25T13:33:05.157Z",
   "country": "us",
   "category": "technology",
   "articles": [
     {
-      "title": "The last-minute gift guide for a tech nerd who already has everything - 9to5Google",
-      "description": "Gifting is definitely more of an art than a science, so we’ve rounded up a handful of our favorite products,...",
-      "url": "http://9to5google.com/2026/12/23/some-gifts-that-might-be-perfect-for-the-tech-nerd-who-already-has-everything/",
-      "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gifts-for-tech-nerds.jpg?quality=82&strip=all&resize=1200,628",
-      "source": "9to5google.com",
-      "publishedAt": "2026-12-23T13:41:00Z"
+      "title": "Take-Two's Latest DMCA Notice Knocks GTA 6 PC Port \"Vodka\" Off GitHub - TechPowerUp",
+      "description": "Rockstar's parent company, Take-Two Interactive, has been hard at work taking down unofficial GTA 6 PC ports. In its latest DMCA notice, published on December 22, Take-Two names the popular GTA 6 port \"Vodka\" and eight other repositories along with their fork…",
+      "url": "https://www.techpowerup.com/356092/take-twos-latest-dmca-notice-knocks-gta-6-pc-port-vodka-off-github",
+      "urlToImage": "https://www.techpowerup.com/img/tnJSF9ALSWfOnqBr.jpg",
+      "source": "Techpowerup.com",
+      "publishedAt": "2026-12-23T23:38:35Z"
     },
     {
-      "title": "Return to Tallarn with the new Journal Tactica - Warhammer Community",
-      "description": "The Warhammer: The Horus Heresy Studio chats about the new rules supplement.",
-      "url": "https://www.warhammer-community.com/articles/f85xplor/return-to-tallarn-with-the-new-journal-tactica",
-      "urlToImage": "https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/thh_botp2-dec23-2-share-0rewnql3qf.jpg",
-      "source": "Warhammer-community.com",
-      "publishedAt": "2026-12-23T12:56:08Z"
-    },
-    {
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers - The Hacker News",
-      "description": "In tests, a DNSSEC flaw let BIND, Knot Resolver and PowerDNS Recursor mark forged addresses for nonexistent parent-zone names as authenticated.",
-      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKSCynIuNbXm-43phJhhIp1x-kJKrVoGSNt_cBiygzxv_7lkYzNb973NSjSIv6HBkVp0A03EjYpmtiGQmeyyBoMALYS4nttM1XGqFHudwQACBZfXQEfxN9AIrVfCT5Wv5h-Y8Oa1p4vgDsK8Ee8The2CFaTg97P98VB3xEAxUMPKGmoDyDgAzNbJolW2I/s1600/dnssec.jpg",
-      "source": "Internet",
-      "publishedAt": "2026-12-23T12:56:00Z"
-    },
-    {
-      "title": "Ars Technica’s top video games of 2026 - Ars Technica",
-      "description": "Wait, were there games released this year that weren't GTA VI?",
-      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-      "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-games-2026-1152x648.jpg",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-23T12:00:48Z"
-    },
-    {
-      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users - CNBC",
-      "description": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
-      "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108576477-1797974454500-gettyimages-2308901660-XGETI_TC_128723.jpeg?v=1797974494&w=1920&h=1080",
-      "source": "CNBC",
-      "publishedAt": "2026-12-23T12:00:01Z"
-    },
-    {
-      "title": "Ex-Rockstar Dev Says AI Makes Grand Theft Auto VI the Last “90% Human-Engineered” Game, as a “GTA-Lite” Nears in 18 Months - Wccftech",
-      "description": "Ex-Rockstar dev Joe Rubino says Grand Theft Auto VI may be the last 90% human-engineered game and predicts a GTA-lite in 18 months",
-      "url": "https://wccftech.com/ex-rockstar-dev-ai-grand-theft-auto-vi-last-human-engineered-game/",
-      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI-Last-Human-Engineered-Game-1920x1080.jpeg",
-      "source": "Wccftech",
-      "publishedAt": "2026-12-23T11:48:34Z"
-    },
-    {
-      "title": "Apple just revealed how much babying its iPhone Duo needs - PhoneArena",
-      "description": null,
-      "url": "https://www.phonearena.com/news/steps-to-take-care-of-iphone-duo_id185737",
-      "urlToImage": null,
-      "source": "PhoneArena",
-      "publishedAt": "2026-12-23T07:35:07Z"
-    },
-    {
-      "title": "Hollow Knight: Silksong free expansion ‘Steelslayer’ announced - Gematsu",
-      "description": "Team Cherry has announced Hollow Knight: Silksong free expansion “Steelslayer.” It will launch in 2027.",
-      "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
-      "urlToImage": "https://www.gematsu.com/wp-content/uploads/2026/12/Steelslayer-Ann_12-23-26.jpg",
-      "source": "Gematsu",
-      "publishedAt": "2026-12-23T05:19:19Z"
-    },
-    {
-      "title": "Sonic Racing: CrossWorlds X Evangelion Year Two DLC Launches Next Month - Nintendo Life",
-      "description": "\"Drift through Tokyo-III\"",
-      "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month",
-      "urlToImage": "https://images.nintendolife.com/f653836494c83/1280x720.jpg",
-      "source": "Nintendo Life",
-      "publishedAt": "2026-12-23T03:45:00Z"
-    },
-    {
-      "title": "Resident Evil Requiem Producer Shares New Details About Echoes of Spencer - GamerBraves",
-      "description": null,
-      "url": "https://www.gamerbraves.com/resident-evil-requiem-producer-shares-new-details-about-echoes-of-spencer/",
-      "urlToImage": null,
-      "source": "Gamerbraves.com",
-      "publishedAt": "2026-12-23T03:24:14Z"
-    },
-    {
-      "title": "Galaxy Watch Ultra Gets Big One UI 9 Update - Droid Life",
-      "description": null,
-      "url": "https://www.droid-life.com/2026/12/22/galaxy-watch-ultra-gets-big-one-ui-9-update/",
-      "urlToImage": null,
-      "source": "Droid Life",
-      "publishedAt": "2026-12-23T00:28:41Z"
-    },
-    {
-      "title": "The 6 things we want most from GTA 6 Online - PC Gamer",
-      "description": "Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
-      "urlToImage": "https://cdn.mos.cms.futurecdn.net/BMnB7YBg5GGG7phGyXkC5a-2560-80.jpg",
-      "source": "PC Gamer",
-      "publishedAt": "2026-12-23T00:18:56Z"
-    },
-    {
-      "title": "VODKA's unofficial GTA VI PC port disappears from GitHub after Take-Two DMCA notice - Inven Global",
-      "description": "GitHub has disabled VODKA, a project that Take-Two Interactive says helps run leaked console builds of Grand Theft Auto VI on PC, after processing a copyright takedown notice from the publisher posted",
-      "url": "https://www.invenglobal.com/articles/30359/vodkas-unofficial-gta-vi-pc-port-disappears-from-github-after-take-two-dmca-notice",
-      "urlToImage": "https://static.invenglobal.com/upload/image/2026/12/23/i1797984456213514.jpeg",
-      "source": "InvenGlobal",
-      "publishedAt": "2026-12-23T00:11:29Z"
-    },
-    {
-      "title": "Professor Layton and the New World of Steam Review: Lacking Innovation - Game Informer",
-      "description": "Professor Layton and the New World of Steam (Switch 2) Review – 6.5/10: I wish the famed detective had returned with more of a splash, but Layton's latest is just a mild puff of steam. - Game Informer",
-      "url": "https://gameinformer.com/review/professor-layton-and-the-new-world-of-steam/lacking-innovation",
-      "urlToImage": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/22/0670258a/professor_layton_and_the_new_world_of_steam_4.jpg.webp",
-      "source": "Gameinformer.com",
-      "publishedAt": "2026-12-22T23:14:00Z"
-    },
-    {
-      "title": "Microsoft Isn’t Done Cutting Windows 11’s RAM Usage, With More Optimizations Coming In January 2027 Alongside Welcome Quality-Of-Life Improvements - Wccftech",
-      "description": "Microsoft will test further Windows 11 RAM usage reductions in January 2027, alongside ongoing improvements to Windows Search and Bluetooth audio.",
-      "url": "https://wccftech.com/microsoft-isnt-done-cutting-windows-11s-ram-usage-with-more-optimizations-coming-in-january-2027-alongside-welcome-quality-of-life-improvements/",
-      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-11.jpg",
-      "source": "Wccftech",
-      "publishedAt": "2026-12-22T22:00:19Z"
-    },
-    {
-      "title": "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working - IGN",
-      "description": "Rockstar Games attempted to have GTA 6's endgame take place after the events of the main story, but felt it wasn't working.",
-      "url": "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working",
-      "urlToImage": "https://assets-prd.ignimgs.com/2026/12/22/gta-6-jason-bruised-1797971760039.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "title": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing? - IGN",
+      "description": "Call of Duty sales appear to be down and fans seem to be checked out. Are we witnessing the fall of a gaming empire?",
+      "url": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
+      "urlToImage": "https://assets-prd.ignimgs.com/2026/10/28/codmw4thumb-1793203710340.png?width=1280&format=jpg&auto=webp&quality=80",
       "source": "IGN",
-      "publishedAt": "2026-12-22T21:01:24Z"
+      "publishedAt": "2026-12-23T23:15:36Z"
     },
     {
-      "title": "Saber’s CEO talks unfiltered about Star Wars: Knights of the Old Republic remakes, their mysterious Jurassic Park game and more - Game File | Stephen Totilo",
-      "description": "We even briefly discussed the future of SnowRunner.",
-      "url": "https://www.gamefile.news/p/sabers-ceo-on-kotor-remake-jurassic-park-survival-turok",
-      "urlToImage": "https://substackcdn.com/image/fetch/$s_!1ROV!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F05afc5f7-1410-4488-a6e2-aa0c5c18ede8_1920x1080.jpeg",
-      "source": "Gamefile.news",
-      "publishedAt": "2026-12-22T19:48:46Z"
+      "title": "LEGO The Incredibles has been delisted, including on Nintendo Switch - Nintendo Everything",
+      "description": "LEGO The Incredibles has been the latest casualty of a delisting. The game has been removed on digital storefronts, including the Nintendo eShop for Switch (and Switch 2). LEGO The Incredibles originally launched in June 2018. The title has been available dig…",
+      "url": "https://nintendoeverything.com/lego-the-incredibles-has-been-delisted-including-on-nintendo-switch/",
+      "urlToImage": "https://nintendoeverything.com/wp-content/uploads/LEGO-The-Incredibles-delisted.jpg",
+      "source": "Nintendoeverything.com",
+      "publishedAt": "2026-12-23T21:42:15Z"
     },
     {
-      "title": "60+ Of The Best Switch 1 & 2 Games Discounted In Nintendo's 'Play The Hits' Sale (North America) - Nintendo Life",
-      "description": "Every game we scored 9/10 or higher",
-      "url": "https://www.nintendolife.com/guides/60plus-of-the-best-switch-1-and-2-games-discounted-in-nintendos-play-the-hits-sale-north-america",
-      "urlToImage": "https://images.nintendolife.com/aa4bfdf59ce96/1280x720.jpg",
-      "source": "Nintendo Life",
-      "publishedAt": "2026-12-22T19:41:17Z"
+      "title": "Worn & Wound’s Best of 2026 Readers’ Poll: Best Watch Under $1,500 - Worn & Wound",
+      "description": "There’s no doubt that watches are getting more expensive. This year has been filled with grumbling about watches that were once attainable now feeling out of reach, and there never seems to be a new watch released that is unanimously hailed as a great value. …",
+      "url": "https://wornandwound.com/worn-wounds-best-of-2026-readers-poll-best-watch-under-1500/",
+      "urlToImage": "https://wornandwound.com/library/uploads/2026/11/SU_Series04_4_WR.jpg",
+      "source": "Wornandwound.com",
+      "publishedAt": "2026-12-23T19:05:25Z"
     },
     {
-      "title": "Google’s Green Light AI cuts traffic stops up to 30% with no new gear - Chrome Unboxed",
-      "description": "We spend a lot of time around here talking about AI on phones, laptops, and inside the browser, so it is genuinely refreshing when Google pulls back the curtain on a project tackling something far more tangible - like the misery of hitting four red lights in …",
-      "url": "https://chromeunboxed.com/googles-green-light-ai-cuts-traffic-stops-up-to-30-with-no-new-gear/",
-      "urlToImage": "https://chromeunboxed.com/wp-content/uploads/2026/12/GoogleGreenLight.webp",
-      "source": "Chrome Unboxed",
-      "publishedAt": "2026-12-22T19:39:36Z"
+      "title": "Blessing Adeoye Jr.'s 2026 Non-GOTY Awards - Giant Bomb",
+      "description": "Blessing Adeoye Jr.'s 2026 Non-GOTY Awards - A guest list for GiantBomb.com's 2026 Game of the Year extravaganza.",
+      "url": "https://giantbomb.com/articles/blessing-adeoye-jrs-2026-non-goty-awards",
+      "urlToImage": "https://media.giantbomb.com/media--file--bless-12-16-2027.png",
+      "source": "Giantbomb.com",
+      "publishedAt": "2026-12-23T19:00:00Z"
+    },
+    {
+      "title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more - Eurogamer.net",
+      "description": "Silksong's Sea of Sorrow DLC came out just earlier this month, but Team Cherry is wasting no time at all. We now have our first look at 2027's expansion!",
+      "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
+      "urlToImage": "https://assetsio.gnwcdn.com/Hollow-Knight-Silksong-Steelslayer.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "Eurogamer.net",
+      "publishedAt": "2026-12-23T18:53:00Z"
+    },
+    {
+      "title": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\" - Eurogamer.net",
+      "description": "Star Wars: Knights of the Old Republic Remake took years to finally show its face again, but we probably won't be waiting as long for a KOTOR 2 revival.",
+      "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
+      "urlToImage": "https://assetsio.gnwcdn.com/Star-Wars-KOTOR-2.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "Eurogamer.net",
+      "publishedAt": "2026-12-23T18:09:30Z"
+    },
+    {
+      "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying - CNBC",
+      "description": "Wall Street is bullish on SpaceX following the space company's successful catch of two parts of one of its rockets, per several new analyst notes.",
+      "url": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108576780-1798032383102-gettyimages-2311280008-7k1a5904_s6kfhfcs.jpeg?v=1798032403&w=1920&h=1080",
+      "source": "CNBC",
+      "publishedAt": "2026-12-23T18:09:00Z"
+    },
+    {
+      "title": "Eyepatch Wolf’s #11 to #2 Games of 2026 - Giant Bomb",
+      "description": "Eyepatch Wolf’s #11 to #2 Games of 2026 - A guest list for GiantBomb.com's 2026 Game of the Year extravaganza.",
+      "url": "https://giantbomb.com/articles/eyepatch-wolfs-11-to-2-games-of-2026",
+      "urlToImage": "https://media.giantbomb.com/media--file--maxresdefault-12-18-2025.jpg",
+      "source": "Giantbomb.com",
+      "publishedAt": "2026-12-23T18:00:00Z"
+    },
+    {
+      "title": "Xbox Tops Multiple Categories In 'Year In Numbers' 2026 Roundup - Pure Xbox",
+      "description": "Revenue, wishlists, most viewed & more!",
+      "url": "https://www.purexbox.com/news/2026/12/xbox-tops-multiple-categories-in-year-in-numbers-2026-roundup",
+      "urlToImage": "https://images.purexbox.com/a2f1e25801077/1280x720.jpg",
+      "source": "Pure Xbox",
+      "publishedAt": "2026-12-23T17:01:38Z"
+    },
+    {
+      "title": "Apple Warns Screen Protectors Could Damage iPhone Duo Inner Display - MacRumors",
+      "description": "Apple has warned iPhone Duo owners that using a screen protector on the inside of the device could damage the folding display.   Apple's iPhone...",
+      "url": "https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/",
+      "urlToImage": "https://images.macrumors.com/t/AqrzK-nj5wMmpgGD4SJUW-ow6N0=/2500x/article-new/2026/10/iPhone-Duo-Open-large-scaled-feature.jpg",
+      "source": "MacRumors",
+      "publishedAt": "2026-12-23T17:00:10Z"
+    },
+    {
+      "title": "China’s New Qwen-Based 4B AI Model Can Play Games Without Generating Text, Will Run on 8 GB Gaming GPUs - Wccftech",
+      "description": "SenseTime's new Qwen-based SenseNova-Decision-4B AI model plays games without generating text, with an upcoming Q8 version targeting 8 GB gaming GPUs.",
+      "url": "https://wccftech.com/chinas-new-qwen-based-4b-ai-model-can-play-games-without-generating-text-will-run-on-8-gb-gaming-gpus/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/SenseNova-Feature.jpg",
+      "source": "Wccftech",
+      "publishedAt": "2026-12-23T16:42:49Z"
+    },
+    {
+      "title": "Update Your iPhone Now: iOS 27.3.1 Patches a Flaw Linked to a ‘Sophisticated’ Attack - CNET",
+      "description": "Apple’s latest update skips new features to fix a serious security bug and an iCloud Private Relay IP leak.",
+      "url": "https://www.cnet.com/tech/services-and-software/ios-27-3-1-update-fixes/",
+      "urlToImage": "https://www.cnet.com/wp-content/uploads/sites/2/CNET-iOS27-R2-02.jpg",
+      "source": "CNET",
+      "publishedAt": "2026-12-23T16:28:29Z"
+    },
+    {
+      "title": "Leaker Predicts Backlash Over iPhone 18 Downgrades - MacRumors",
+      "description": "Apple is likely to face criticism for several rumored downgrades to the standard iPhone 18, according to the leaker known as \"Instant...",
+      "url": "https://www.macrumors.com/2026/12/23/leaker-predicts-iphone-18-downgrade-backlash/",
+      "urlToImage": "https://images.macrumors.com/t/iXFs7ceTjUeo-mDAjdv9cwD9S-U=/2000x/article-new/2026/12/iphone-18-dummy-model.jpg",
+      "source": "MacRumors",
+      "publishedAt": "2026-12-23T16:11:52Z"
+    },
+    {
+      "title": "I found a web-based Gmail alternative ahead of Google's January 2027 changes - Android Police",
+      "description": "A browser-based alternative to Gmail",
+      "url": "https://www.androidpolice.com/browser-based-alternative-for-gmail/",
+      "urlToImage": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2024/03/gmail-web-app-hero-image.jpg?w=1600&h=900&fit=crop",
+      "source": "Android Police",
+      "publishedAt": "2026-12-23T16:00:10Z"
+    },
+    {
+      "title": "Dylan Bakalar's Top 10 Games of 2026 - Giant Bomb",
+      "description": "Dylan Bakalar's Top 10 Games of 2026 - A guest list for GiantBomb.com's 2026 Game of the Year extravaganza.",
+      "url": "https://giantbomb.com/articles/dylan-bakalars-top-10-games-of-2026",
+      "urlToImage": "https://media.giantbomb.com/media--file--dib-12-22-2026.png",
+      "source": "Giantbomb.com",
+      "publishedAt": "2026-12-23T16:00:00Z"
+    },
+    {
+      "title": "29-Year-Old Video Game ROM Site Gets Taken Offline By AI Malware Attack - Kotaku",
+      "description": "Vimm's Lair is telling users to reinstall Windows and change their passwords",
+      "url": "https://kotaku.com/29-year-old-video-game-rom-site-gets-taken-offline-by-ai-malware-attack-2001012935",
+      "urlToImage": "https://kotaku.com/app/uploads/2026/12/Vimms-lair.jpg",
+      "source": "Kotaku",
+      "publishedAt": "2026-12-23T15:30:08Z"
+    },
+    {
+      "title": "Jury's Still Out in This New Tomb Raider PS5 Greece Gameplay - Push Square",
+      "description": "It looks fine",
+      "url": "https://www.pushsquare.com/news/2026/12/jurys-still-out-in-this-new-tomb-raider-ps5-greece-gameplay",
+      "urlToImage": "https://images.pushsquare.com/3f880924adda2/1280x720.jpg",
+      "source": "Push Square",
+      "publishedAt": "2026-12-23T15:30:00Z"
+    },
+    {
+      "title": "iPhone 20 Pro: Three new features coming next year - 9to5Mac",
+      "description": "Apple has a big iPhone update coming next year for the product's 20th anniversary. Here are three rumored features of the 'iPhone 20 Pro.'",
+      "url": "https://9to5mac.com/2026/12/23/iphone-20-pro-three-new-features-coming-next-year/",
+      "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-19-20-pro-mockup-flare.jpg?quality=82&strip=all&resize=1200,628",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-23T15:19:00Z"
+    },
+    {
+      "title": "Resident Evil Requiem's Grace Becomes the Fourth Member of Babymetal in PS5 DLC - Push Square",
+      "description": "Ratatata",
+      "url": "https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc",
+      "urlToImage": "https://images.pushsquare.com/c510fbf41436e/1280x720.jpg",
+      "source": "Push Square",
+      "publishedAt": "2026-12-23T15:00:00Z"
     }
   ]
 }
