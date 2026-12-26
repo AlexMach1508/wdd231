@@ -1,143 +1,135 @@
 {
-  "updatedAt": "2026-12-25T13:33:05.232Z",
+  "updatedAt": "2026-12-26T12:50:56.958Z",
   "country": "us",
   "category": "business",
   "articles": [
     {
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands - CNBC",
-      "description": "A Dutch court on Thursday ordered Meta to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed a threat to privacy.",
-      "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108200613-1758197176145-gettyimages-2235448391-META_CONNECT.jpeg?v=1764692125&w=1920&h=1080",
-      "source": "CNBC",
-      "publishedAt": "2026-12-24T11:39:39Z"
+      "title": "OpenAI Shares Images From the Wedding Held by Its AI Agents - Gizmodo",
+      "description": "The company's AI agents created a game called 'Heart of the Lake' where they could hold their wedding. 71 pairs of agents exchanged rings.",
+      "url": "https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680",
+      "urlToImage": "https://gizmodo.com/app/uploads/2026/12/OpenAI-Agent-Wedding-1200x675.jpg",
+      "source": "Gizmodo.com",
+      "publishedAt": "2026-12-25T06:46:39Z"
     },
     {
-      "title": "Altman says AI 'models now smarter than people in important ways,' calls for regulation - Mashable",
-      "description": "Not the warmest and fuzziest holiday message.",
-      "url": "https://mashable.com/tech/altman-ai-models-smarter-than-people-calls-regulation",
-      "urlToImage": "https://helios-i.mashable.com/imagery/articles/001XbmXiz3I8i1Z1PrHlgD8/hero-image.fill.size_1200x675.v1798068366.jpg",
-      "source": "Mashable",
-      "publishedAt": "2026-12-24T10:40:54Z"
+      "title": "United co-pilot becomes 'incapacitated' mid-flight; flight attendant assists in Denver landing - Fox Business",
+      "description": null,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd3dqUWdCNk9xd29CQnk0bzZTdUM3Ym9rUExab21GWV84Q1hIb0Jkc0hockk0TUw3YzU4R2RJbmhxbGduWmFXSXpiUW9qbDlMcVdaS3pESXRFUmtjSlJha21jWlBWS2FOZHIwMUVoczA1YmNzRDlVWmkwZlczdDRHQ2laWTYwcGNTX3EtVnRGQ2xBRGNINEhjc29KaTJ3eDZy0gGmAUFVX3lxTE1ROE1TeTd0WjJ5a0twMWFMckFUdjhaZENPanUtOUlPem1obzRCR3RQWFVkdm01OE04S1JpQUV4dkJoSllVc2toT3NWUzVoUGlGdFNKSWZ1UHVBYWY0QXllbFA2cEQ5Z2dnTXMtaTE1b1FRcmZ3THBMT3B0ZnVYMXNfSHpjUXJNZ1labldFeUotakdIQ3VxbzE5OUxSLXpaZEpHWWtWTmc?oc=5",
+      "urlToImage": null,
+      "source": "Google News",
+      "publishedAt": "2026-12-25T05:00:58Z"
     },
     {
-      "title": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap - Bloomberg.com",
-      "description": "The S&P 500 is on track for its first back-to-back weekly gains since early September as a recovery in artificial intelligence stocks builds further in the run-up to Christmas.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
-      "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iDUCzqZD3OTs/v0/1200x800.jpg",
+      "title": "Trump directs administration to explore ways to curb white-collar job offshoring - The Hill",
+      "description": "President Trump directed administration officials to investigate methods to prevent white-collar jobs from being offshored to other countries, according to a newly released memo. The Thursday memo directed various White House officials, including Commerce Sec…",
+      "url": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/",
+      "urlToImage": "https://thehill.com/wp-content/uploads/sites/2/2026/08/trump_donald_lutnick_howard_080620216_AP26218744941475-1.jpg?w=1280",
+      "source": "The Hill",
+      "publishedAt": "2026-12-25T03:02:00Z"
+    },
+    {
+      "title": "Masayoshi Son's $500 Billion Data Center Bet Tested by Unit IPO Pause - Bloomberg.com",
+      "description": "Stalled SB Energy listing complicates bankrolling of Ohio data center project.",
+      "url": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
+      "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iApO4DedXTos/v0/1200x675.jpg",
       "source": "Bloomberg",
-      "publishedAt": "2026-12-24T08:42:26Z"
+      "publishedAt": "2026-12-25T02:03:00Z"
     },
     {
-      "title": "Could Nvidia Stock Really Fall to $62 a Share? - The Motley Fool",
-      "description": "Once upon a time, Nvidia's earnings shrank by more than half in a single year. Could it happen again?",
-      "url": "https://www.fool.com/investing/2026/12/24/could-nvidia-stock-really-fall-to-62-a-share/",
-      "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1a4bae1da4a05d0d0e00a764e0d498057cecc411-3240x2160.jpg&w=1200&op=resize",
-      "source": "Motley Fool",
-      "publishedAt": "2026-12-24T07:17:01Z"
-    },
-    {
-      "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates - CNBC",
-      "description": "Investors were encouraged by the extended truce, which is a small thaw in increasingly chilly conditions in the U.S.-China chip trade.",
-      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108576906-1798046336839-NYSE_Traders-OB-Photo-AS-20261222-PRESS-08.jpg?v=1798046422&w=1920&h=1080",
-      "source": "CNBC",
-      "publishedAt": "2026-12-24T05:40:55Z"
-    },
-    {
-      "title": "Power outage catches travelers off guard at RDU Airport - WRAL",
-      "description": "A power outage left parts of Raleigh-Durham International Airport in the dark for several hours Wednesday night amid the holiday travel rush before lights came back on in Terminal 1 around 10:45 p.m.",
-      "url": "https://www.wral.com/news/local/rdu-airport-power-outage-december-2026/",
-      "urlToImage": "https://assets.wral.com/e1cb0c7e-7b88-4be5-ac2b-eaf4a5272be2?w=1200&h=630&height=630",
-      "source": "WRAL.com",
-      "publishedAt": "2026-12-24T04:02:36Z"
-    },
-    {
-      "title": "Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows - CNBC",
-      "description": "Japan's finance ministry plans to sell $1.04 trillion in government bonds in the fiscal year starting next April.",
-      "url": "https://www.cnbc.com/2026/12/24/japan-to-keep-annual-government-bond-sales-steady-at-1-trillion-in-next-fiscal-year-document-shows.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108079843-1735173180425-2024-12-25T083716Z_2060792424_RC27WBAUULME_RTRMADP_3_JAPAN-ECONOMY-BUDGET.JPG?v=1735173243&w=1920&h=1080",
-      "source": "CNBC",
-      "publishedAt": "2026-12-24T02:18:00Z"
-    },
-    {
-      "title": "Here's Where Nvidia Will Be by 2030 - The Motley Fool",
-      "description": "Nvidia's business could triple to quadruple if its projection is right.",
-      "url": "https://www.fool.com/investing/2026/12/23/heres-where-nvidia-will-be-by-2030/",
-      "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F74372854f62bf251461904d7211cf8a30d4d81e8-1280x720.png&w=1200&op=resize",
-      "source": "Motley Fool",
-      "publishedAt": "2026-12-24T02:15:00Z"
-    },
-    {
-      "title": "McDonald’s worker beaten unconscious after drink-order dispute - KOB 4",
-      "description": "A McDonald's worker was beaten unconscious over a wrong drink order — and a child witnessed it all.",
-      "url": "https://www.kob.com/new-mexico/mcdonalds-worker-beaten-unconscious-after-drink-order-dispute/",
-      "urlToImage": "https://www.kob.com/wp-content/uploads/2026/12/McDonalds-worker-beaten-unconscious-after-drink-order-dispute.jpg",
-      "source": "KOB",
-      "publishedAt": "2026-12-24T01:54:11Z"
-    },
-    {
-      "title": "Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It - WSJ",
+      "title": "'A Lot of Cards Are Canceled,' Jamie Dimon Says of a 10% Credit Card Rate Cap. Here's the Math for a 68-Year-Old Who Pays in Full and Her Son Who Carries a Balance - 24/7 Wall St.",
       "description": null,
-      "url": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQOEVvM3hLRWlEZy1LUjk2VFNwNld4WFNJeGs4c0tVNTFyODFfeGgyTEJXU19Tc3NUTnhDbERERm5NUUhacjVuOWJxeGw5NFl1dzZkNEVaQXc2bGM2OVpPaTRkcTE4TnJsWU50blJOUVdhMkZLX04tNkZtMWxrU0NDQWNYWXo3Y09qbW1ZTURZdW0xckdvMHRmM01Bb2ctWEdsUVdzRXI4YlZwTGhUdFEyNHRER09kZzdrTWZUcjhodm02RUFwNTZlRDJJcnJUeGoyak5HRTJSTmhZSnZnRkJqaTV6ejhFN2FnSlpCeXZMTnRIYUt2dHhaVjVVNThCWjNiUGVxeTZyZGt4TkladVNuWTdkYnBRcElCMXBGY0FLakQtcGtSYVFiSQ?oc=5",
       "urlToImage": null,
-      "source": "The Wall Street Journal",
-      "publishedAt": "2026-12-24T01:00:00Z"
+      "source": "Google News",
+      "publishedAt": "2026-12-25T01:17:00Z"
     },
     {
-      "title": "Judge blocks NYC courier law days after Mamdani-backed delivery overhaul passes - Fox Business",
-      "description": "A federal judge in Manhattan issued a preliminary injunction halting New York City's Local Law 34 courier-deactivation rules for Amazon, Uber and Instacart.",
-      "url": "https://www.foxbusiness.com/politics/judge-blocks-nyc-courier-law-days-after-mamdani-backed-delivery-overhaul-passes",
-      "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/amazon-uber-eats-nyc-law-dec-2026.jpg?ve=1&tl=1",
-      "source": "Fox Business",
-      "publishedAt": "2026-12-24T00:47:00Z"
+      "title": "PSE warns thousands could still be in the dark through Christmas, as bills mount for customers - KING5.com",
+      "description": null,
+      "url": "https://www.king5.com/article/weather/severe-weather/pse-warns-thousands-could-still-be-in-the-dark-through-christmas-as-bills-mount-for-customers/281-d6c86cf3-b7cf-49a3-a887-9ff5825ae01a",
+      "urlToImage": null,
+      "source": "KING5.com",
+      "publishedAt": "2026-12-25T01:16:00Z"
     },
     {
-      "title": "Walmart's digital price tags test consumer trust and spark fears of higher costs - PBS",
-      "description": "As Americans scramble to wrap up their last-minute holiday shopping, some consumers are worried that retailers are collecting data about them to charge higher prices. Economics correspondent Paul Solman went to Walmart for a firsthand look.",
-      "url": "https://www.pbs.org/newshour/show/walmarts-digital-price-tags-test-consumer-trust-and-spark-fears-of-higher-costs",
-      "urlToImage": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/price-1024x683.jpg",
+      "title": "Delta plane makes emergency landing at MSP Airport hours after taxiway incident - FOX 9 Minneapolis-St. Paul",
+      "description": "A Delta plane bound for Anchorage made an emergency landing shortly after takeoff at the Minneapolis-St. Paul International Airport on Christmas Eve — the second incident at the airport on Thursday.",
+      "url": "https://www.fox9.com/news/delta-plane-makes-emergency-landing-msp-airport",
+      "urlToImage": "https://images.foxtv.com/static.fox9.com/www.fox9.com/content/uploads/2026/12/1200/630/delta-getty.jpg?ve=1&tl=1",
+      "source": "FOX 9",
+      "publishedAt": "2026-12-25T00:33:48Z"
+    },
+    {
+      "title": "Federal hemp THC ban puts popular products and businesses at risk - PBS",
+      "description": "A new federal ban on hemp products took effect this month, making many THC-infused drinks, gummies, vapes and certain CBD oils and lotions illegal. Stephanie Sy reports on the policy's repercussions, which could lead to shutdowns for many businesses in that s…",
+      "url": "https://www.pbs.org/newshour/show/hemp-banfederal-hemp-thc-ban-puts-popular-products-and-businesses-at-risk",
+      "urlToImage": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/hemp-1024x768.jpg",
       "source": "PBS",
-      "publishedAt": "2026-12-23T23:30:32Z"
+      "publishedAt": "2026-12-24T23:40:51Z"
     },
     {
-      "title": "Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer - Yahoo Finance",
-      "description": "Nvidia (NasdaqGS:NVDA) is reported to have received a planned US$250b chip order from SpaceX for 2027. The proposed purchase could make SpaceX Nvidia's large...",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-reported-250-billion-220946760.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/9a40ecd0a68b78beea47e34d053daf091f9842d15181c72d5beec5f4b4c388d9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fe6251d5b66a3d9915d9c3c1b9b27c900.jpg",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-23T22:09:46Z"
+      "title": "Why Wall Street Is Divided on Its 2027 S&P 500 Forecast - TipRanks",
+      "description": "Wall Street strategists are heading into 2027 with vastly different expectations for the U.S. stock market. According to Bloomberg, the highest year-end forecast for the S&P 500 ($SPX) stands at",
+      "url": "https://www.tipranks.com/news/why-wall-street-is-divided-on-its-2027-sp-500-forecast",
+      "urlToImage": "https://blog.tipranks.com/cdn-cgi/image/width=1200,height=675,fit=cover/wp-content/uploads/2026/12/shutterstock_2671468183.jpg",
+      "source": "Tipranks.com",
+      "publishedAt": "2026-12-24T22:39:00Z"
     },
     {
-      "title": "America’s most affordable new EV is finally rolling off the assembly line [video] - Electrek",
-      "description": "After years of teasers, prototypes, grand openings, and promises of a back-to-basics pickup that won’t cost a fortune, Slate Auto’s...",
-      "url": "http://electrek.co/2026/12/23/americas-most-affordable-new-ev-is-finally-rolling-off-the-assembly-line-video/",
-      "urlToImage": "https://electrek.co/wp-content/uploads/sites/3/2026/12/slate_MAIN.jpg?quality=82&strip=all&resize=1200,628",
-      "source": "Electrek",
-      "publishedAt": "2026-12-23T22:06:00Z"
+      "title": "What’s behind the record $1 trillion US holiday shopping spree? - Al Jazeera",
+      "description": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
+      "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree",
+      "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d3a6becc1-1798126187.jpg?resize=1920%2C1440",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-24T22:10:45Z"
     },
     {
-      "title": "U.S. Stocks Rise as AI Optimism Returns - WSJ",
-      "description": null,
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd",
-      "urlToImage": null,
+      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says - CNBC",
+      "description": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108212599-1760553622050-2894ab029389ecfa.jpg?v=1787865132&w=1920&h=1080",
+      "source": "CNBC",
+      "publishedAt": "2026-12-24T21:23:37Z"
+    },
+    {
+      "title": "Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity - Yahoo Finance",
+      "description": "The bull thesis for Space Exploration Technologies depends heavily on how much compute it can add, how fast, and how profitably.",
+      "url": "https://www.fool.com/investing/2026/12/24/prediction-a-usd10-000-investment-in-spacex-made-now-would-be-worth-this-much-by-year-end-if-it-adds-20-gigawatts-of-compute-capacity/",
+      "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F37b007c0f22ed8338db6d00d95e381ad8608d6e2-1280x720.png&w=1200&op=resize",
+      "source": "Motley Fool",
+      "publishedAt": "2026-12-24T21:05:02Z"
+    },
+    {
+      "title": "Diesel prices dip below $5 for the first time since July - CBS News",
+      "description": "Diesel costs across the U.S. are easing after soaring to a record high of $6.53 a gallon in September.",
+      "url": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/",
+      "urlToImage": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/03/36bd2e48-d34e-4ebb-8517-8109f24198dc/thumbnail/1200x630/d4871a9b2b7c2067b170476bb674b336/gettyimages-2294263524.jpg",
+      "source": "CBS News",
+      "publishedAt": "2026-12-24T20:46:00Z"
+    },
+    {
+      "title": "Christmas Eve storm causes road closures across Connecticut - CT Insider",
+      "description": "Road closures are being reported across Connecticut as heavy rain and strong winds from the Christmas Eve storm cause flooding and bring down trees.",
+      "url": "https://www.ctinsider.com/news/article/ct-christmas-eve-storm-2026-road-closures-22596794.php",
+      "urlToImage": "https://s.hdnux.com/photos/01/70/23/02/31535273/5/rawImage.jpg",
+      "source": "Ctinsider.com",
+      "publishedAt": "2026-12-24T20:25:59Z"
+    },
+    {
+      "title": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns - PBS",
+      "description": "The court also prohibits Meta from using recordings of Dutch residents to train AI models.",
+      "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+      "urlToImage": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-26T113946Z_944789757_RC2B7AA69B9E_RTRMADP_3_NETHERLANDS-META-SMART-GLASSES-1024x683.jpg",
+      "source": "PBS",
+      "publishedAt": "2026-12-24T19:21:07Z"
+    },
+    {
+      "title": "Exclusive | New York City Mansion Sells for a Record-Breaking $136.25 Million - WSJ",
+      "description": "The newly completed property is the most expensive single-family home to ever sell in Manhattan",
+      "url": "https://www.wsj.com/real-estate/luxury-homes/manhattan-single-family-home-record-west-village-mansion-769550ca",
+      "urlToImage": "https://images.wsj.net/im-04824077/social",
       "source": "The Wall Street Journal",
-      "publishedAt": "2026-12-23T21:56:00Z"
-    },
-    {
-      "title": "University Village sells for $776M - The Seattle Times",
-      "description": "The sale price is one of the largest commercial real estate deals the region has seen, a major sign of optimism for Seattle-area retail.",
-      "url": "https://www.seattletimes.com/business/real-estate/university-village-is-sold-to-retail-group-simon-property-for-776m/",
-      "urlToImage": "https://images.seattletimes.com/wp-content/uploads/2026/12/12232026_U-Village_tzr_122338.jpg?d=1200x630",
-      "source": "The Seattle Times",
-      "publishedAt": "2026-12-23T21:21:29Z"
-    },
-    {
-      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer - The Verge",
-      "description": "Tesla delivered its first driverless Cybercab to a private buyer in Austin, Texas, beating its 2027 deadline and a bet with MKBHD. Here are the major restrictions, subscription fees, and unanswered questions surrounding the $29,995 robotaxi.",
-      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&strip=all&crop=0%2C10.737777045019%2C100%2C78.524445909961&w=1200",
-      "source": "The Verge",
-      "publishedAt": "2026-12-23T21:09:22Z"
+      "publishedAt": "2026-12-24T18:58:27Z"
     }
   ]
 }
