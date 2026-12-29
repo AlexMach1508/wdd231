@@ -1,167 +1,151 @@
 {
-  "updatedAt": "2026-12-28T16:21:25.511Z",
+  "updatedAt": "2026-12-29T14:53:42.053Z",
   "country": "us",
   "category": "technology",
   "articles": [
     {
-      "title": "Every New Sony Camera Coming in 2027 (A7S IV, A7C III, A9 IV?) - SonyAlphaRumors",
-      "description": "2027 is going to be a big year for Sony. These are my predictions for every Sony camera and lens coming next year, plus the one that could steal the show.",
-      "url": "https://www.sonyalpharumors.com/every-new-sony-camera-coming-in-2027-a7s-iv-a7c-iii-a9-iv/",
-      "urlToImage": "https://www.sonyalpharumors.com/wp-content/uploads/2026/12/youtube-WQs1asnwg50.jpg",
-      "source": "Sonyalpharumors.com",
-      "publishedAt": "2026-12-27T14:44:22Z"
-    },
-    {
-      "title": "AI is done waiting for your prompts, heralding a new era - Axios",
-      "description": "OpenAI, Google, Microsoft and Meta say they're building agents that know when to stay quiet",
-      "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
-      "urlToImage": "https://images.axios.com/3F2sQH3hUBPCcXtzXliJG4vu2Fs=/0x0:1920x1080/1366x768/2026/12/16/1797446033342.jpeg",
-      "source": "Axios",
-      "publishedAt": "2026-12-27T13:55:38Z"
-    },
-    {
-      "title": "8 Cheaper Alternatives To The BMW M4 That Are Also Quicker - Jalopnik",
-      "description": "Cheaper and quicker alternatives to the BMW M4 include the BMW M2, Dodge Charger Scat Pack Coupe, Ford Mustang Dark Horse, and Audi RS 3.",
-      "url": "https://www.jalopnik.com/2352770/cheaper-alternatives-to-bmw-m4-that-are-quicker/",
-      "urlToImage": "https://www.jalopnik.com/img/gallery/8-cheaper-alternatives-to-the-bmw-m4-that-are-also-quicker/l-intro-1797357181.jpg",
-      "source": "Jalopnik",
-      "publishedAt": "2026-12-27T13:45:00Z"
-    },
-    {
-      "title": "Rumour: Naughty Dog's Intergalactic PS5 Release Date Narrowed Down - Push Square",
-      "description": "It's coming",
-      "url": "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down",
-      "urlToImage": "https://images.pushsquare.com/76cd2d8926b7b/1280x720.jpg",
-      "source": "Push Square",
-      "publishedAt": "2026-12-27T13:00:00Z"
-    },
-    {
-      "title": "Nebraska Man Breaks Down In Tears As Wife Reveals The News They've Waited Five Years To Hear - Yahoo",
-      "description": "Caitlin is overcome with emotion as she discovers she is finally pregnant after five years of infertility. The video shared by @caitlinmeadows_ captures the...",
-      "url": "https://www.yahoo.com/lifestyle/videos/nebraska-man-breaks-down-tears-120033015.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/c8e70835ed6783ec584491213a822af79a6d96723141c857a7ab7e9dbc6accb1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fokay_really_197%2F6a838b63f16de3ef98ea5f999ae41077.jpg",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-27T12:00:33Z"
-    },
-    {
-      "title": "Linux gives older Ryzen chips a speed boost by removing 67 lines of code - TechSpot",
-      "description": "Weirdly, the deleted code wasn't even doing anything on a regular system. It was a set of debugging checks that looked for memory entries sitting somewhere they...",
-      "url": "https://www.techspot.com/news/115116-linux-gives-older-ryzen-chips-speed-boost-removing.html",
-      "urlToImage": "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-26-image.jpg",
-      "source": "TechSpot",
-      "publishedAt": "2026-12-27T11:23:00Z"
-    },
-    {
-      "title": "Our Phones Are Getting Bigger for an Embarrassing Reason - Slate",
-      "description": "We screenmaxxed so hard that Apple gave us something you give to a petulant toddler.",
-      "url": "https://slate.com/technology/2026/12/apple-foldable-iphone-duo.html",
-      "urlToImage": "https://compote.slate.com/images/f30367c2-79da-4936-a6e0-848fe4eeaeda.jpeg?crop=1560%2C1040%2Cx0%2Cy0&width=1560",
-      "source": "Slate Magazine",
-      "publishedAt": "2026-12-27T10:45:00Z"
-    },
-    {
-      "title": "Recap: The Best Dive Watches of 2026 - Monochrome Watches",
+      "title": "Classic Chrono Trigger Has Been Remastered on PC - DSOGaming",
       "description": null,
-      "url": "https://monochrome-watches.com/best-dive-watches-of-2026-recap/",
-      "urlToImage": null,
-      "source": "Monochrome-watches.com",
-      "publishedAt": "2026-12-27T10:30:17Z"
-    },
-    {
-      "title": "It’s Official. I’m a Widget Guy Now - WIRED",
-      "description": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "urlToImage": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/191:100/w_1280,c_limit/GettyImages-2306943809.jpg",
-      "source": "Wired",
-      "publishedAt": "2026-12-27T10:30:00Z"
-    },
-    {
-      "title": "Samsung Display’s Jeremy Yun Says Samsung Is “Firmly Establishing QD-OLED As The New Standard For Premium Monitors” As 1,100Hz And 5K Panels Head To CES 2027 - Wccftech",
-      "description": "Samsung Display is rolling out a fleet of next-gen QD-OLED monitors at CES 2027, featuring refresh rates of up to 1100Hz.",
-      "url": "https://wccftech.com/samsung-displays-premium-monitors-1100hz-5k-panels-head-to-ces-2027/",
-      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Zj5MofRUZO_20261224224919-1920x1108.jpg",
-      "source": "Wccftech",
-      "publishedAt": "2026-12-27T10:20:02Z"
-    },
-    {
-      "title": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled - ABC News - Breaking News, Latest News and Videos",
-      "description": null,
-      "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id\\\\u003d139072111",
-      "urlToImage": null,
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-27T10:09:38Z"
-    },
-    {
-      "title": "Donkey Kong '94, GenAI Alundra & Cancelled Castlevania - All The Classic Gaming News From The Past Week - Time Extension",
-      "description": "Plus Nintendo PlayStation, Taki Udon's memory card and more",
-      "url": "https://www.timeextension.com/features/retro-recap-donkey-kong-94-genai-alundra-and-cancelled-castlevania-all-the-classic-gaming-news-from-the-past-week",
-      "urlToImage": "https://images.timeextension.com/c6c3aa04087c9/1280x720.jpg",
-      "source": "Timeextension.com",
-      "publishedAt": "2026-12-27T10:01:23Z"
-    },
-    {
-      "title": "Windows 3.1 source code leaks on the Internet Archive via an old IBM OS/2 disc - Notebookcheck",
-      "description": "More than 34 years after its launch, Microsoft's original Windows 3.1 source code has surfaced on the Internet Archive inside an old IBM OS/2 CD dump. The largely untouched Build 103 tree still compiles into a working standalone OS and includes hidden MSD swi…",
-      "url": "https://www.notebookcheck.net/Windows-3-1-source-code-leaks-on-the-Internet-Archive-via-an-old-IBM-OS-2-disc.1488345.0.html",
-      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Windows3.1-Splash-Screen.jpg",
-      "source": "Notebookcheck.net",
-      "publishedAt": "2026-12-27T08:40:00Z"
-    },
-    {
-      "title": "70 Hilarious Posts That Capture The Quirks Of NYC Hipster Culture - Bored Panda",
-      "description": "I'd love to visit New York. The city just appears to be one of the few cities in the world that have a personality of their own, and sometimes, the people who live there are just as entertaining as the city itself. There's never a shortage of material to poke…",
-      "url": "https://www.boredpanda.com/new-york-hipsters-funny-posts/",
-      "urlToImage": "https://static.boredpanda.com/blog/wp-content/uploads/2026/12/new-york-hipsters-funny-posts-fb.jpg",
-      "source": "Boredpanda.com",
-      "publishedAt": "2026-12-27T07:52:29Z"
-    },
-    {
-      "title": "This Week in Pokémon GO (Dec 28 to Jan 3) | New Year 2027 - Pokémon GO Hub",
-      "description": "The guaranteed Lucky Trade limit rises to 55 on Tuesday. See when to raid the Therian trio and earn 3× Catch XP on Treecko Community Day Classic.",
-      "url": "https://pokemongohub.net/post/news/this-week-in-pokemon-go-28-december-3-january-2027/",
-      "urlToImage": "https://pokemongohub.net/wp-content/uploads/2026/12/unnamed.jpg",
-      "source": "Pokemon GO Hub",
-      "publishedAt": "2026-12-27T06:01:55Z"
-    },
-    {
-      "title": "The Best 30-Day Walking Plan for Stronger Legs - EatingWell",
-      "description": "Try this 30-day walking plan from physical therapists to strengthen lower body muscles, improve endurance and support metabolic health.",
-      "url": "https://www.eatingwell.com/walking-plan-to-strengthen-legs-12360500",
-      "urlToImage": "https://www.eatingwell.com/thmb/jJrzVNYUMMC9j7XMZgMQ03k6aZk=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/30-Day-Walking-Plan-to-Strengthen-Muscles-a93ee5598a7b4700b0bb095819021047.jpg",
-      "source": "Eatingwell.com",
-      "publishedAt": "2026-12-27T05:30:00Z"
-    },
-    {
-      "title": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry - 9to5Mac",
-      "description": "Belkin is now offering two new semi solid state batteries for your iPhone. There’s one 10,000mAh offering with a USB-C...",
-      "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/",
-      "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/DSC03234.jpg?quality=82&strip=all&resize=1200,628",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-27T02:12:00Z"
-    },
-    {
-      "title": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery] - 9to5Google",
-      "description": "A new leak reveals Samsung’s color choices for the upcoming Galaxy S27 Ultra along with the potential of another February...",
-      "url": "http://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/",
-      "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?resize=1200,628",
-      "source": "9to5google.com",
-      "publishedAt": "2026-12-27T02:05:00Z"
-    },
-    {
-      "title": "Before CES In January, Try These 5 Standout Gadgets From Last Year's Show - BGR",
-      "description": "While CES is around the corner, check out these showstealer gadgets from CES 2026 like the MemoMind One, the Pebble Index 01, Clicks' Power Keyboard, and more.",
-      "url": "https://www.bgr.com/2354225/before-ces-january-try-standout-gadgets-from-last-years-show/",
-      "urlToImage": "https://www.bgr.com/img/gallery/before-ces-in-january-try-these-5-standout-gadgets-from-last-years-show/l-intro-1797959228.jpg",
-      "source": "BGR",
-      "publishedAt": "2026-12-27T01:47:00Z"
-    },
-    {
-      "title": "Final Fantasy X Has Been Remastered on PC With HD Assets - DSOGaming",
-      "description": null,
-      "url": "https://www.dsogaming.com/pc-ports/final-fantasy-x-has-been-remastered-on-pc-with-hd-assets/",
+      "url": "https://www.dsogaming.com/pc-ports/classic-chrono-trigger-has-been-remastered-on-pc/",
       "urlToImage": null,
       "source": "DSOGaming",
-      "publishedAt": "2026-12-27T01:42:09Z"
+      "publishedAt": "2026-12-28T06:03:02Z"
+    },
+    {
+      "title": "Hands-On: The Seiko Astron HAA001 And HAB013 Starry Sky Limited Editions - Fratello Watches",
+      "description": "✓ Seiko launches two new Astron models ✓ The HAA001 and HAB013 Starry Sky Limited Editions ✓ Solar-powered GPS watches ✓",
+      "url": "https://www.fratellowatches.com/hands-on-the-seiko-astron-haa001-and-hab013-starry-sky-limited-editions/",
+      "urlToImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Seiko-Astron-GPS-Solar-2027-LIMITED-EDITION-HAA001J1-HAB013J1.jpg",
+      "source": "Fratellowatches.com",
+      "publishedAt": "2026-12-28T06:02:12Z"
+    },
+    {
+      "title": "Switch 2 Game Publisher PM Studios Says It's Convinced \"A Lot\" Of Its Partners To Avoid Game-Key Cards - Nintendo Life",
+      "description": "\"I thought it was really important that we did it right\"",
+      "url": "https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards",
+      "urlToImage": "https://images.nintendolife.com/131b623bc0bb4/1280x720.jpg",
+      "source": "Nintendo Life",
+      "publishedAt": "2026-12-28T06:00:00Z"
+    },
+    {
+      "title": "I’ve reviewed 105 gadgets this year, but the $59 Brick came out on top — here’s why - Tom's Guide",
+      "description": "The best of the best",
+      "url": "https://www.tomsguide.com/phones/ive-reviewed-105-products-this-year-and-the-best-one-costs-less-than-usd60-has-zero-controls-and-no-battery-heres-why-the-brick-is-my-top-product-of-2026",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/Zf3mnuN3iZ86rRMkde55RT-1920-80.jpg",
+      "source": "Tom's Guide",
+      "publishedAt": "2026-12-28T06:00:00Z"
+    },
+    {
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public - The Hacker News",
+      "description": "Halo took all hosted HaloPSA instances offline after a researcher published an exploit that allows remote code execution without a login.",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg",
+      "source": "Internet",
+      "publishedAt": "2026-12-28T03:49:00Z"
+    },
+    {
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks - The Hacker News",
+      "description": "Opening a crafted text file in terminal Vim on Unix-like systems could run commands as the user if modelines are enabled and the terminal responds.",
+      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg",
+      "source": "Internet",
+      "publishedAt": "2026-12-28T03:04:00Z"
+    },
+    {
+      "title": "Vital Scrims NA-East Leaderboard: Session 2 Trios Lobby 1 (12/27/26) - Fortnite Tracker",
+      "description": null,
+      "url": "https://fortnitetracker.com/fortnite/events/scrims/a90a6cb2-4f3b-4a50-9b35-061c8f1a9c4f",
+      "urlToImage": null,
+      "source": "Fortnite Tracker",
+      "publishedAt": "2026-12-28T02:44:37Z"
+    },
+    {
+      "title": "ASUS Walks Back \"Next-Generation Graphics Cards\" Promise for CES 2027 - TechPowerUp",
+      "description": "We recently covered that ASUS had released a teaser promising \"next-generation graphics cards and power solutions\" at CES 2027, with new hardware specifically coming to the ROG Zephyrus line-up, but it now appears as though the hardware OEM has walked back th…",
+      "url": "https://www.techpowerup.com/356160/asus-walks-back-next-generation-graphics-cards-promise-for-ces-2027",
+      "urlToImage": "https://www.techpowerup.com/img/DtlZArveBNYe9tau.jpg",
+      "source": "Techpowerup.com",
+      "publishedAt": "2026-12-28T00:18:50Z"
+    },
+    {
+      "title": "Analyst Predicts Sony Will \"Subsidize the Hell Out Of\" Early PS6 Hardware - TechPowerUp",
+      "description": null,
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdTVqZmZTWUZIYmxtdVhQOUZxZXdYX3A5U1pYZWJSZ2pyc09sVjUyVHV5bi0zUnV3U1NfbUdaa2VqM2xUS2FJVmtYMXk0cXNXOHVtTF9kSXZaVm9yQzA1MDM4RV9zTmlycjVkOURqaUZFaFlMTjNqTDFDcVFYQUY5TFo2RVlEZE9xc25IVHRNcEszQWtqbm40WVYxOXAzS1N4SjByMlZVNmhmd9IBrwFBVV95cUxQdWNhYV9IMnJoVFpZVEJqc3pOUm8wYjY0Y1E4MVRKYTFkR0Jpb0lkZG9zWkRKWnBSWGtYWjY5N2ZBUUZnSzBFVTY0ZE5hbWZobzFjU3BwZFpJZ1l2d2hXWjBqYzFIVTRkSzhFYTNJSS1EZlhTb0hJUElqdkp1Qk1lQmRiZkVoemJhdjFSaV9zQmU3ckdjR2VyM1ByZ0hXZElDVmxzV0djOHlXSTFVUzBV?oc=5",
+      "urlToImage": null,
+      "source": "Google News",
+      "publishedAt": "2026-12-28T00:13:50Z"
+    },
+    {
+      "title": "I stopped wasting 10 hours a week thanks to this overlooked Pixel feature - Android Police",
+      "description": "The most distracting apps are grayed out, and I'm not sorry",
+      "url": "https://www.androidpolice.com/i-stopped-wasting-10-hours-a-week-thanks-to-overlooked-pixel-feature/",
+      "urlToImage": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/google-pixel-focus-mode-apps.jpg?w=1600&h=900&fit=crop",
+      "source": "Android Police",
+      "publishedAt": "2026-12-28T00:00:00Z"
+    },
+    {
+      "title": "'This Is Not a Game' — American College of Emergency Physicians Calls on Rockstar to Remove Violent Hospital Missions From GTA 6 in Public Letter - IGN",
+      "description": "The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as \"protected environments.\"",
+      "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+      "urlToImage": "https://assets-prd.ignimgs.com/2026/11/27/gta-6-jason-and-lucia-1795799950723.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "source": "IGN",
+      "publishedAt": "2026-12-27T23:29:48Z"
+    },
+    {
+      "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera - MacRumors",
+      "description": "The Chinese leaker known as \"Fixed Focus Digital\" is increasingly confident that the second-generation iPhone Duo will feature a rear camera...",
+      "url": "https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera/",
+      "urlToImage": "https://images.macrumors.com/t/0_CgLTWF_ue0AWkKHMW4oNWRpas=/2500x/article-new/2026/12/iPhone-Duo-2-Feature-Mock.jpg",
+      "source": "MacRumors",
+      "publishedAt": "2026-12-27T22:40:00Z"
+    },
+    {
+      "title": "Setting up a new Mac? My favorite settings and shortcuts - 9to5Mac",
+      "description": "Setting up a new Mac? Here are my favorite trackpad gestures, custom screenshot shortcuts, and a few changes I always make to the Dock.",
+      "url": "https://9to5mac.com/2026/12/27/setting-up-a-new-mac/",
+      "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/setting-up-a-new-mac.jpg?quality=82&strip=all&resize=1200,628",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-27T22:31:00Z"
+    },
+    {
+      "title": "Is Tekken 8 the last Tekken? The FGC is worried after Naoya Yasuda interview - EventHubs",
+      "description": "A recent interview with Producer Naoya Yasuda has the FGC wondering what the future will look like for the beloved Tekken series.But they're also wondering if devs are putting their energy into Soul Calibur instead. At least I ...",
+      "url": "https://www.eventhubs.com/news/2026/dec/27/tekken-8-last-naoya-yasuda/",
+      "urlToImage": "https://media.eventhubs.com/images/2026/12/27_tekken8t.webp",
+      "source": "EventHubs",
+      "publishedAt": "2026-12-27T22:26:52Z"
+    },
+    {
+      "title": "Cal Hampton Actor Bobby Moynihan Was Told To Delete Mocap Selfie By Rockstar: ‘I Took One Picture, One Time’ - Kotaku",
+      "description": "Grand Theft Auto VI's lengthy development fortified a wall of secrecy, which extends well into the selfies taken by its star performers",
+      "url": "https://kotaku.com/cal-hampton-actor-bobby-moynihan-was-told-to-delete-mocap-selfie-by-rockstar-i-took-one-picture-one-time-2001013949",
+      "urlToImage": "https://kotaku.com/app/uploads/2025/05/acc59a69c9d5818b6c6b98f265a22492-1200x675.jpg",
+      "source": "Kotaku",
+      "publishedAt": "2026-12-27T22:01:21Z"
+    },
+    {
+      "title": "How I work between Claude, ChatGPT, and Gemini without losing context - Android Police",
+      "description": "Folder structure is your best friend",
+      "url": "https://www.androidpolice.com/how-i-work-between-claude-chatgpt-and-gemini-without-losing-context/",
+      "urlToImage": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/04/gemini-vs-chatgpt-vs-claude-on-android.png?w=1600&h=900&fit=crop",
+      "source": "Android Police",
+      "publishedAt": "2026-12-27T22:00:10Z"
+    },
+    {
+      "title": "Gmail to Lose Two Features in January - MacRumors",
+      "description": "In January 2027, Google will discontinue two features that allow Gmail users to receive and organize messages from other email providers.   The first...",
+      "url": "https://www.macrumors.com/2026/12/27/gmail-to-lose-two-features/",
+      "urlToImage": "https://images.macrumors.com/t/1KYHoSL0Zrr97mP8pkwouUTC7og=/2240x/article-new/2026/12/gmail.png",
+      "source": "MacRumors",
+      "publishedAt": "2026-12-27T22:00:00Z"
+    },
+    {
+      "title": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic' - IGN",
+      "description": "Doja Cat has apologized to Square Enix after she unleashed a string of posts calling the game company \"pathetic\" and \"embarrassing,\" only to realize she \"got phished by a phony\" link.",
+      "url": "https://www.ign.com/articles/doja-cat-apologizes-to-square-enix-after-unleashing-string-of-posts-calling-studio-pathetic",
+      "urlToImage": "https://assets-prd.ignimgs.com/2026/12/27/doja-cat-1798407491035.png?width=1280&format=jpg&auto=webp&quality=80",
+      "source": "IGN",
+      "publishedAt": "2026-12-27T21:42:44Z"
     }
   ]
 }
