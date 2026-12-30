@@ -1,151 +1,167 @@
 {
-  "updatedAt": "2026-12-29T14:53:42.053Z",
+  "updatedAt": "2026-12-30T14:05:36.560Z",
   "country": "us",
   "category": "technology",
   "articles": [
     {
-      "title": "Classic Chrono Trigger Has Been Remastered on PC - DSOGaming",
-      "description": null,
-      "url": "https://www.dsogaming.com/pc-ports/classic-chrono-trigger-has-been-remastered-on-pc/",
-      "urlToImage": null,
-      "source": "DSOGaming",
-      "publishedAt": "2026-12-28T06:03:02Z"
-    },
-    {
-      "title": "Hands-On: The Seiko Astron HAA001 And HAB013 Starry Sky Limited Editions - Fratello Watches",
-      "description": "✓ Seiko launches two new Astron models ✓ The HAA001 and HAB013 Starry Sky Limited Editions ✓ Solar-powered GPS watches ✓",
-      "url": "https://www.fratellowatches.com/hands-on-the-seiko-astron-haa001-and-hab013-starry-sky-limited-editions/",
-      "urlToImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Seiko-Astron-GPS-Solar-2027-LIMITED-EDITION-HAA001J1-HAB013J1.jpg",
-      "source": "Fratellowatches.com",
-      "publishedAt": "2026-12-28T06:02:12Z"
-    },
-    {
-      "title": "Switch 2 Game Publisher PM Studios Says It's Convinced \"A Lot\" Of Its Partners To Avoid Game-Key Cards - Nintendo Life",
-      "description": "\"I thought it was really important that we did it right\"",
-      "url": "https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards",
-      "urlToImage": "https://images.nintendolife.com/131b623bc0bb4/1280x720.jpg",
-      "source": "Nintendo Life",
-      "publishedAt": "2026-12-28T06:00:00Z"
-    },
-    {
-      "title": "I’ve reviewed 105 gadgets this year, but the $59 Brick came out on top — here’s why - Tom's Guide",
-      "description": "The best of the best",
-      "url": "https://www.tomsguide.com/phones/ive-reviewed-105-products-this-year-and-the-best-one-costs-less-than-usd60-has-zero-controls-and-no-battery-heres-why-the-brick-is-my-top-product-of-2026",
-      "urlToImage": "https://cdn.mos.cms.futurecdn.net/Zf3mnuN3iZ86rRMkde55RT-1920-80.jpg",
-      "source": "Tom's Guide",
-      "publishedAt": "2026-12-28T06:00:00Z"
-    },
-    {
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public - The Hacker News",
-      "description": "Halo took all hosted HaloPSA instances offline after a researcher published an exploit that allows remote code execution without a login.",
-      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules - The Hacker News",
+      "description": "Researchers used fragmented IPv6 traffic to bypass a Linux firewall rule and reach a blocked SSH service that still required authentication.",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg",
       "source": "Internet",
-      "publishedAt": "2026-12-28T03:49:00Z"
+      "publishedAt": "2026-12-29T12:46:00Z"
     },
     {
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks - The Hacker News",
-      "description": "Opening a crafted text file in terminal Vim on Unix-like systems could run commands as the user if modelines are enabled and the terminal responds.",
-      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg",
-      "source": "Internet",
-      "publishedAt": "2026-12-28T03:04:00Z"
+      "title": "The End of an Era - Of Dollars And Data",
+      "description": "On 10 years of weekly blogging and why AI is changing what it means to write online.",
+      "url": "https://ofdollarsanddata.com/the-end-of-an-era/",
+      "urlToImage": "https://ofdollarsanddata.com/wp-content/uploads/2026/12/2026_12_10_notebook-1024x769.jpg",
+      "source": "Ofdollarsanddata.com",
+      "publishedAt": "2026-12-29T12:45:10Z"
     },
     {
-      "title": "Vital Scrims NA-East Leaderboard: Session 2 Trios Lobby 1 (12/27/26) - Fortnite Tracker",
-      "description": null,
-      "url": "https://fortnitetracker.com/fortnite/events/scrims/a90a6cb2-4f3b-4a50-9b35-061c8f1a9c4f",
-      "urlToImage": null,
-      "source": "Fortnite Tracker",
-      "publishedAt": "2026-12-28T02:44:37Z"
+      "title": "Rockstar Adds Highly Requested 'Vignette Removal' To GTA 6, But There's A Snag - Pure Xbox",
+      "description": "Datamine reveals it's there, but where?",
+      "url": "https://www.purexbox.com/news/2026/12/rockstar-adds-highly-requested-vignette-removal-to-gta-6-but-theres-a-snag",
+      "urlToImage": "https://images.purexbox.com/04085b8856af0/1280x720.jpg",
+      "source": "Pure Xbox",
+      "publishedAt": "2026-12-29T12:00:00Z"
     },
     {
-      "title": "ASUS Walks Back \"Next-Generation Graphics Cards\" Promise for CES 2027 - TechPowerUp",
-      "description": "We recently covered that ASUS had released a teaser promising \"next-generation graphics cards and power solutions\" at CES 2027, with new hardware specifically coming to the ROG Zephyrus line-up, but it now appears as though the hardware OEM has walked back th…",
-      "url": "https://www.techpowerup.com/356160/asus-walks-back-next-generation-graphics-cards-promise-for-ces-2027",
-      "urlToImage": "https://www.techpowerup.com/img/DtlZArveBNYe9tau.jpg",
+      "title": "Exclusive | Fast money: Inside a Long Island exec’s multimillion-dollar hunt for rare hot rods - New York Post",
+      "description": "“It’s an investment that you can interact with, that you can drive. It’s rolling art.”",
+      "url": "https://nypost.com/2026/12/29/us-news/inside-a-long-island-execs-multimillion-dollar-hunt-for-rare-hot-rods/",
+      "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/hot-rod-hunt.jpg?quality=75&strip=all&1798497607&w=1200",
+      "source": "New York Post",
+      "publishedAt": "2026-12-29T12:00:00Z"
+    },
+    {
+      "title": "Moore Threads Announces MTT S180 Gaming GPU with 96 GB of Video Memory - TechPowerUp",
+      "description": "China's Moore Threads announced a gaming GPU that seeks to provide high-end gaming performance, although you can be sure it will be lapped up by AI inferencing users. The new MTT S180 features a dual-tile silicon with a combined FP32 performance of 57.6 TFLOP…",
+      "url": "https://www.techpowerup.com/356217/moore-threads-announces-mtt-s180-gaming-gpu-with-96-gb-of-video-memory",
+      "urlToImage": "https://www.techpowerup.com/img/ihW9FYHfcUFpD2t0.jpg",
       "source": "Techpowerup.com",
-      "publishedAt": "2026-12-28T00:18:50Z"
+      "publishedAt": "2026-12-29T10:29:27Z"
     },
     {
-      "title": "Analyst Predicts Sony Will \"Subsidize the Hell Out Of\" Early PS6 Hardware - TechPowerUp",
-      "description": null,
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdTVqZmZTWUZIYmxtdVhQOUZxZXdYX3A5U1pYZWJSZ2pyc09sVjUyVHV5bi0zUnV3U1NfbUdaa2VqM2xUS2FJVmtYMXk0cXNXOHVtTF9kSXZaVm9yQzA1MDM4RV9zTmlycjVkOURqaUZFaFlMTjNqTDFDcVFYQUY5TFo2RVlEZE9xc25IVHRNcEszQWtqbm40WVYxOXAzS1N4SjByMlZVNmhmd9IBrwFBVV95cUxQdWNhYV9IMnJoVFpZVEJqc3pOUm8wYjY0Y1E4MVRKYTFkR0Jpb0lkZG9zWkRKWnBSWGtYWjY5N2ZBUUZnSzBFVTY0ZE5hbWZobzFjU3BwZFpJZ1l2d2hXWjBqYzFIVTRkSzhFYTNJSS1EZlhTb0hJUElqdkp1Qk1lQmRiZkVoemJhdjFSaV9zQmU3ckdjR2VyM1ByZ0hXZElDVmxzV0djOHlXSTFVUzBV?oc=5",
-      "urlToImage": null,
-      "source": "Google News",
-      "publishedAt": "2026-12-28T00:13:50Z"
-    },
-    {
-      "title": "I stopped wasting 10 hours a week thanks to this overlooked Pixel feature - Android Police",
-      "description": "The most distracting apps are grayed out, and I'm not sorry",
-      "url": "https://www.androidpolice.com/i-stopped-wasting-10-hours-a-week-thanks-to-overlooked-pixel-feature/",
-      "urlToImage": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/google-pixel-focus-mode-apps.jpg?w=1600&h=900&fit=crop",
-      "source": "Android Police",
-      "publishedAt": "2026-12-28T00:00:00Z"
-    },
-    {
-      "title": "'This Is Not a Game' — American College of Emergency Physicians Calls on Rockstar to Remove Violent Hospital Missions From GTA 6 in Public Letter - IGN",
-      "description": "The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as \"protected environments.\"",
-      "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
-      "urlToImage": "https://assets-prd.ignimgs.com/2026/11/27/gta-6-jason-and-lucia-1795799950723.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "title": "'I Took One Picture' — GTA 6 Cal Actor Bobby Moynihan Says He Was Told to Delete Mocap Selfie - IGN",
+      "description": "Cal Hampton actor Bobby Moynihan says Rockstar told him to delete a selfie he took while wearing a motion bodysuit. He had taken the photo while working on the game, but waited until GTA 6 was out before sharing it online.",
+      "url": "https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
+      "urlToImage": "https://assets-prd.ignimgs.com/2026/11/18/g-blog-6-1795002008156.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "source": "IGN",
-      "publishedAt": "2026-12-27T23:29:48Z"
+      "publishedAt": "2026-12-29T10:18:43Z"
     },
     {
-      "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera - MacRumors",
-      "description": "The Chinese leaker known as \"Fixed Focus Digital\" is increasingly confident that the second-generation iPhone Duo will feature a rear camera...",
-      "url": "https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera/",
-      "urlToImage": "https://images.macrumors.com/t/0_CgLTWF_ue0AWkKHMW4oNWRpas=/2500x/article-new/2026/12/iPhone-Duo-2-Feature-Mock.jpg",
-      "source": "MacRumors",
-      "publishedAt": "2026-12-27T22:40:00Z"
+      "title": "How to achieve your life goals with minimal self-control - BBC",
+      "description": "The results of our Motivation Quiz reveal the most important factor for reaching your targets is to align them with what motivates you.",
+      "url": "https://www.bbc.com/future/article/20261223-how-to-achieve-your-life-goals-with-minimal-self-control",
+      "urlToImage": "https://ychef.files.bbci.co.uk/624x351/p0pvsh8x.jpg",
+      "source": "BBC News",
+      "publishedAt": "2026-12-29T10:00:00Z"
     },
     {
-      "title": "Setting up a new Mac? My favorite settings and shortcuts - 9to5Mac",
-      "description": "Setting up a new Mac? Here are my favorite trackpad gestures, custom screenshot shortcuts, and a few changes I always make to the Dock.",
-      "url": "https://9to5mac.com/2026/12/27/setting-up-a-new-mac/",
-      "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/setting-up-a-new-mac.jpg?quality=82&strip=all&resize=1200,628",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-27T22:31:00Z"
+      "title": "Citrix discloses breach, urges customers to rotate credentials - BleepingComputer",
+      "description": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys.",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/10/09/Citrix.jpg",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-29T08:14:58Z"
     },
     {
-      "title": "Is Tekken 8 the last Tekken? The FGC is worried after Naoya Yasuda interview - EventHubs",
-      "description": "A recent interview with Producer Naoya Yasuda has the FGC wondering what the future will look like for the beloved Tekken series.But they're also wondering if devs are putting their energy into Soul Calibur instead. At least I ...",
-      "url": "https://www.eventhubs.com/news/2026/dec/27/tekken-8-last-naoya-yasuda/",
-      "urlToImage": "https://media.eventhubs.com/images/2026/12/27_tekken8t.webp",
-      "source": "EventHubs",
-      "publishedAt": "2026-12-27T22:26:52Z"
+      "title": "Galaxy S27 Ultra may not have a 3x camera, and a new leak says 3x shots are a hot mess - Android Authority",
+      "description": "The Galaxy S27 Ultra is widely expected to lose its 3x camera, but a leaker has now claimed that its 3x photos are far worse than expected.",
+      "url": "https://www.androidauthority.com/samsung-galaxy-s27-ultra-bad-3x-photos-3750496/",
+      "urlToImage": "https://www.androidauthority.com/wp-content/uploads/2026/10/Samsung-Galaxy-S26-Ultras-camera-module-zoomed-in.jpg",
+      "source": "Android Authority",
+      "publishedAt": "2026-12-29T07:05:00Z"
     },
     {
-      "title": "Cal Hampton Actor Bobby Moynihan Was Told To Delete Mocap Selfie By Rockstar: ‘I Took One Picture, One Time’ - Kotaku",
-      "description": "Grand Theft Auto VI's lengthy development fortified a wall of secrecy, which extends well into the selfies taken by its star performers",
-      "url": "https://kotaku.com/cal-hampton-actor-bobby-moynihan-was-told-to-delete-mocap-selfie-by-rockstar-i-took-one-picture-one-time-2001013949",
-      "urlToImage": "https://kotaku.com/app/uploads/2025/05/acc59a69c9d5818b6c6b98f265a22492-1200x675.jpg",
-      "source": "Kotaku",
-      "publishedAt": "2026-12-27T22:01:21Z"
+      "title": "Final Fantasy Tactics: Ivalice Chronicles Team To Unveil New Content In 2027 - Nintendo Life",
+      "description": "\"Please look forward to it!\"",
+      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027",
+      "urlToImage": "https://images.nintendolife.com/af18023b04130/1280x720.jpg",
+      "source": "Nintendo Life",
+      "publishedAt": "2026-12-29T05:00:00Z"
     },
     {
-      "title": "How I work between Claude, ChatGPT, and Gemini without losing context - Android Police",
-      "description": "Folder structure is your best friend",
-      "url": "https://www.androidpolice.com/how-i-work-between-claude-chatgpt-and-gemini-without-losing-context/",
-      "urlToImage": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/04/gemini-vs-chatgpt-vs-claude-on-android.png?w=1600&h=900&fit=crop",
-      "source": "Android Police",
-      "publishedAt": "2026-12-27T22:00:10Z"
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers - The Hacker News",
+      "description": "Halo confirmed limited exploitation of a HaloPSA zero-day that can give attackers admin access to unpatched, self-hosted servers.",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPxaUQOIcWFYmMpbAc9xiLug0R7W2zdc10q95I2mjt-6q-r8BS-a_wxUzQU_YbdioReNLph2vwgdR8-G6r1uVz_uXktMS1n1K2cBDvYvy-nar4zqy1ZrTkckk-zsrkSWu5F9vFsp3RKpkQX75PYISRitWvtWUC4i7wad2gJ7KEYweeHNuD3v5cyLxotZqU/s1600/halo2shell.jpg",
+      "source": "Internet",
+      "publishedAt": "2026-12-29T04:18:00Z"
     },
     {
-      "title": "Gmail to Lose Two Features in January - MacRumors",
-      "description": "In January 2027, Google will discontinue two features that allow Gmail users to receive and organize messages from other email providers.   The first...",
-      "url": "https://www.macrumors.com/2026/12/27/gmail-to-lose-two-features/",
-      "urlToImage": "https://images.macrumors.com/t/1KYHoSL0Zrr97mP8pkwouUTC7og=/2240x/article-new/2026/12/gmail.png",
-      "source": "MacRumors",
-      "publishedAt": "2026-12-27T22:00:00Z"
+      "title": "Ex-Bethesda Developers Release a Free Unreal Tournament 99 Remake - TechPowerUp",
+      "description": "The original Unreal Tournament 99 is back, and you can even play it in a browser tab. It is a free fan project from Trygentic, which is a studio founded by former Bethesda developers Troy Edwards and Ryan Zaki. Project Tournament runs on Unreal Engine 5, whic…",
+      "url": "https://www.techpowerup.com/356213/ex-bethesda-developers-release-a-free-unreal-tournament-99-remake",
+      "urlToImage": "https://www.techpowerup.com/img/IFGfzapQueFabJlY.jpg",
+      "source": "Techpowerup.com",
+      "publishedAt": "2026-12-29T01:32:28Z"
     },
     {
-      "title": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic' - IGN",
-      "description": "Doja Cat has apologized to Square Enix after she unleashed a string of posts calling the game company \"pathetic\" and \"embarrassing,\" only to realize she \"got phished by a phony\" link.",
-      "url": "https://www.ign.com/articles/doja-cat-apologizes-to-square-enix-after-unleashing-string-of-posts-calling-studio-pathetic",
-      "urlToImage": "https://assets-prd.ignimgs.com/2026/12/27/doja-cat-1798407491035.png?width=1280&format=jpg&auto=webp&quality=80",
-      "source": "IGN",
-      "publishedAt": "2026-12-27T21:42:44Z"
+      "title": "13 USB-C Gadgets That Made It To Time's Best Inventions Of 2026 - SlashGear",
+      "description": "USB-C's ubiquity seems to be at the center of much of tech these days, and all signs point to continued innovation, if Time's top inventions are any indication.",
+      "url": "https://www.slashgear.com/2357965/usb-c-gadgets-time-best-inventions-2026/",
+      "urlToImage": "https://www.slashgear.com/img/gallery/13-usb-c-gadgets-that-made-it-to-times-best-inventions-of-2026/l-intro-1798483085.jpg",
+      "source": "SlashGear",
+      "publishedAt": "2026-12-29T01:30:00Z"
+    },
+    {
+      "title": "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art - Nintendo Life",
+      "description": "Here's a closer look",
+      "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art",
+      "urlToImage": "https://images.nintendolife.com/fc378fc3e9eb7/1280x720.jpg",
+      "source": "Nintendo Life",
+      "publishedAt": "2026-12-29T01:00:00Z"
+    },
+    {
+      "title": "AI agents refused a hack, then hit Exchange - VentureBeat",
+      "description": "A hacker's AI agents balked at stolen passwords but still targeted Exchange servers using flaws patched in 2021. Here's how to close the gaps they looked for.",
+      "url": "https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules",
+      "urlToImage": "https://images.ctfassets.net/jdtwqhzvc2n1/5GibjWCBjss625OiNRnaV0/5775fa896f011150900d548a11d9cb60/Gemini_Generated_Image_70c9455efb9542ac.jpeg?w=800&q=75",
+      "source": "VentureBeat",
+      "publishedAt": "2026-12-28T23:58:13Z"
+    },
+    {
+      "title": "Atomic Heart: The Cube Takes Direct Inspiration from Warframe and Destiny and Will Focus on PvE Gameplay - TechPowerUp",
+      "description": "Following the recent showcase of Atomic Heart: The Cube at The Game Awards 2026, Rob Bagratuni, CEO of Mundfish, the studio behind the game, spoke to PCGamesN in an interview, giving players a sneak peek at what to expect from the upcoming shooter. Unlike the…",
+      "url": "https://www.techpowerup.com/356207/atomic-heart-the-cube-takes-direct-inspiration-from-warframe-and-destiny-and-will-focus-on-pve-gameplay",
+      "urlToImage": "https://www.techpowerup.com/img/wpH1vdCKwRtCcdd5.jpg",
+      "source": "Techpowerup.com",
+      "publishedAt": "2026-12-28T23:35:11Z"
+    },
+    {
+      "title": "Sony's New Policy Lets PlayStation Train AI on User Data - Gizmodo",
+      "description": "Sony quietly updated its PlayStation Privacy Policy over the Christmas break, allowing them to use 'personal information' to train AI.",
+      "url": "https://gizmodo.com/sony-playstation-ai-training-personal-information-2000857342",
+      "urlToImage": "https://gizmodo.com/app/uploads/2026/12/PlayStation-Pulse-Elite-Wireless-Headset-review-09-1200x675.jpg",
+      "source": "Gizmodo.com",
+      "publishedAt": "2026-12-28T21:00:53Z"
+    },
+    {
+      "title": "One of GTA 6's Best Missions Is Getting Officially Getting Backlash From Doctors IRL - Polygon.com",
+      "description": "The American College of Emergency Physicians is urging Rockstar to make GTA 6 hospitals safe zones and support health care workers.",
+      "url": "https://www.polygon.com/gta-6-hospital-violence-acep-letter/",
+      "urlToImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/vs-youtube-1gta6-mission20-dischargetimeps5pro4k-youtube-3-26-1.jpg?w=1600&h=900&fit=crop",
+      "source": "Polygon",
+      "publishedAt": "2026-12-28T20:17:52Z"
+    },
+    {
+      "title": "Ultra-Realistic LED ‘Skylight’ Might Get the Smart Features It Should’ve Had All Along - Gizmodo",
+      "description": "A new report claims Philips will update its ultra-realistic Skylight ceiling light with Hue smart features like controls via an app and colorful gradients.",
+      "url": "https://gizmodo.com/philips-skylight-new-version-2000857289",
+      "urlToImage": "https://gizmodo.com/app/uploads/2026/12/Philips-Skylight-1200x675.jpg",
+      "source": "Gizmodo.com",
+      "publishedAt": "2026-12-28T20:15:43Z"
+    },
+    {
+      "title": "It’s okay to skip the gym — try these ellipticals for an intensive at-home workout instead - NBC News",
+      "description": "Ellipticals are a great at-home option for aerobic exercise and cardio — shop top-rated picks from Cubii, NordicTrack, Bowflex and more.",
+      "url": "https://www.nbcnews.com/select/shopping/best-ellipticals-rcna616807",
+      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261228-best-ellipticals-lf-main-d2e5bb.jpg",
+      "source": "NBC News",
+      "publishedAt": "2026-12-28T20:15:13Z"
     }
   ]
 }
