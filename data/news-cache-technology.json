@@ -1,143 +1,159 @@
 {
-  "updatedAt": "2026-12-31T14:19:48.566Z",
+  "updatedAt": "2027-01-01T14:51:23.813Z",
   "country": "us",
   "category": "technology",
   "articles": [
     {
-      "title": "Latest Samsung Galaxy S27 Ultra rumors: Release timeline, key upgrades, camera changes - Mashable",
-      "description": "The new Samsung flagship is coming in early 2027.",
-      "url": "https://mashable.com/tech/samsung-galaxy-s27-ultra-latest-rumors-release-timeline-cameras-features",
-      "urlToImage": "https://helios-i.mashable.com/imagery/articles/05YKiwoE5McXmi1zQ8qzP52/hero-image.fill.size_1200x675.v1798580804.webp",
-      "source": "Mashable",
-      "publishedAt": "2026-12-30T09:36:35Z"
-    },
-    {
-      "title": "Moore Threads MTT S180 3DMark Speedway Test Puts it at RTX 5060 Performance Level - TechPowerUp",
-      "description": "Moore Threads yesterday held a media event to launch its flagship gaming GPU, the MTT S180. Its star attraction is a massive 96 GB video memory that runs at a bandwidth of 920 GB/s, and over 58 TFLOPS in FP32 performance. The company had, at the time, not sha…",
-      "url": "https://www.techpowerup.com/356255/moore-threads-mtt-s180-3dmark-speedway-test-puts-it-at-rtx-5060-performance-level",
-      "urlToImage": "https://www.techpowerup.com/img/hPbG8Rnq5EV5wUt8.jpg",
-      "source": "Techpowerup.com",
-      "publishedAt": "2026-12-30T09:30:29Z"
-    },
-    {
-      "title": "9 USB-C Gadgets That Deserve A Spot In Your EDC Kit - SlashGear",
-      "description": "USB-C is a more common than uncommon innovation at this point, so be prepared with anything with these nine gadgets that deserve a place in your EDC Kit.",
-      "url": "https://www.slashgear.com/2355024/best-usb-c-gadgets-for-edc-kit/",
-      "urlToImage": "https://www.slashgear.com/img/gallery/9-usb-c-gadgets-that-deserve-a-spot-in-your-edc-kit/l-intro-1797539298.jpg",
-      "source": "SlashGear",
-      "publishedAt": "2026-12-30T01:30:00Z"
-    },
-    {
-      "title": "The Next Level: Video Game Adaptations Heading To Film & TV In 2027 And Beyond - Deadline",
-      "description": "From Zelda and Sonic 4 to God of War and Assassin’s Creed, these video game movies and TV adaptations all moved forward in 2026.",
-      "url": "http://deadline.com/2026/12/video-game-movies-tv-shows-2027-beyond-1237253275/",
-      "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/2027-A-Look-Ahead-Stewart-Clarke.jpg?w=1024",
-      "source": "Deadline",
-      "publishedAt": "2026-12-29T23:45:00Z"
-    },
-    {
-      "title": "Mathematica creator says humans should be ‘a little bit embarrassed’ by AI’s math breakthroughs - Business Insider",
-      "description": "Stephen Wolfram says humans should've been able to solve some of the math breakthroughs that AI has helped achieve.",
-      "url": "https://www.businessinsider.com/stephen-wolfram-human-should-be-embarrassed-ai-math-breakthroughs-2026-12#article",
-      "urlToImage": "https://i.insider.com/6b3437160d57e526fdfcf6b0?width=1200&format=jpeg",
-      "source": "Business Insider",
-      "publishedAt": "2026-12-29T23:11:00Z"
-    },
-    {
-      "title": "Vital Scrims NA-East Leaderboard: Session 2 Trios Lobby 1 (2026-12-29) - Fortnite Tracker",
+      "title": "A Huge Year for Warhammer+ - Warhammer Community",
       "description": null,
-      "url": "https://fortnitetracker.com/fortnite/events/scrims/153e5787-ec23-4966-bd8a-8a3b4996e740",
-      "urlToImage": null,
-      "source": "Fortnite Tracker",
-      "publishedAt": "2026-12-29T22:37:28Z"
-    },
-    {
-      "title": "YouTuber Any Austin Responds To Criticism For Vibe-Coding App Used In GTA 6 Video - Kotaku",
-      "description": "The detail-oriented content creator has upset fans after stating that his GTA 6 app was Claude-coded in a comment on YouTube",
-      "url": "https://kotaku.com/youtuber-any-austin-responds-to-criticism-for-vibe-coding-app-used-in-gta-6-video-2001014458",
-      "urlToImage": "https://kotaku.com/app/uploads/2026/12/Screenshot-of-Any-Austins-Trying-to-Commute-Using-GTA6s-Bus-System-video.jpg",
-      "source": "Kotaku",
-      "publishedAt": "2026-12-29T22:00:32Z"
-    },
-    {
-      "title": "Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera - 9to5Google",
-      "description": "After introducing in 2025, Google is removing Camera Coach from the Pixel 10 and Pixel 11 in January 2027.",
-      "url": "http://9to5google.com/2026/12/29/pixel-10-11-camera-coach/",
-      "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2025/08/Pixel-10-Camera-Coach-UI.jpg?quality=82&strip=all&resize=1200,628",
-      "source": "9to5google.com",
-      "publishedAt": "2026-12-29T22:00:00Z"
-    },
-    {
-      "title": "Kenneth Shepard’s Top 10 Games Of 2026 - Kotaku",
-      "description": "Does the movie theater app on my phone count as a game?",
-      "url": "https://kotaku.com/best-games-2026-saros-pokemon-pokopia-gta-6-2001014557",
-      "urlToImage": "https://kotaku.com/app/uploads/2026/12/sarostopimage-1200x675.jpg",
-      "source": "Kotaku",
-      "publishedAt": "2026-12-29T21:31:52Z"
-    },
-    {
-      "title": "GameCube Emulator Devs Criticized For Suddenly Relying On AI To Code 23-Year-Old Software - Kotaku",
-      "description": "The devs behind the Dolphin emulator responded to the controversy by explaining that their GenAI policy on GitHub 'is not perfect'",
-      "url": "https://kotaku.com/gamecube-emulator-devs-criticized-for-suddenly-relying-on-ai-to-code-23-year-old-software-2001014491",
-      "urlToImage": "https://kotaku.com/app/uploads/2026/12/Dolphins-from-official-Dolphin-Emulator-video-1200x675.jpg",
-      "source": "Kotaku",
-      "publishedAt": "2026-12-29T21:11:00Z"
-    },
-    {
-      "title": "Another leak says the iPhone 18e could gain Camera Control - GSMArena.com news - GSMArena.com",
-      "description": "The button first debuted on the iPhone 16 lineup. A recent leak suggested that the iPhone 18e would feature Apple's Camera Control button, and now a...",
-      "url": "https://www.gsmarena.com/another_leak_says_the_iphone_18e_could_gain_camera_control-news-76100.php",
-      "urlToImage": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-18e-camera-control-new-leak/-952x498w6/gsmarena_00.jpg",
-      "source": "GSMArena.com",
-      "publishedAt": "2026-12-29T20:31:02Z"
-    },
-    {
-      "title": "watchOS 27 has three new updates for Apple Watch faces - 9to5Mac",
-      "description": "watchOS 27 packs a variety of new Apple Watch features, including three improvements for watch faces. Here's what's new.",
-      "url": "https://9to5mac.com/2026/12/29/watchos-27-has-three-new-updates-for-apple-watch-faces/",
-      "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-ultra-4-fi-hero.jpg?quality=82&strip=all&resize=1200,628",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-29T20:11:00Z"
-    },
-    {
-      "title": "Google Pixel sale brings boosted trade-ins and 12 months of Google Fi for free - 9to5Google",
-      "description": "There’s a crazy Google Pixel sale to end the year, with Best Buy not only offering boosted trade-ins towards a...",
-      "url": "http://9to5google.com/2026/12/29/google-pixel-best-buy-year-end-sale/",
-      "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-11-Pro-Canyon-4.jpg?quality=82&strip=all&resize=1200,628",
-      "source": "9to5google.com",
-      "publishedAt": "2026-12-29T19:30:00Z"
-    },
-    {
-      "title": "Xbox Introduces the Lunar New Year Special Edition Controller - TechPowerUp",
-      "description": "The Breaker Series started with three. Now it's time to meet the fourth and final member of the lineup: the XBOX Wireless Controller - Lunar New Year Special Edition. To celebrate Lunar New Year in red and gold, this controller pairs vibrant reds with flecks …",
-      "url": "https://www.techpowerup.com/356233/xbox-introduces-the-lunar-new-year-special-edition-controller",
-      "urlToImage": "https://www.techpowerup.com/img/J1xESWQKQFGweO4d.jpg",
-      "source": "Techpowerup.com",
-      "publishedAt": "2026-12-29T19:11:35Z"
-    },
-    {
-      "title": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade. - Yahoo Finance",
-      "description": null,
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdzhGbHdMdmU2WFR3LXFrcXJ6aW1pVHA2LVBYX1dyN05BaWdVejBFemhQdjhpcW1jRGdNdXBqaUhJenUtdTMzRlBvajBUR0dKNUgxLWQtM2dmRm9ibENySko0UUFqdnhoVWVibUl2aDVaS2Z0S2U3XzNEV0p5YWZjWVRiWmhRSUdkZ0llU1Nsam5KYTBDUnBjekpubW1SRlo5cUtRYXhEbDJlcmRWYUxoMEh1LVBoY2hNNE1mb0QyaWoxMnc5cjgxS0NpTG5DWEFuREsydzRKeGx2QTZEWHpBVkVGSGZNdEFsc2NiMk1VYmx5YXBsMkFF?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS0VzRWdMbTlHUFg3YllfdExlZHgxT1BkMlZnU3ZTbTNiVF9OVUFjREdmSTFHQTdTQU5GS3U5WWhwY2c1WkFUa25Yd2V6d2ZYcUYwUTRuNWNDZ1BKYWhlQWJpcHZYeHZhS2xMRmRaVDQwdGpEVHhiQl9qaEg3cHF3b0hrelBzVEoyYTFlM09iTQ?oc=5",
       "urlToImage": null,
       "source": "Google News",
-      "publishedAt": "2026-12-29T19:03:48Z"
+      "publishedAt": "2026-12-31T12:02:28Z"
     },
     {
-      "title": "I swapped my 2002 car's radio for an Android Auto head unit; newer cars now feel outdated - Android Police",
-      "description": "Stereo swaps were once a common car mod, and it's time to consider one for your aging car",
-      "url": "https://www.androidpolice.com/new-android-head-unit-old-car-upgrade/",
-      "urlToImage": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/2002-camry-radio-removed-photo.jpg?w=1600&h=900&fit=crop",
-      "source": "Android Police",
-      "publishedAt": "2026-12-29T18:00:18Z"
+      "title": "The Best Gadgets of December 2026 - Gizmodo",
+      "description": "December brought us a wealth of quality tech products, like the Backbone Neo, Boox Palma 3 e-reader, Samsung smart glasses, and more.",
+      "url": "https://gizmodo.com/best-gadgets-december-2026-2000858234",
+      "urlToImage": "https://gizmodo.com/app/uploads/2026/12/Gizmodo_BestGadgets_DEC2026-1200x675.jpg",
+      "source": "Gizmodo.com",
+      "publishedAt": "2026-12-31T11:00:55Z"
     },
     {
-      "title": "Edwin's most anticipated PC games for 2027 - Rock Paper Shotgun",
-      "description": "RPS news editor Edwin's selections for the most promising games of 2027.",
-      "url": "https://www.rockpapershotgun.com/edwins-most-anticipated-pc-games-for-2027",
-      "urlToImage": "https://assetsio.gnwcdn.com/most-aniticipated-edwin.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "source": "Rock Paper Shotgun",
-      "publishedAt": "2026-12-29T17:00:00Z"
+      "title": "Shoplifting is down in NYC — so why are retailers still keeping basic goods locked up? - New York Post",
+      "description": "NYPD stats show that shoplifting is down nearly 12% this year, but a cluster of brazen serial thieves are still creating a headache for everyone.",
+      "url": "https://nypost.com/2026/12/31/us-news/shoplifting-is-down-in-nyc-so-why-are-retailers-still-keeping-basic-goods-locked-up/",
+      "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153336116.jpg?quality=75&strip=all&w=1200",
+      "source": "New York Post",
+      "publishedAt": "2026-12-31T11:00:00Z"
+    },
+    {
+      "title": "Flowmaster's New Dodge Charger SIXPACK Exhaust Systems Give the Twin-Turbo I6 a Louder Voice - autoevolution",
+      "description": "Developed specifically for the high-output version of the Charger SIXPACK, these Flowmaster exhausts also unlock more power and torque",
+      "url": "https://www.autoevolution.com/news/flowmaster-s-new-dodge-charger-sixpack-exhaust-systems-give-the-twin-turbo-i6-a-louder-voice-280444.html",
+      "urlToImage": "https://s1.cdn.autoevolution.com/images/news/flowmaster-s-new-dodge-charger-sixpack-exhaust-systems-give-the-twin-turbo-i6-a-louder-voice-280444_1.jpg",
+      "source": "autoevolution",
+      "publishedAt": "2026-12-31T02:04:01Z"
+    },
+    {
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure - The Hacker News",
+      "description": "Numa created HaloPSA tickets without logging in weeks before Halo2Shell went public, but Lupovis found no evidence the operator knew of the flaw.",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuD3MVJO-cMq-uV8_djw_oiQ4tDCUYyXvPVYKi4ovuF9o2pd9rEcrk3qE8bhkb3qOoHKo1YUQTlkZ4MvlXenyMecfi2H-gJopGk6kX489lYLy3AhXKjHRi0J0HT2rNk3fQEPV2aM-zpAC2y356VeKaRjciFBtqastqs6qpe-XZ6QydO2sHfu7vxwVxxXGu/s1600/halo-tickets.jpg",
+      "source": "Internet",
+      "publishedAt": "2026-12-31T01:14:00Z"
+    },
+    {
+      "title": "New Mod Turns the PlayStation Portal Into an Android Handheld - TechPowerUp",
+      "description": "Andy Nguyen may have walked away from the PS5 scene in September this year, but he clearly isn't done with Sony's hardware. The developer, who goes by TheFloW, has now released Q-HEN, which is an open-source tool that puts a full version of Android 15 on the …",
+      "url": "https://www.techpowerup.com/356280/new-mod-turns-the-playstation-portal-into-an-android-handheld",
+      "urlToImage": "https://www.techpowerup.com/img/DpAlqriEdWw59FCo.jpg",
+      "source": "Techpowerup.com",
+      "publishedAt": "2026-12-31T01:06:44Z"
+    },
+    {
+      "title": "3 New TVs Making Their Debut In 2027 - BGR",
+      "description": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HVF9hWHZrWXd4cmxvdDI1SEg2TFZHank2MkNxM0xZNnJLdUE1Y0hIWXVRQ2hXT28tTE1uNVFTLXRKSDd4LW9Hc056Q2tLUFJad1dwLTlNcHlRUDBXQXVHSHNlOXBnWDZhTVlKTg?oc=5",
+      "urlToImage": null,
+      "source": "Google News",
+      "publishedAt": "2026-12-31T00:17:00Z"
+    },
+    {
+      "title": "Motorola Razr Flex 27 cases leak revealing an unusually low Qi2 ring - GSMArena.com news - GSMArena.com",
+      "description": "Its short body may cause trouble for some magnetic accessories. Motorola is unveiling its first wide foldable on January 6 at CES 2027, and legendary...",
+      "url": "https://www.gsmarena.com/motorola_razr_flex_27_cases_leak_revealing_an_unusually_low_qi2_ring-news-76125.php",
+      "urlToImage": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-razr-flex-27-new-leaked-images/-952x498w6/gsmarena_000.jpg",
+      "source": "GSMArena.com",
+      "publishedAt": "2026-12-31T00:02:01Z"
+    },
+    {
+      "title": "Big tech co-founder who is ‘treated like a messiah’ poised to be hit with lurid sex allegations - New York Post",
+      "description": "Silicon Valley is being rocked by rumors of a new sex scandal threatening to engulf a co-founder at one of the biggest companies in tech. The exec in the cross hairs is said to be a fixture on the …",
+      "url": "https://nypost.com/2026/12/30/tech/big-tech-co-founder-treated-like-a-messiah-poised-to-be-hit-with-lurid-sex-allegations/",
+      "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-pqc814oto-1798670071944.jpg?quality=75&strip=all&1798652083&w=1200",
+      "source": "New York Post",
+      "publishedAt": "2026-12-30T22:22:00Z"
+    },
+    {
+      "title": "Samsung’s Galaxy Buds Pro Can Now Moonlight as Hearing Aids - Gizmodo",
+      "description": "Samsung's hearing aid features are FDA-cleared and compatible with the Galaxy Buds 3 Pro and Galaxy Buds 4 Pro.",
+      "url": "https://gizmodo.com/samsung-galaxy-buds-pro-hearing-aids-2000858919",
+      "urlToImage": "https://gizmodo.com/app/uploads/2026/02/Samsung-Galaxy-Buds-4-Pro-review-6-1200x675.jpg",
+      "source": "Gizmodo.com",
+      "publishedAt": "2026-12-30T21:45:19Z"
+    },
+    {
+      "title": "Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More - MacRumors",
+      "description": "Apple released a long list of new products in 2026, and it's looking like we could see even more new devices in 2027. Next year marks the 20th...",
+      "url": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/",
+      "urlToImage": "https://images.macrumors.com/t/9GFvUXQ9rkhhDHPM7rM5kLFRB30=/2500x/article-new/2026/12/What-to-Expect-From-Apple-in-2027-Feature.jpg",
+      "source": "MacRumors",
+      "publishedAt": "2026-12-30T21:43:59Z"
+    },
+    {
+      "title": "19 Of The Biggest Games That Were Pronounced Dead Or Disappeared Forever In 2026 - Kotaku",
+      "description": "From Anthem to Power Rangers, releases big and small bit the dust this year",
+      "url": "https://kotaku.com/19-of-the-biggest-games-that-were-pronounced-dead-or-disappeared-forever-in-2026-2001014821",
+      "urlToImage": "https://kotaku.com/app/uploads/2026/12/Dead-games-2026-YEAR-final.jpg",
+      "source": "Kotaku",
+      "publishedAt": "2026-12-30T21:30:42Z"
+    },
+    {
+      "title": "Amazon Games Continues Its MMO Exit, Shutting Down Community Efforts To Preserve New World - MMORPG.com",
+      "description": null,
+      "url": "https://www.mmorpg.com/news/amazon-games-continues-its-mmo-exit-shutting-down-community-efforts-to-preserve-new-world-2000139573",
+      "urlToImage": null,
+      "source": "MMORPG.com",
+      "publishedAt": "2026-12-30T21:00:00Z"
+    },
+    {
+      "title": "Highly celebrated California restaurant reveals closing date after 2-year run - New York Post",
+      "description": "“We are truly heartbroken to say that our last service will be New Year’s Eve,” the restaurant announced in a Dec. 3 instagram post.",
+      "url": "https://nypost.com/2026/12/30/business/bay-area-favorite-sirene-in-oakland-to-close-new-years-eve/",
+      "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newcomp_9c80c2.jpg?quality=75&strip=all&w=1200",
+      "source": "New York Post",
+      "publishedAt": "2026-12-30T20:18:00Z"
+    },
+    {
+      "title": "TotalBiscuit’s Widow Condems Twitch's 'Ghoulish' New Lootbox-Style Emotes Based On Her Deceased Husband's Likeness [Update] - Kotaku",
+      "description": "The new versions of TotalBiscuit's LUL emote remodel the deceased content creator as an anime catgirl and a rolling egg",
+      "url": "https://kotaku.com/totalbiscuits-widow-condems-twitchs-ghoulish-new-lootbox-style-emotes-based-on-her-deceased-husbands-likeness-2001014840",
+      "urlToImage": "https://kotaku.com/app/uploads/2026/12/Twitch-banner-with-TotalBiscuit-LUL-emote-1200x675.jpg",
+      "source": "Kotaku",
+      "publishedAt": "2026-12-30T19:49:10Z"
+    },
+    {
+      "title": "Scientists Develop Copper-Based Nanoparticles That Trigger Two Types of Cell Death in Lung Cancer - Yahoo",
+      "description": "Copper nanozyme Cu/ZIF-90@DSF cut glutathione in lung cancer cells and hit 96.8% tumor inhibition in mice when paired with immunotherapy.",
+      "url": "https://www.gadgetreview.com/scientists-develop-copper-based-nanoparticles-that-trigger-two-types-of-cell-death-in-lung-cancer",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/215ff20ca0cb89de863176bab5f7cfa908eb8de36709f93c5e85831575bfadb9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgadget_review_articles_822%2F42bca4454af1546ed76e161c6d853003.jpg",
+      "source": "Gadgetreview.com",
+      "publishedAt": "2026-12-30T18:59:44Z"
+    },
+    {
+      "title": "Google Kills AI Camera Coach Pixel Feature - Gizmodo",
+      "description": "The AI-assisted Pixel Camera Coach feature \"saw limited use,\" so now it's heading to the Google Graveyard.",
+      "url": "https://gizmodo.com/pixel-camera-coach-feature-2000858846",
+      "urlToImage": "https://gizmodo.com/app/uploads/2026/08/Google-Pixel-11-Pro-NYC-1200x675.jpg",
+      "source": "Gizmodo.com",
+      "publishedAt": "2026-12-30T18:45:52Z"
+    },
+    {
+      "title": "Games Of The Year 2026, According To Kotaku Readers - Kotaku",
+      "description": "Thank you for introducing me to 868-BACK and Endacopia, everyone!",
+      "url": "https://kotaku.com/games-of-the-year-2026-according-to-kotaku-readers-2001014842",
+      "urlToImage": "https://kotaku.com/app/uploads/2026/12/ace-combat-1-1200x675.jpg",
+      "source": "Kotaku",
+      "publishedAt": "2026-12-30T18:00:07Z"
+    },
+    {
+      "title": "Wccftech’s Best Platform Games of 2026 – Indies and Revived Series Carry the Genre a Year Removed From Donkey Kong Bananza and Silksong - Wccftech",
+      "description": "It's time to list Wccftech's Best Platform Games of 2026, with indie games and returning series carrying the genre throughout the year.",
+      "url": "https://wccftech.com/wccftech-best-platform-games-2026/",
+      "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Wccftechs-Best-Platform-Games-of-2026-1920x1080.jpg",
+      "source": "Wccftech",
+      "publishedAt": "2026-12-30T18:00:00Z"
     }
   ]
 }
